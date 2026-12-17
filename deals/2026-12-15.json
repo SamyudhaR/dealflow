@@ -1,0 +1,237 @@
+{
+ "caveat": [
+  "Good business: a real, measurable problem, customers who save millions, and defensible data.",
+  "But robotics plus field services is hard to scale like software. At 20x+ revenue you are paying for a software outcome; if Gecko stays mostly services, the right multiple could be a fraction of that."
+ ],
+ "competitors": [
+  {
+   "d": "Incumbent inspection services firms with manual methods and long customer lists.",
+   "t": "Mistras Group, Team Inc"
+  },
+  {
+   "d": "Mobile inspection robots for plants, mostly visual and thermal.",
+   "t": "ANYbotics, Boston Dynamics (Spot)"
+  },
+  {
+   "d": "Sensor and inspection equipment maker.",
+   "t": "Eddyfi Technologies"
+  },
+  {
+   "d": "Cheaper for visual inspection, not for wall thickness.",
+   "t": "Skydio and drone inspectors"
+  },
+  {
+   "d": "Compete for the software and data layer.",
+   "t": "Palantir, AVEVA"
+  }
+ ],
+ "how": [
+  "Revenue comes from inspection services (robots and crews on site), software subscriptions for its data platform (Cantilever), and large government contracts, including the US Navy and Air Force.",
+  "The strategic shift is from 'robot inspection services' toward 'the data system of record for critical infrastructure': once a customer's assets are mapped, Gecko can sell predictive maintenance, lifetime extension and planning tools."
+ ],
+ "hq": "Pittsburgh, PA",
+ "invest": {
+  "entry": "~$1.25–2B",
+  "entryWhy": "Flat to a modest step-up from Series D, depending on growth since.",
+  "justify": [
+   {
+    "d": "At ~12x revenue, that supports ~$5.5B.",
+    "t": "$400–500M of revenue"
+   },
+   {
+    "d": "Moves the business toward software multiples.",
+    "t": "Software above 40% of revenue"
+   },
+   {
+    "d": "Customers expand from one asset to a whole fleet.",
+    "t": "Net revenue retention above 120%"
+   }
+  ],
+  "scenarios": [
+   {
+    "label": "Your entry",
+    "note": "Midpoint assumption.",
+    "show": "$1.5B",
+    "val": 1.5
+   },
+   {
+    "label": "3x after dilution",
+    "note": "Assumes ~20% dilution.",
+    "show": "~$5.5B",
+    "val": 5.5
+   },
+   {
+    "label": "4x after dilution",
+    "note": "Industrial-software outcome.",
+    "show": "~$7.3B",
+    "val": 7.3
+   }
+  ],
+  "vehicle": "Priced preferred (next round) or SPV",
+  "vehicleWhy": "A $1B+ company raising its next round sells Series E preferred; smaller checks come via an SPV or a secondary."
+ },
+ "ip": [
+  "Holds patents on climbing robots and sensor payloads (worth checking the count). Hardware IP matters less than the dataset and the software built on it."
+ ],
+ "market": [
+  "Non-destructive testing and inspection is a large, old market dominated by services firms. Software for industrial asset integrity is a separate, faster-growing market.",
+  "Gecko's niche, robotic full-coverage inspection of large steel assets, is small and mostly theirs today. The question is how far it extends."
+ ],
+ "moat": [
+  "Data: years of high-resolution scans of the same assets build a history no competitor has, which makes predictions better. Plus defense relationships and clearances that take years to earn."
+ ],
+ "name": "Gecko Robotics",
+ "numbers": [
+  {
+   "k": "Last post-money valuation",
+   "note": "Series D, Jun 2025; roughly double the prior round.",
+   "v": "$1.25B"
+  },
+  {
+   "k": "Revenue",
+   "note": "End of 2024, secondary source (GetLatka via Nasdaq). No newer figure found.",
+   "v": "~$60M (est.)"
+  },
+  {
+   "k": "Trailing revenue multiple",
+   "note": "$1.25B ÷ $60M, on old revenue. Likely lower on 2026 revenue.",
+   "v": "~21x"
+  },
+  {
+   "k": "Public comp: Mistras Group",
+   "note": "Traditional inspection services company. Shows the downside if Gecko is valued as services.",
+   "v": "~1x revenue"
+  },
+  {
+   "k": "Defense contracts",
+   "note": "Reported in 2025–26.",
+   "v": "Largest-ever Navy deal"
+  }
+ ],
+ "oneLiner": "Wall-climbing robots that scan boilers, tanks, pipelines and warships for hidden damage, then sell the data.",
+ "opps": [
+  {
+   "d": "Ship and munitions maintenance backlogs are a national priority.",
+   "t": "Defense"
+  },
+  {
+   "d": "US power, oil and gas and water assets are past design life and need inspection.",
+   "t": "Aging infrastructure"
+  },
+  {
+   "d": "Become the operating system for asset integrity across a customer's whole fleet.",
+   "t": "Software platform"
+  }
+ ],
+ "partnerQs": [
+  "What share of revenue is recurring software today, and what was it two years ago?",
+  "What is gross margin on field services versus software?",
+  "What is net revenue retention for customers older than two years?",
+  "How concentrated is revenue in US government contracts?",
+  "What stops a large inspection firm from buying climbing robots and offering the same service?"
+ ],
+ "qhint": "Think about: how much revenue is software versus crews in the field, and why a customer would keep paying after the first scan.",
+ "risks": [
+  {
+   "d": "If most revenue stays field services, margins and multiple look like Mistras, not software.",
+   "t": "Services trap"
+  },
+  {
+   "d": "Large defense contracts are lumpy and politically exposed.",
+   "t": "Government concentration"
+  },
+  {
+   "d": "Utilities and refineries buy slowly and pilot forever.",
+   "t": "Slow sales cycles"
+  },
+  {
+   "d": "The public picture is a year or two stale.",
+   "t": "Old revenue data"
+  }
+ ],
+ "rounds": [
+  {
+   "amount": "$125M",
+   "date": "Jun 2025",
+   "latest": true,
+   "note": "Made Gecko a unicorn.",
+   "round": "Series D",
+   "valuation": "$1.25B post",
+   "who": "Led by USIT (Thomas Tull)"
+  },
+  {
+   "amount": "$73M",
+   "date": "2023",
+   "note": "",
+   "round": "Series C",
+   "valuation": "n/a",
+   "who": "Earlier backers include Founders Fund, XN and Drive Capital"
+  }
+ ],
+ "sector": "Industrial robotics · Inspection",
+ "signal": "Niche, under the radar",
+ "sources": [
+  {
+   "t": "The Robot Report: Gecko reaches unicorn status",
+   "u": "https://www.therobotreport.com/gecko-robotics-reaches-unicorn-status-with-latest-funding/"
+  },
+  {
+   "t": "Nasdaq: Gecko wins its biggest-ever Navy contract",
+   "u": "https://nasdaq.com/articles/pre-ipo-gecko-robotics-wins-its-biggest-ever-navy-contract"
+  },
+  {
+   "t": "Sacra: Gecko Robotics",
+   "u": "https://sacra.com/c/gecko-robotics/"
+  },
+  {
+   "t": "CB Insights: Gecko Robotics financials",
+   "u": "https://www.cbinsights.com/company/gecko-robotics/financials"
+  }
+ ],
+ "stage": "Series D",
+ "tiles": [
+  {
+   "b": "$1.25B",
+   "span": "Series D, Jun 2025",
+   "strong": "Valuation"
+  },
+  {
+   "b": "~$60M",
+   "span": "end of 2024 (est.)",
+   "strong": "Revenue"
+  },
+  {
+   "b": "~$350M",
+   "span": "total equity (est.)",
+   "strong": "Raised"
+  }
+ ],
+ "unit": [
+  {
+   "k": "Inspection job",
+   "note": "Illustrative. Priced per asset or per outage.",
+   "v": "$10ks–$100ks (est.)"
+  },
+  {
+   "k": "Crew + robot cost",
+   "note": "Field work has services margins (often 30–40%).",
+   "v": "Services-like"
+  },
+  {
+   "k": "Software subscription",
+   "note": "Data platform revenue can run 70%+ gross margin.",
+   "v": "High margin"
+  },
+  {
+   "k": "Customer value",
+   "note": "One unplanned boiler outage can cost a utility millions; that anchors pricing.",
+   "v": "Avoided outages"
+  }
+ ],
+ "unitTake": "The blend matters more than the total. Every point of revenue that shifts from field services to software raises the multiple the business deserves.",
+ "upcoming": "A Series E or growth round is plausible given the time since June 2025. Watch for a new defense contract or a software-revenue milestone as the trigger.",
+ "what": [
+  "Gecko Robotics, founded in 2013 by Jake Loosararian, builds robots that climb steel walls using magnets and scan them with ultrasonic and other sensors to measure corrosion, cracks and wall thickness.",
+  "Inspecting a power-plant boiler or a navy ship hull the old way means scaffolding, shutdowns and people taking a few thousand spot readings by hand. Gecko's robots take millions of readings faster, and the software turns them into a map of what is about to fail."
+ ]
+}

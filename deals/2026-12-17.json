@@ -1,0 +1,275 @@
+{
+ "caveat": [
+  "It is a good business: customers get real value (backup power, cheap rates), the grid gets flexibility it badly needs, and the team ships hardware fast.",
+  "But at $13B on ~$70M of projected revenue, you are paying for an outcome where Base becomes one of the largest power companies in the US. Asset-heavy businesses usually earn utility-like returns on capital, not software-like ones, and public markets price them accordingly (Sunrun has spent long stretches below its own book value). A great product can still be a mediocre investment from here."
+ ],
+ "competitors": [
+  {
+   "d": "Same playbook in Texas, with a huge brand and hardware scale. The most direct threat.",
+   "t": "Tesla Energy (Powerwall, Tesla Electric)"
+  },
+  {
+   "d": "Largest US residential solar+storage company; runs VPPs. Public, so a useful comp for the valuation gap.",
+   "t": "Sunrun"
+  },
+  {
+   "d": "Battery hardware makers that sell to installers rather than owning the asset.",
+   "t": "Lunar Energy, Enphase, FranklinWH"
+  },
+  {
+   "d": "Own the customer relationship today; could bundle batteries.",
+   "t": "Incumbent retailers (Reliant, TXU, Octopus)"
+  }
+ ],
+ "how": [
+  "Revenue comes from three places: the electricity plan (a retail margin on every kWh the home uses), grid services (getting paid by ERCOT, the Texas grid operator, for capacity and frequency response from thousands of batteries acting as one virtual power plant), and energy arbitrage (buying low, selling high in a market with big price spikes).",
+  "Base never sells the battery. It keeps the asset on its balance sheet, which is why it needs so much capital: equity funds the company and manufacturing, and asset-level debt is the natural way to fund the batteries themselves.",
+  "It started in ERCOT because Texas has a deregulated retail market (you can pick your power company), volatile prices, and a grid with known reliability problems after Winter Storm Uri in 2021."
+ ],
+ "hq": "Austin, TX",
+ "invest": {
+  "entry": "~$13–15B",
+  "entryWhy": "The last round, or a modest premium. A secondary on common stock might come at a discount.",
+  "justify": [
+   {
+    "d": "At $2–3k of revenue per home, that is $4–5B of revenue. At ~10x revenue, ~$45B.",
+    "t": "~1.5–2M homes on network"
+   },
+   {
+    "d": "Proof that ancillary-service income doesn't collapse as the fleet grows.",
+    "t": "Grid revenue per battery holds up"
+   },
+   {
+    "d": "Shows the model is not a one-state regulatory arbitrage.",
+    "t": "At least two markets outside Texas"
+   },
+   {
+    "d": "Batteries funded mostly by debt, so equity isn't diluted by hardware.",
+    "t": "Cheap asset financing"
+   }
+  ],
+  "scenarios": [
+   {
+    "label": "Your entry",
+    "note": "Last post-money.",
+    "show": "$13B",
+    "val": 13
+   },
+   {
+    "label": "3x after dilution",
+    "note": "Assumes ~20% dilution from later rounds before exit.",
+    "show": "~$47B",
+    "val": 47
+   },
+   {
+    "label": "4x after dilution",
+    "note": "Roughly the size of a large US utility today.",
+    "show": "~$63B",
+    "val": 63
+   }
+  ],
+  "vehicle": "SPV or secondary",
+  "vehicleWhy": "At Series D the company sells preferred equity to large funds. A smaller check gets in through an SPV allocation in the next round or buying shares from employees or early investors."
+ },
+ "ip": [
+  "No well-known patent portfolio. Defensibility is mostly know-how in dispatch software, installation speed (100+ installs a day reported), and manufacturing design rather than protected IP. Ask about it."
+ ],
+ "market": [
+  "US residential storage is small but growing fast, and in Texas the useful number is households: roughly 11–12 million. Even 1 million homes would be under 10% of the state.",
+  "Base's real market is grid flexibility: utilities and grid operators pay for capacity that shows up during peaks. That market grows with AI-driven data-center load, electrification, and weather extremes."
+ ],
+ "moat": [
+  "Moat today is speed of deployment plus the grid-operations software that bids thousands of batteries into ERCOT. Being the largest fleet in a market matters because grid operators value scale and reliability.",
+  "Long term the moat has to be cost: in-house battery manufacturing plus cheap capital. In an asset-heavy business, the lowest cost of capital wins."
+ ],
+ "name": "Base Power",
+ "numbers": [
+  {
+   "k": "Last post-money valuation",
+   "note": "Series D, $1B, mid-2026.",
+   "v": "$13B"
+  },
+  {
+   "k": "Prior round",
+   "note": "Series C, $1B, Oct 2025 ($3B pre-money per NYT via TechCrunch).",
+   "v": "~$4B post"
+  },
+  {
+   "k": "2025 revenue",
+   "note": "Sacra estimate.",
+   "v": "~$12M (est.)"
+  },
+  {
+   "k": "2026 revenue",
+   "note": "Sacra projection.",
+   "v": "~$70M (est.)"
+  },
+  {
+   "k": "Forward revenue multiple",
+   "note": "$13B ÷ $70M. For comparison, mature utilities trade near 2–4x revenue and fast-growing software at 10–20x.",
+   "v": "~185x"
+  },
+  {
+   "k": "Homes on network",
+   "note": "Reported figures from different sources and dates; treat as directional.",
+   "v": "7k (Dec 2025) → 30k+"
+  },
+  {
+   "k": "Gross margin",
+   "note": "Expect energy-retail margins (low) blended with grid-service margins (high).",
+   "v": "Not disclosed"
+  }
+ ],
+ "oneLiner": "A power company that puts a battery in your garage for free, then sells you electricity and sells the grid flexibility.",
+ "opps": [
+  {
+   "d": "Grid stress from AI makes distributed capacity more valuable every year.",
+   "t": "Data-center load"
+  },
+  {
+   "d": "Other deregulated states, or selling batteries-as-a-service to utilities.",
+   "t": "New markets"
+  },
+  {
+   "d": "If in-house cells and packs cut hardware cost sharply, payback shortens and growth gets cheaper.",
+   "t": "Manufacturing margin"
+  },
+  {
+   "d": "Long term, a full-stack power company with millions of homes could look like a utility with tech margins.",
+   "t": "Becoming a utility"
+  }
+ ],
+ "partnerQs": [
+  "What is grid-services revenue per battery today, and how did it change as your fleet grew from 7k to 30k homes?",
+  "What is your fully loaded cost per installed kWh now, and what is it on Base Core at scale?",
+  "How much of the battery fleet is funded with debt, at what cost, and what does the equity need to fund going forward?",
+  "What happens to a customer at the end of the plan term? What is renewal and churn so far?",
+  "Which non-ERCOT market is next, and what rule there makes the model work?"
+ ],
+ "qhint": "Think about: what happens to revenue per battery as more batteries join the grid, who pays for the hardware, and why a customer would stay after the plan ends.",
+ "risks": [
+  {
+   "d": "ERCOT market rules or retail-electricity rules change and grid-service revenue drops.",
+   "t": "Regulatory"
+  },
+  {
+   "d": "As more batteries join the grid, price spikes shrink, which shrinks arbitrage revenue for everyone.",
+   "t": "Revenue cannibalization"
+  },
+  {
+   "d": "Every new customer needs $15–25k of hardware up front. Growth burns cash unless debt markets stay open.",
+   "t": "Capital intensity"
+  },
+  {
+   "d": "A competitor with better hardware economics could undercut on price.",
+   "t": "Tesla"
+  },
+  {
+   "d": "At ~185x forward revenue, a lot of future success is already priced in.",
+   "t": "Valuation"
+  }
+ ],
+ "rounds": [
+  {
+   "amount": "$1B",
+   "date": "2026",
+   "latest": true,
+   "note": "Came less than a year after the Series C, and alongside the Base Core battery launch.",
+   "round": "Series D",
+   "valuation": "$13B post",
+   "who": "Lead not confirmed in reports checked"
+  },
+  {
+   "amount": "$1B",
+   "date": "Oct 2025",
+   "note": "One of the largest climate-tech rounds of 2025.",
+   "round": "Series C",
+   "valuation": "~$4B post",
+   "who": "Led by Addition; others reported include Thrive, Valor, Lightspeed, a16z"
+  },
+  {
+   "amount": "~$270M",
+   "date": "2023–2025",
+   "note": "",
+   "round": "Series A/B",
+   "valuation": "n/a",
+   "who": "Addition, Trust Ventures, Valor and others"
+  }
+ ],
+ "sector": "Energy · Grid storage",
+ "signal": "Hot with VCs",
+ "sources": [
+  {
+   "t": "TechCrunch: Base Power raises $1B (Series C, Oct 2025)",
+   "u": "https://techcrunch.com/2025/10/08/base-power-raises-1b-to-deploy-home-batteries-everywhere"
+  },
+  {
+   "t": "Energy-Storage.news: Base Power raises another $1B Series D",
+   "u": "https://www.energy-storage.news/base-power-raises-another-us1-billion-in-series-d-financing-for-us-residential-bess/"
+  },
+  {
+   "t": "Dealroom: $1B Series D at $13B valuation",
+   "u": "https://dealroom.co/news/142739-base-power-raises-1b-series-d-at-13b-valuation-launches-us-built-home-ba/"
+  },
+  {
+   "t": "Sacra: Base Power revenue estimates",
+   "u": "https://sacra.com/c/base-power/"
+  },
+  {
+   "t": "Contrary Research: Base Power",
+   "u": "https://research.contrary.com/reports/base-power"
+  }
+ ],
+ "stage": "Series D",
+ "tiles": [
+  {
+   "b": "$13B",
+   "span": "Series D post-money, 2026",
+   "strong": "Valuation"
+  },
+  {
+   "b": "~$70M",
+   "span": "2026 projection (est., Sacra)",
+   "strong": "Revenue"
+  },
+  {
+   "b": "~$2.3B",
+   "span": "total equity (est.)",
+   "strong": "Raised"
+  }
+ ],
+ "unit": [
+  {
+   "k": "Install fee paid by customer",
+   "note": "Reported. Covers a small slice of the hardware cost.",
+   "v": "$695–995"
+  },
+  {
+   "k": "Hardware + install cost per home",
+   "note": "Illustrative. Not disclosed; falling as Base moves to in-house manufacturing.",
+   "v": "$15–25k (est.)"
+  },
+  {
+   "k": "Retail plan rate",
+   "note": "Reported. Multi-year commitment.",
+   "v": "~8.5¢/kWh + delivery"
+  },
+  {
+   "k": "Gross profit per home per year",
+   "note": "Illustrative: retail margin + grid services + arbitrage. Grid services is the swing factor.",
+   "v": "$1.5–3k (est.)"
+  },
+  {
+   "k": "Payback on the battery",
+   "note": "Against a 15+ year battery life. Works if grid revenue holds and battery cost keeps falling.",
+   "v": "~6–12 yrs (est.)"
+  }
+ ],
+ "unitTake": "The whole thesis is one equation: battery cost down, grid revenue per battery steady, churn low. If any one moves the wrong way, a customer acquisition machine turns into a capital furnace.",
+ "upcoming": "Watch for: expansion outside ERCOT (a deregulated market elsewhere, or a utility partnership), a large asset-backed debt facility to fund batteries, and whether the next equity round is priced above $13B or structured with downside protection.",
+ "what": [
+  "Base Power is a retail electricity provider in Texas that owns a fleet of home batteries. A homeowner pays a small install fee (about $695–995), Base installs a 25–50 kWh battery, and the home buys its power from Base at a fixed rate on a multi-year plan.",
+  "The home gets backup power during outages. Base gets a battery it controls, which it can charge when power is cheap and discharge or sell to the grid operator when power is scarce.",
+  "Founded in 2023 by Zach Dell and Justin Lopas (ex-Tesla). It now designs and builds its own batteries in Austin (the Base Core line, launched with the Series D)."
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "caveat": [
+  "Good business: real demand, national-security tailwinds, sticky customers, and a team that has shown it can raise and build.",
+  "But manufacturing businesses usually earn manufacturing returns. If gross margins land at 30% instead of 50%+, the right multiple is industrial (1–3x revenue), not tech, and the $7.9B entry needs enormous revenue to hold up."
+ ],
+ "competitors": [
+  {
+   "d": "Thousands of small private suppliers. Hadrian's real competition, and its acquisition targets.",
+   "t": "Legacy job shops"
+  },
+  {
+   "d": "The incumbent giant in aerospace components.",
+   "t": "Precision Castparts (Berkshire)"
+  },
+  {
+   "d": "New-process manufacturers (3D printing, robotic forming) attacking parts from a different angle.",
+   "t": "Divergent, Machina Labs"
+  },
+  {
+   "d": "Other venture-backed attempts to modernize and roll up manufacturing.",
+   "t": "Re:Build Manufacturing, Isembard"
+  },
+  {
+   "d": "Lockheed, RTX and others can automate their own shops; Hadrian signed an MoU to install a cell inside Lockheed.",
+   "t": "Primes in-house"
+  }
+ ],
+ "how": [
+  "Customers (defense primes, space companies, the Navy's submarine supply chain) send part designs. Hadrian's software plans the machining, robots and automated cells run the machines, and automated inspection checks quality.",
+  "It sells parts, and increasingly 'factories as a service': dedicated capacity built for one customer or program, often under multi-year contracts.",
+  "Sites: Torrance, CA (HQ), Mesa, AZ (270k sq ft, opened Jan 2026), Muscle Shoals, AL, plus an acquired foundry in Pennsylvania. Headcount went from 346 to 886 in 2026."
+ ],
+ "hq": "Torrance, CA",
+ "invest": {
+  "entry": "~$8B",
+  "entryWhy": "Around the Series D post-money.",
+  "justify": [
+   {
+    "d": "At 6–8x revenue, a defense-tech premium, that supports ~$29B.",
+    "t": "$3–5B of revenue"
+   },
+   {
+    "d": "Proof that automation beats job-shop economics.",
+    "t": "Gross margin above 40%"
+   },
+   {
+    "d": "No single program above ~20% of revenue.",
+    "t": "Diversified customers"
+   }
+  ],
+  "scenarios": [
+   {
+    "label": "Your entry",
+    "note": "Series D post-money.",
+    "show": "$7.9B",
+    "val": 7.9
+   },
+   {
+    "label": "3x after dilution",
+    "note": "Assumes ~20% dilution before exit.",
+    "show": "~$29B",
+    "val": 29
+   },
+   {
+    "label": "4x after dilution",
+    "note": "About the Precision Castparts price.",
+    "show": "~$39B",
+    "val": 39
+   }
+  ],
+  "vehicle": "SPV / secondary",
+  "vehicleWhy": "Late-stage preferred is mostly allocated to large funds. Smaller checks come through SPVs or employee secondaries."
+ },
+ "ip": [
+  "Mostly trade secrets and proprietary software for CAM programming, scheduling and inspection. Patents are less important than qualifications, contracts and know-how here."
+ ],
+ "market": [
+  "US aerospace and defense machining and castings is a large, fragmented market spread across thousands of small suppliers. No new entrant has meaningful share yet.",
+  "Tailwinds: rising defense budgets, submarine and munitions backlogs, reshoring, and the retirement of skilled machinists."
+ ],
+ "moat": [
+  "Process know-how and software that make automation work on high-mix, low-volume parts, which is hard. Plus qualifications: getting a part certified for a defense program takes a long time, and once qualified, customers rarely switch.",
+  "Scale and capital matter too: few competitors can raise $1B+ to build factories."
+ ],
+ "name": "Hadrian",
+ "numbers": [
+  {
+   "k": "Last post-money valuation",
+   "note": "Series D, $1.37B, Aug 2026.",
+   "v": "$7.87B"
+  },
+  {
+   "k": "Prior valuation",
+   "note": "Series C era, 2025. ~5x step-up in about a year.",
+   "v": "~$1.6B"
+  },
+  {
+   "k": "Revenue",
+   "note": "Company reports >10x YoY growth in 'attained revenue', a non-GAAP measure. Ask what it means.",
+   "v": "Not disclosed"
+  },
+  {
+   "k": "Debt",
+   "note": "Aug 2026.",
+   "v": "$360M revolver (reported)"
+  },
+  {
+   "k": "Largest named program",
+   "note": "Multi-year, Virginia- and Columbia-class submarine components.",
+   "v": "$900M Navy"
+  },
+  {
+   "k": "Public comp",
+   "note": "Berkshire bought Precision Castparts (aerospace parts) for ~$37B in 2016.",
+   "v": "$37B"
+  }
+ ],
+ "oneLiner": "Automated factories that make precision metal parts for rockets, jets and submarines, with far fewer skilled machinists.",
+ "opps": [
+  {
+   "d": "Buy legacy shops cheaply, add automation, improve margins.",
+   "t": "Roll-up"
+  },
+  {
+   "d": "Long-term contracted capacity looks more like infrastructure than a job shop.",
+   "t": "Factory as a service"
+  },
+  {
+   "d": "Commercial aerospace, energy and semiconductors need the same parts.",
+   "t": "Expansion"
+  }
+ ],
+ "partnerQs": [
+  "Define 'attained revenue' and reconcile it to GAAP revenue. What is booked backlog?",
+  "Gross margin on a mature cell versus a new one: how long does a new factory take to reach target margin?",
+  "What share of revenue comes from the top three customers and the Navy program?",
+  "On acquired shops, what margin improvement have you achieved, and how long did it take?",
+  "What can your automation do that a prime's own in-house automation project can't?"
+ ],
+ "qhint": "Think about: what 'attained revenue' means, how much better your margins really are than a normal shop's, and what happens to a factory that isn't full.",
+ "risks": [
+  {
+   "d": "Most revenue ties to US defense budgets and a few large programs.",
+   "t": "Customer and budget concentration"
+  },
+  {
+   "d": "Factories are expensive and slow to fill; underused plants crush margins.",
+   "t": "Capital intensity"
+  },
+  {
+   "d": "Automating high-mix machining is hard; quality failures on defense parts are costly.",
+   "t": "Execution"
+  },
+  {
+   "d": "No public revenue figure behind a $7.9B price.",
+   "t": "Valuation vs. disclosure"
+  }
+ ],
+ "rounds": [
+  {
+   "amount": "$1.37B",
+   "date": "Aug 2026",
+   "latest": true,
+   "note": "Funds new factories, R&D, and acquisitions. Followed reports of a $7.5B round in June.",
+   "round": "Series D",
+   "valuation": "$7.87B post",
+   "who": "Leads not confirmed in reports checked"
+  },
+  {
+   "amount": "$260M",
+   "date": "2025",
+   "note": "Funded the Arizona factory.",
+   "round": "Series C",
+   "valuation": "~$1.6B",
+   "who": "Founders Fund and Lux Capital"
+  },
+  {
+   "amount": "~$200M",
+   "date": "2020–2023",
+   "note": "",
+   "round": "Seed–Series B",
+   "valuation": "n/a",
+   "who": "Lux, a16z, Founders Fund, Construct and others"
+  }
+ ],
+ "sector": "Defense · Advanced manufacturing",
+ "signal": "Hot with VCs",
+ "sources": [
+  {
+   "t": "Axios: Hadrian raises $1.37B",
+   "u": "https://www.axios.com/2026/08/06/hadrian-series-d-defense-production"
+  },
+  {
+   "t": "Bloomberg Law: Hadrian valued at $7.87B",
+   "u": "https://news.bloomberglaw.com/private-equity/defense-startup-hadrian-valued-at-7-87-billion-in-new-round"
+  },
+  {
+   "t": "The Robot Report: Hadrian raises $1.37B",
+   "u": "https://www.therobotreport.com/hadrian-raises-1-37b-accelerate-u-s-manufacturing/"
+  },
+  {
+   "t": "Breaking Defense: Hadrian expands to Arizona",
+   "u": "https://breakingdefense.com/2025/07/manufacturing-startup-hadrian-to-expand-to-arizona-and-into-defense-primes-own-factories/"
+  },
+  {
+   "t": "Contrary Research: Hadrian",
+   "u": "https://research.contrary.com/reports/hadrian"
+  }
+ ],
+ "stage": "Series D",
+ "tiles": [
+  {
+   "b": "$7.9B",
+   "span": "Series D, Aug 2026",
+   "strong": "Valuation"
+  },
+  {
+   "b": ">10x",
+   "span": "YoY attained revenue (company)",
+   "strong": "Growth"
+  },
+  {
+   "b": "$1.9B+",
+   "span": "total equity",
+   "strong": "Raised"
+  }
+ ],
+ "unit": [
+  {
+   "k": "Revenue per part",
+   "note": "Priced per part or per program, like a traditional job shop.",
+   "v": "Contract-based"
+  },
+  {
+   "k": "Machine utilization",
+   "note": "Job shops often run machines well under half the time. Automation that runs lights-out shifts is the margin lever.",
+   "v": "Key metric"
+  },
+  {
+   "k": "Labor per part",
+   "note": "The core claim: less skilled labor, trained in weeks rather than years.",
+   "v": "Lower than job shops (claimed)"
+  },
+  {
+   "k": "Capex per factory",
+   "note": "Illustrative. Large share of the Series D goes to new sites and equipment.",
+   "v": "Hundreds of $M (est.)"
+  },
+  {
+   "k": "Gross margin",
+   "note": "Precision machining shops often run 20–35% gross margin; Hadrian needs to beat that to justify a tech multiple.",
+   "v": "Not disclosed"
+  }
+ ],
+ "unitTake": "Hadrian is a manufacturer valued like a tech company. The bet is that software and automation give it margins and growth that a normal machine shop can never reach.",
+ "upcoming": "Watch for: more acquisitions of legacy shops and foundries (a roll-up with automation on top), more 'factory as a service' deals with primes, and IPO chatter once revenue is large enough to disclose.",
+ "what": [
+  "Hadrian builds and runs highly automated machine shops that make precision parts (housings, brackets, structural components) for aerospace and defense companies. It was founded in 2020 by Chris Power.",
+  "The US has a shrinking base of small family-owned machine shops and an aging machinist workforce, while defense and space demand is rising. Hadrian's pitch is software plus automation that lets a much less experienced workforce produce the same parts faster."
+ ]
+}
