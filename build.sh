@@ -27,7 +27,7 @@ lipo -create -output "$APP/Contents/MacOS/Dealflow" "$HERE/dist/arm64" "$HERE/di
 rm "$HERE/dist/arm64" "$HERE/dist/x86_64"
 
 cp "$HERE/dealflow.html" "$APP/Contents/Resources/index.html"
-cp "$HERE"/deals/*.json "$APP/Contents/Resources/deals/"
+cp "$HERE"/deals/[0-9]*.json "$APP/Contents/Resources/deals/"
 cat > "$APP/Contents/Info.plist" <<'PL'
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -36,11 +36,11 @@ cat > "$APP/Contents/Info.plist" <<'PL'
 <key>CFBundleName</key><string>Dealflow</string>
 <key>CFBundleExecutable</key><string>Dealflow</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleShortVersionString</key><string>1.1</string>
 <key>LSMinimumSystemVersion</key><string>12.0</string>
 <key>LSUIElement</key><true/>
 </dict></plist>
 PL
 codesign --force --deep --sign - "$APP"
-(cd "$HERE/dist" && ditto -c -k --keepParent Dealflow.app Dealflow.zip)
+(cd "$HERE/dist" && ditto -c -k --norsrc --noextattr --keepParent Dealflow.app Dealflow.zip)
 echo "Built $APP and dist/Dealflow.zip"
