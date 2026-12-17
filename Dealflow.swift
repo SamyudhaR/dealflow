@@ -93,9 +93,41 @@ final class App: NSObject, NSApplicationDelegate, WKScriptMessageHandler, WKNavi
         load()
         window.orderFront(nil)
 
-        // Pick up the new morning deal: check every 10 minutes and on wake.
+        // Pick up the new morning deal: local files every 10 minutes, GitHub at launch, hourly and on wake.
+        syncFromGitHub()
         Timer.scheduledTimer(withTimeInterval: 600, repeats: true) { [weak self] _ in self?.reloadIfChanged() }
-        NSWorkspace.shared.notificationCenter.addObserver(forName: NSWorkspace.didWakeNotification, object: nil, queue: .main) { [weak self] _ in self?.reloadIfChanged() }
+        Timer.scheduledTimer(withTimeInterval: 3600, repeats: true) { [weak self] _ in self?.syncFromGitHub() }
+        NSWorkspace.shared.notificationCenter.addObserver(forName: NSWorkspace.didWakeNotification, object: nil, queue: .main) { [weak self] _ in
+            self?.reloadIfChanged()
+            DispatchQueue.main.asyncAfter(deadline: .now() + 20) { self?.syncFromGitHub() } // give Wi-Fi time to reconnect
+        }
+    }
+
+    // New deals are published to the repo's deals/ folder, listed in deals/index.json.
+    let feed = "https://raw.githubusercontent.com/SamyudhaR/dealflow/main/deals/"
+
+    func syncFromGitHub() {
+        guard let indexURL = URL(string: feed + "index.json") else { return }
+        var req = URLRequest(url: indexURL, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 30)
+        req.setValue("Dealflow-widget", forHTTPHeaderField: "User-Agent")
+        URLSession.shared.dataTask(with: req) { [weak self] data, resp, _ in
+            guard let self, let data, (resp as? HTTPURLResponse)?.statusCode == 200,
+                  let ids = (try? JSONSerialization.jsonObject(with: data)) as? [String] else { return }
+            let valid = ids.filter { $0.range(of: #"^\d{4}-\d{2}-\d{2}$"#, options: .regularExpression) != nil }
+            let missing = valid.filter { !FileManager.default.fileExists(atPath: dealsDir.appendingPathComponent($0 + ".json").path) }
+            let group = DispatchGroup()
+            for id in missing {
+                guard let u = URL(string: self.feed + id + ".json") else { continue }
+                group.enter()
+                URLSession.shared.dataTask(with: URLRequest(url: u, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 30)) { d, r, _ in
+                    defer { group.leave() }
+                    guard let d, (r as? HTTPURLResponse)?.statusCode == 200, d.count < 500_000,
+                          (try? JSONSerialization.jsonObject(with: d)) is [String: Any] else { return }
+                    try? d.write(to: dealsDir.appendingPathComponent(id + ".json"), options: .atomic)
+                }.resume()
+            }
+            group.notify(queue: .main) { self.reloadIfChanged() }
+        }.resume()
     }
 
     func applicationShouldHandleReopen(_ s: NSApplication, hasVisibleWindows f: Bool) -> Bool {
