@@ -19,7 +19,15 @@ The widget is horizontal and sits on the desktop behind your other windows. Drag
 
 ## Install (macOS)
 
-You need the Xcode Command Line Tools (`xcode-select --install`).
+**Easiest: download the app**
+
+1. Download **[Dealflow.zip](https://github.com/SamyudhaR/dealflow/releases/latest/download/Dealflow.zip)** and double-click it to unzip.
+2. Drag **Dealflow.app** into your **Applications** folder.
+3. Double-click it. The first time, macOS will say it can't verify the developer, because the app isn't from the App Store. Click **Done**, open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to Dealflow. You only do this once.
+
+The widget appears on your desktop with three companies loaded. It also opens by itself when you log in.
+
+**Or build it from source** (needs the Xcode Command Line Tools: `xcode-select --install`):
 
 ```bash
 git clone https://github.com/SamyudhaR/dealflow.git
@@ -27,20 +35,9 @@ cd dealflow
 ./install.sh
 ```
 
-This does four things:
+Your page, deals and saved questions live in `~/Library/Application Support/Dealflow/`, on your Mac only.
 
-1. Builds `~/Applications/Dealflow.app`.
-2. Copies the page and the starter deals to `~/Library/Application Support/Dealflow/`.
-3. Sets the widget to start at login.
-4. Opens it.
-
-Your saved questions are stored in `answers.json` in that same folder, on your Mac only.
-
-To remove it:
-
-```bash
-launchctl unload ~/Library/LaunchAgents/com.dealflow.widget.plist; rm ~/Library/LaunchAgents/com.dealflow.widget.plist; rm -rf ~/Applications/Dealflow.app
-```
+**To remove it:** quit it (`pkill Dealflow`), delete Dealflow.app, then delete `~/Library/LaunchAgents/com.dealflow.widget.plist` and `~/Library/Application Support/Dealflow`.
 
 ## Getting a new deal every day
 
@@ -58,7 +55,8 @@ You can also add a deal by hand: write a JSON file with the same fields as the o
 | --- | --- |
 | `dealflow.html` | The widget page |
 | `Dealflow.swift` | The macOS app: a borderless window at desktop level that shows the page |
-| `install.sh` | Build, install, start at login |
+| `build.sh` | Builds `dist/Dealflow.app` and `dist/Dealflow.zip` |
+| `install.sh` | Builds, installs to ~/Applications, and opens it |
 | `deals/` | Starter deals: Base Power, Hadrian, Gecko Robotics |
 | `daily-task-prompt.md` | Instructions for the daily research task |
 

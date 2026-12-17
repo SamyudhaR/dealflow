@@ -26,8 +26,37 @@ final class App: NSObject, NSApplicationDelegate, WKScriptMessageHandler, WKNavi
     var web: WKWebView!
     var signature = ""
 
+    // First launch from a download: copy the bundled page and starter deals into place,
+    // and register a login item so the widget comes back after a restart.
+    func setUp() {
+        let fm = FileManager.default
+        try? fm.createDirectory(at: dealsDir, withIntermediateDirectories: true)
+        if let res = Bundle.main.resourceURL {
+            let page = res.appendingPathComponent("index.html")
+            if fm.fileExists(atPath: page.path) {
+                try? fm.removeItem(at: pageFile)
+                try? fm.copyItem(at: page, to: pageFile)
+            }
+            let bundled = (try? fm.contentsOfDirectory(at: res.appendingPathComponent("deals"), includingPropertiesForKeys: nil)) ?? []
+            for u in bundled where u.pathExtension == "json" {
+                let dest = dealsDir.appendingPathComponent(u.lastPathComponent)
+                if !fm.fileExists(atPath: dest.path) { try? fm.copyItem(at: u, to: dest) }
+            }
+        }
+        let agent = fm.homeDirectoryForCurrentUser.appendingPathComponent("Library/LaunchAgents/com.dealflow.widget.plist")
+        let exe = Bundle.main.executablePath ?? CommandLine.arguments[0]
+        let plist: [String: Any] = ["Label": "com.dealflow.widget", "ProgramArguments": [exe],
+                                    "RunAtLoad": true, "LimitLoadToSessionType": "Aqua"]
+        let current = NSDictionary(contentsOf: agent) as? [String: Any]
+        if (current?["ProgramArguments"] as? [String])?.first != exe,
+           let d = try? PropertyListSerialization.data(fromPropertyList: plist, format: .xml, options: 0) {
+            try? fm.createDirectory(at: agent.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try? d.write(to: agent)
+        }
+    }
+
     func applicationDidFinishLaunching(_ n: Notification) {
-        try? FileManager.default.createDirectory(at: dealsDir, withIntermediateDirectories: true)
+        setUp()
         let w: CGFloat = 820, h: CGFloat = 500
         let vf = NSScreen.main?.visibleFrame ?? NSRect(x: 0, y: 0, width: 1470, height: 900)
         // Default spot: left of Highrise (which sits near the right edge), top-aligned.
