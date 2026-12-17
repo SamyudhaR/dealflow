@@ -39,15 +39,11 @@ Your page, deals and saved questions live in `~/Library/Application Support/Deal
 
 **To remove it:** quit it (`pkill Dealflow`), delete Dealflow.app, then delete `~/Library/LaunchAgents/com.dealflow.widget.plist` and `~/Library/Application Support/Dealflow`.
 
-## Getting a new deal every day
+## A new deal every day
 
-New deals are written by [Claude Code](https://claude.com/claude-code). In the Claude desktop app, create a scheduled task that runs daily (for example at 7:00 AM) and paste the prompt from [daily-task-prompt.md](daily-task-prompt.md). Each run:
+Nothing to set up. Each morning a new company is added to [deals/](deals/) in this repo. Every Dealflow widget checks for new ones when it starts, every hour, and when your Mac wakes, then shows the new one.
 
-1. Researches one new company.
-2. Writes it to `~/Library/Application Support/Dealflow/deals/<date>.json`.
-3. The widget then picks it up by itself.
-
-You can also add a deal by hand: write a JSON file with the same fields as the ones in [deals/](deals/).
+Want your own private feed instead? Create a daily scheduled task in Claude Code using [daily-task-prompt.md](daily-task-prompt.md). It writes deals straight to `~/Library/Application Support/Dealflow/deals/`.
 
 ## Files
 
@@ -57,7 +53,8 @@ You can also add a deal by hand: write a JSON file with the same fields as the o
 | `Dealflow.swift` | The macOS app: a borderless window at desktop level that shows the page |
 | `build.sh` | Builds `dist/Dealflow.app` and `dist/Dealflow.zip` |
 | `install.sh` | Builds, installs to ~/Applications, and opens it |
-| `deals/` | Starter deals: Base Power, Hadrian, Gecko Robotics |
+| `deals/` | All deals so far, plus `index.json`, the list widgets check |
+| `publish_deal.sh` | Shares a new deal with every widget (used by the daily task) |
 | `daily-task-prompt.md` | Instructions for the daily research task |
 
 Figures marked "est." come from third-party estimates (Sacra, CB Insights, press), not company disclosures. Sources are listed in each deal. This is practice material, not investment advice.
