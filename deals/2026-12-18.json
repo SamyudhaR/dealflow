@@ -1,0 +1,118 @@
+{
+ "name": "Halter",
+ "sector": "Agtech · Virtual fencing for cattle",
+ "stage": "Series F",
+ "hq": "Auckland, New Zealand (US base in Colorado)",
+ "signal": "Hot with VCs",
+ "oneLiner": "Solar-powered smart collars that let ranchers fence, move and monitor cattle from a phone, sold as a yearly subscription per cow.",
+ "tiles": [
+  {"b": "$5.3B", "strong": "Valuation", "span": "Series F post-money, Dec 15, 2026"},
+  {"b": "2.5M+", "strong": "Collars sold", "span": "up from about 1M in March 2026"},
+  {"b": "$96", "strong": "Price per collar per year", "span": "US list price, June 2026 (Univ. of Arizona)"}
+ ],
+ "what": [
+  "Halter puts a solar-powered GPS collar on each cow. The rancher draws a line on a phone, and the collar uses sound and vibration to keep the animal inside it or walk the herd to fresh grass. If a cow keeps ignoring those cues, the collar gives a low-energy electric pulse. The same collar also tracks behavior, health and fertility.",
+  "It was founded in New Zealand in 2016 by Craig Piggott, who grew up on a dairy farm and worked as an engineer at Rocket Lab, and Max Olson. Rocket Lab founder Peter Beck was an early backer. Halter started with dairy farms, launched in the US in August 2024, and now has more than 800 employees.",
+  "Why now: in 2026 Halter launched a collar that talks directly to satellites, so a ranch no longer needs radio towers or cell coverage. That opens up huge, remote beef ranches. Labor is also scarce, and the US beef herd is at a record low, so getting more from each acre and each cow matters more."
+ ],
+ "how": [
+  "Halter sells a subscription per animal. In the US, a June 2026 University of Arizona comparison lists $96 per collar per year plus a $1,500 deployment and shipping fee, with no separate collar charge. In New Zealand, dairy plans start at NZ$9.90 per cow per month.",
+  "This is the reverse of most rivals, who charge roughly $250-350 per collar up front and then a smaller yearly fee. Halter is easier to say yes to, but Halter has to pay for the hardware first and earn it back over time. Think of it as software-style revenue with a factory attached.",
+  "Go-to-market is hands-on: field teams and local reps help ranchers set up and train herds. Higher tiers (Beef Pro for grazing and calving tools, and Mav, an AI advisor) are the route to charging more per cow without shipping another collar."
+ ],
+ "unit": [
+  {"k": "Price per collar per year (US)", "v": "$96", "note": "University of Arizona vendor comparison, June 2026. Higher tiers may cost more."},
+  {"k": "Upfront fee per ranch", "v": "$1,500", "note": "Deployment and shipping, same source. On a 300-cow herd that is only $5 per cow."},
+  {"k": "Cost to build and deploy a collar", "v": "~$160", "note": "Illustrative: $120 hardware plus $40 sales and setup. Halter does not disclose this."},
+  {"k": "Yearly gross profit per collar", "v": "~$76", "note": "Illustrative: $96 less an assumed $20 for connectivity, support and replacements."},
+  {"k": "Payback", "v": "~2.1 years", "note": "Illustrative: $160 ÷ $76. Every extra $38 of collar cost adds about six months."},
+  {"k": "Lifetime profit per collar", "v": "~$220-370", "note": "Illustrative: $76 x 5 to 7 years (vendor-stated collar life) less $160, assuming no customer leaves."}
+ ],
+ "unitTake": "It hinges on collar life and collar cost. A collar that lasts seven years is a great annuity; one that fails or is lost in year three barely pays for itself.",
+ "numbers": [
+  {"k": "Post-money valuation", "v": "$5.3B", "note": "Series F, $255M, announced Dec 15, 2026 (company release)."},
+  {"k": "Prior valuation", "v": "$2B", "note": "Series E, March 2026. That is a 2.65x step-up in about nine months."},
+  {"k": "Group revenue", "v": "Not disclosed", "note": "A newsletter estimate put recurring revenue at $70-100M (est.) around 1M collars, cited by Value Add VC."},
+  {"k": "New Zealand subscription revenue", "v": "NZ$35.9M", "note": "Year to March 2025, up 45% from NZ$24.9M. Local subsidiary only, not the whole group."},
+  {"k": "Growth in collars", "v": "~2.5x in 9 months", "note": "About 1M sold by March 2026 to more than 2.5M by December. Sold is not the same as live and paying."},
+  {"k": "Implied revenue multiple", "v": "~22x (est.)", "note": "Our math: 2.5M collars x $96 = $240M a year, and $5.3B ÷ $240M = 22x. This is generous: it assumes every sold collar is live at the US price."},
+  {"k": "Public comp: Zoetis", "v": "~3.4x sales", "note": "Large animal-health company: $32.1B market cap ÷ $9.5B trailing revenue (Value Research, Dec 2026). Much slower growing, but profitable."}
+ ],
+ "rounds": [
+  {"round": "Series F", "date": "Dec 2026", "amount": "$255M", "valuation": "$5.3B post", "who": "Led by Blackbird; new investors ICONIQ and DST Global; also Skip Capital, BOND, Founders Fund, Icehouse Ventures", "latest": true, "note": "Included a separate first employee share sale. One outlet's headline said $225M; the company release says $255M."},
+  {"round": "Series E", "date": "Mar 2026", "amount": "$220M", "valuation": "$2B", "who": "Led by Founders Fund; Blackbird, DCVC, BOND, Bessemer, NewView and others", "latest": false, "note": "Came nine months after the Series D."},
+  {"round": "Series D", "date": "Jun 2025", "amount": "$100M", "valuation": "~$1B", "who": "Led by BOND", "latest": false, "note": "Made Halter a unicorn (a private company worth $1B or more)."},
+  {"round": "Series C", "date": "Mar 2023", "amount": "NZ$85M", "valuation": "Not disclosed", "who": "Led by Bessemer; DCVC, Blackbird, Peter Beck, Icehouse Ventures", "latest": false, "note": ""},
+  {"round": "Series B", "date": "Apr 2021", "amount": "NZ$32M", "valuation": "Not disclosed", "who": "Led by Blackbird", "latest": false, "note": ""},
+  {"round": "Series A", "date": "2018", "amount": "~NZ$7M", "valuation": "Not disclosed", "who": "Promus Ventures, Founders Fund, Peter Beck, Stephen Tindall's K1W1, Icehouse Ventures", "latest": false, "note": ""}
+ ],
+ "upcoming": "The Series F just closed, so watch operations first: launches in Canada, Brazil, Argentina and Uruguay, and how many of the 1M collars built last quarter go live. After that, possible next steps are debt to finance collars, another employee share sale, or an IPO. None of these has been announced; growth investors such as ICONIQ and DST Global often invest in the years before a listing.",
+ "market": [
+  "USDA counted about 28.5M US beef cows in July 2026, the smallest July figure on record. Halter's 700,000+ US collars equal roughly 2.5% of that number (some collars are on dairy or younger cattle). At $96 each, every US beef cow would be worth about $2.7B a year, so the US alone is a real but limited market.",
+  "That is why South America matters so much. One research firm, InsightAce, sized AI virtual fencing and smart livestock management at about $1.8B in 2025, growing to $7.9B by 2034 (est.). Halter's valuation is already bigger than the first number. On disclosed totals Halter is far ahead: 2.5M+ collars sold versus 200,000+ for Nofence as of February 2026."
+ ],
+ "competitors": [
+  {"t": "Nofence (Norway)", "d": "More than 200,000 collars sold by Feb 2026 and a Series B of about $35M in 2025. Works for goats and sheep too. About $309-349 per collar up front, then $35-45 a year."},
+  {"t": "Vence (Merck Animal Health)", "d": "Backed by a pharma giant that already sells to ranchers. $40 per collar a year plus replaceable batteries, and base stations at $10,000-12,500 each."},
+  {"t": "eShepherd (Gallagher)", "d": "From an established New Zealand fencing company. $250-300 per collar up front and $18-24 a year."},
+  {"t": "Monil", "d": "Newer cellular-collar entrant. About $312-320 per collar up front, then $32-40 a year."},
+  {"t": "Barbed wire and electric fence", "d": "The real incumbent. Already installed, well understood, and has no subscription."}
+ ],
+ "moat": [
+  "The strongest advantage is scale plus data. Halter reported 3.1 billion hours of cow behavior recorded in 2025, which helps train the software that decides how to cue each animal. Larger volumes should also lower the cost of each collar.",
+  "Switching is painful: systems from different vendors generally do not work together, herds have to be trained, and the farm's daily routine ends up living in the app. The weak spot is price. Over five years Halter costs about $480 per collar against roughly $370-420 for eShepherd on cellular, so it has to keep being clearly better."
+ ],
+ "ip": [
+  "Halter lists a sizable set of patent families covering animal guidance, preventing unfair stimulus, pasture measurement from satellite images, GPS power management and wireless relays. The patents are held by Halter USA Inc. They help, but the idea of virtual fencing is decades old, so the edge is more likely in the algorithms, data and manufacturing know-how. Ask for a freedom-to-operate review (a legal check that the product does not infringe others' patents)."
+ ],
+ "risks": [
+  {"t": "Valuation ahead of proof", "d": "The price rose 2.65x in nine months while group revenue, margins and churn remain undisclosed."},
+  {"t": "Sold versus live", "d": "Halter built over 1M collars in one quarter. If they are slow to reach paying cows, cash sits in inventory."},
+  {"t": "Hardware in harsh conditions", "d": "Collars face weather, mud and rubbing for years. The 5-7 year life is a vendor claim, and the satellite version only launched in 2026."},
+  {"t": "Animal-welfare rules", "d": "A UK government advisory committee raised concerns, and the RSPCA Assured dairy standard now bans electronic collars used in place of fences. Rules vary by country."},
+  {"t": "Cattle cycle", "d": "When beef prices fall, ranchers cut spending. The US herd is also shrinking, which limits the number of necks to put collars on."}
+ ],
+ "opps": [
+  {"t": "South American beef", "d": "Brazil, Argentina and Uruguay have large grazing herds, and satellite collars remove the need for towers."},
+  {"t": "More revenue per cow", "d": "Health alerts, fertility, calving and AI advice can raise the price without new hardware."},
+  {"t": "Proven farm payoff", "d": "Halter cites an independent study of 10 high-performing dairy farms showing a 13% lift in pre-tax profit. Repeating that on beef ranches would make the sale much easier."},
+  {"t": "Data partnerships", "d": "Verified grazing and health records could interest lenders, insurers, meat buyers and public-land managers. This is an idea to test, not a disclosed business line."}
+ ],
+ "caveat": [
+  "It is a good business: the product solves a daily problem, customers pay every year, switching is hard, and Halter appears far ahead of its closest startup rival in collars sold. Blackbird says Halter has beaten every forecast for eight quarters in a row.",
+  "That does not make it a good investment at $5.3B. Even on a generous estimate you pay about 22x revenue for a company that must build a physical device for every customer. At 10x revenue, a $20B exit needs about $2B a year, or roughly 21M collars at today's US price. That is about three-quarters of the entire US beef cow herd."
+ ],
+ "invest": {
+  "vehicle": "Secondary or SPV",
+  "vehicleWhy": "The Series F is done and went to large funds. A smaller investor would more likely buy existing shares from employees or early backers (a secondary), or join a pooled vehicle (an SPV). Check whether you get common or preferred stock, because preferred gets paid first if things go badly.",
+  "entry": "~$5.3B, ideally lower",
+  "entryWhy": "The round is days old, so it sets the reference price. Common stock has weaker rights than preferred, so it is reasonable to ask for a discount.",
+  "scenarios": [
+   {"label": "Your entry", "show": "$5.3B", "val": 5.3, "note": "Series F post-money."},
+   {"label": "3x after dilution", "show": "~$20B", "val": 19.9, "note": "$5.3B x 3 ÷ 0.8, assuming 20% dilution before exit."},
+   {"label": "4x after dilution", "show": "~$26.5B", "val": 26.5, "note": "$5.3B x 4 ÷ 0.8. Not far below Zoetis's roughly $32B market cap today."}
+  ],
+  "justify": [
+   {"t": "~13-21M live collars", "d": "At 10x revenue, a $20B exit needs about $2B a year: 21M collars at $96, or about 13M at $150."},
+   {"t": "Revenue per cow rises by half", "d": "Moving from $96 toward $150 through premium tiers, without higher churn, sharply lowers the number of collars needed."},
+   {"t": "Collars last 5+ years in the field", "d": "Real failure and loss data from US ranches, not lab estimates, so each collar earns back its cost several times."},
+   {"t": "South America works", "d": "At least one large market there with paying customers at a price that still covers hardware and support."}
+  ]
+ },
+ "qhint": "Think about who pays for the collar and when, what has to be true for it to last, and how many cows the exit price quietly assumes.",
+ "partnerQs": [
+  "Of the 2.5M collars sold, how many are on cows and being billed today, and what is the average revenue per collar?",
+  "What does a satellite collar cost fully loaded, and what share fail, get lost or are replaced each year?",
+  "For ranches that signed up in 2024, how many renewed, and did they add or remove collars?",
+  "What happens to your win rate when Merck or Gallagher undercuts you on five-year cost?",
+  "How will you fund collars in Brazil and Argentina: equity, debt, or customers paying up front?"
+ ],
+ "sources": [
+  {"t": "Halter: Series F press release (Dec 15, 2026)", "u": "https://www.halterhq.com/news/halter-raises-series-f"},
+  {"t": "University of Arizona: virtual fence vendor price comparison (June 2026)", "u": "https://rangelandsgateway.org/sites/default/files/2026-06/VF-Comparison-06-2026.pdf"},
+  {"t": "Rural News: Halter's New Zealand accounts", "u": "https://ruralnewsgroup.co.nz/rural-news/rural-general-news/halter-nz-2025-profit-results"},
+  {"t": "Value Add VC: Halter valuation, revenue estimate and market size", "u": "https://valueaddvc.com/blog/halter-valuation-2026-220m-series-e-2b-and-why-founders-fund-bet-on-cow-collars"},
+  {"t": "AgTechNavigator: Nofence collar count and welfare concerns", "u": "https://www.agtechnavigator.com/Article/2026/02/11/nofence-pushes-back-on-welfare-concerns-as-it-tops-200000-collars-and-expands-into-sweden"},
+  {"t": "USDA: July 2026 cattle inventory", "u": "https://release.nass.usda.gov/reports/catl0726.pdf"}
+ ]
+}
