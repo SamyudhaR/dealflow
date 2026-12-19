@@ -1,0 +1,115 @@
+{
+ "name": "Avoca",
+ "sector": "Vertical AI · Home services",
+ "stage": "Series B",
+ "hq": "New York, NY",
+ "signal": "Emerging",
+ "oneLiner": "AI agents that answer the phone, book jobs and chase old quotes for plumbers, HVAC companies, roofers and electricians.",
+ "tiles": [
+  {"b": "$1B", "strong": "Valuation", "span": "Series B, announced April 27, 2026"},
+  {"b": "$10M+", "strong": "Recurring revenue", "span": "passed 'eight figures' in 2025 (company)"},
+  {"b": "1,000+", "strong": "Customers", "span": "company website; 800+ in April 2026 (Fortune)"}
+ ],
+ "what": [
+  "When your air conditioner dies at 10 pm, you call the first company that picks up. Avoca makes sure someone (or something) does. Its AI voice agent answers calls, asks the right questions, checks the schedule and books the visit straight into the contractor's software. It also follows up on unsold estimates, runs marketing campaigns and scores how well human staff handle calls.",
+  "Founders Tyson Chen and Apurva Shrivastava met at an MIT poker night. They were building missed-call software for restaurants until an HVAC company, Rescue Air, found them at a Texas restaurant conference. A missed restaurant call loses a $30-40 order; a missed HVAC call can lose a $30,000-40,000 installation, as Chen told Fortune. They spent three months in 2023 building for Rescue Air and changed direction.",
+  "Why now: voice AI has improved enough to hold a useful phone conversation, and contractors still lose work when calls spike. Private equity firms are also buying up local contractors and want one playbook across many brands. Avoca says it is live in over half of the top 30 private-equity-backed platforms."
+ ],
+ "how": [
+  "Avoca sells to contractors through a sales demo and does not publish prices. Competitor blogs estimate $1,000-3,500 a month, but a pricing review by Macha traced those figures to one unsourced competitor post, so treat them as a rough guide. Some say billing is per minute; Avoca has not confirmed that.",
+  "The pitch is extra revenue, not just cheaper labor. Every booked job is easy to count, so the customer can see the return quickly. Once the phones work, Avoca can add more products: outbound follow-up, web chat, coaching and marketing.",
+  "Go-to-market runs on trade shows, word of mouth and partners, including ServiceTitan (the main software system for larger contractors) and Nexstar (a contractor membership group). Private equity platforms are the shortcut: win one brand, prove it works, then roll out to the rest."
+ ],
+ "unit": [
+  {"k": "Price per customer per month", "v": "$1,000-3,500 (est.)", "note": "Competitor estimates with no cited source. We use $2,500 in the math below."},
+  {"k": "The alternative: a receptionist", "v": "$30,000-45,000 a year", "note": "Avoca's own blog figure, via Macha. That is $2,500-3,750 a month for someone who still goes home at night."},
+  {"k": "Cost to serve per month", "v": "~$730", "note": "Illustrative: 1,200 calls x 4 minutes x $0.10 = $480 for AI and phone costs, plus $250 for support."},
+  {"k": "Gross margin", "v": "~71%", "note": "Illustrative: ($2,500 - $730) ÷ $2,500. Gross margin is what is left after the direct cost of serving the customer."},
+  {"k": "CAC and payback", "v": "~$15,000, ~8.5 months", "note": "Illustrative: assumed sales and setup cost ÷ $1,770 monthly gross profit. CAC is the cost to win one customer."},
+  {"k": "Lifetime value", "v": "~$106,000", "note": "Illustrative: $1,770 x 12 months x 5 years, assuming 20% of customers leave each year. About 7x CAC."}
+ ],
+ "unitTake": "It hinges on price holding up. If competition cuts the price in half to $1,250 while costs stay the same, monthly gross profit falls from $1,770 to $520 and payback stretches from about 8.5 months to about 29.",
+ "numbers": [
+  {"k": "Valuation", "v": "$1B", "note": "Announced April 27, 2026. Whether this is before or after the new money was not stated."},
+  {"k": "Prior valuation", "v": "Not disclosed", "note": "Neither the seed nor the Series A price was announced."},
+  {"k": "Annual recurring revenue (ARR)", "v": "$10M+", "note": "The company said it 'surpassed eight figures' in 2025. The exact and current figures are not disclosed."},
+  {"k": "Growth", "v": "800+ to 1,000+ customers", "note": "Fortune in April 2026 versus Avoca's website in December 2026. Revenue growth is not disclosed."},
+  {"k": "Gross margin", "v": "Not disclosed", "note": "For reference, ServiceTitan reported 74.4% total gross margin last quarter."},
+  {"k": "Implied revenue multiple", "v": "Up to ~100x; maybe ~33x (est.)", "note": "$1B ÷ $10M = 100x, using the 2025 floor. If 1,000 customers pay $2,500 a month, that is $30M a year, and $1B ÷ $30M = 33x. The second figure is our guess, not a disclosure."},
+  {"k": "Public comp: ServiceTitan", "v": "~5.8x sales", "note": "$6.66B market cap in mid-December 2026 (WallStreetZen) ÷ about $1.153B guided revenue for this fiscal year. Growing 19%."}
+ ],
+ "rounds": [
+  {"round": "Series B", "date": "Announced Apr 2026", "amount": "Not disclosed separately", "valuation": "$1B", "who": "Led by Meritech and General Catalyst", "latest": true, "note": "Often misreported as a $125M Series B. The press release says $125M+ is the total across seed, Series A and Series B."},
+  {"round": "Series A", "date": "Not disclosed", "amount": "Not disclosed separately", "valuation": "Not disclosed", "who": "Led by Kleiner Perkins (partner Leigh Marie Braswell)", "latest": false, "note": "Made public together with the Series B."},
+  {"round": "Seed", "date": "2024", "amount": "Not disclosed separately", "valuation": "Not disclosed", "who": "Led by Y Combinator", "latest": false, "note": "Amplify Partners and Nexus Venture Partners are also listed as backers; their rounds were not specified."}
+ ],
+ "upcoming": "We found no newer round as of December 19, 2026. Watch for a Series C, where existing backers Meritech, General Catalyst and Kleiner Perkins would be natural participants (our guess, not reported). Also watch for mergers: the founders said in May they had been approached by competitors but nothing was imminent. The clearest signal would be an updated revenue figure or proof that Avoca works outside home services.",
+ "market": [
+  "The headline numbers are large. Fortune put the HVAC industry at about $50B in 2025, and Avoca talks about a $1T+ services economy. But that is what homeowners spend on repairs, not what contractors spend on software. Kleiner Perkins, an Avoca investor, puts customer support for home services at 'tens of billions' a year.",
+  "A more careful way is to count buyers. Sacra lists over 8,000 ServiceTitan customers and 45,000 small businesses on Housecall Pro. If all 53,000 paid an average of $15,000 a year (our assumption), the market would be about $800M a year. So Avoca needs higher spending per customer, new trades, or contractors beyond those platforms. Market share is not disclosed by anyone."
+ ],
+ "competitors": [
+  {"t": "ServiceTitan Virtual Agents", "d": "Partner and rival at once. Owns the contractor's core system and sells its own AI voice agent at $2.75 a call, with no minimum."},
+  {"t": "Netic", "d": "The closest startup rival. Raised $43M, led by Founders Fund and Greylock. Sacra puts its average customer at $75,000 a year (est.)."},
+  {"t": "Probook", "d": "Raised $40M in June 2026 from a16z and Sequoia to build an AI layer for dispatch and operations."},
+  {"t": "Hatch (owned by Yelp)", "d": "AI lead follow-up. Yelp bought it for $270M in cash when it had about $25M of ARR growing 70%, and Yelp brings homeowner leads with it."},
+  {"t": "Low-cost AI receptionists", "d": "Goodcall and Claudessa list roughly $369-479 a month at 1,200 calls, according to Macha. Fine for small shops, with less depth for big ones."}
+ ],
+ "moat": [
+  "Avoca's edge is depth in the trades. Booking a job properly means knowing about dispatch rules, memberships, warranties, emergencies and how many technicians are free. Many connected systems, plus a large set of real calls to learn from, make it better than a generic voice bot. Being inside big private equity platforms also gives it room to expand.",
+  "The weak spot is that Avoca sits on top of someone else's system. ServiceTitan holds the customer records and the schedule, and now sells a competing agent. The founders call Avoca the 'conversation layer' and ServiceTitan the 'system of record'. A conversation layer is easier to swap out than the records underneath it."
+ ],
+ "ip": [
+  "We found no patents mentioned in Avoca's announcements or the coverage we read, but we did not run a formal patent search, so treat this as an open question. The likely valuable assets are trade secrets: call data, trade-specific scripts, scheduling logic and integrations. Ask who owns the call recordings, and whether customer contracts let Avoca use them to train its models."
+ ],
+ "risks": [
+  {"t": "Platform risk", "d": "ServiceTitan is a key partner and a direct competitor. It could bundle its own agent, or change the price or terms of access to its data."},
+  {"t": "Falling prices", "d": "Voice AI is getting cheaper and rivals publish low prices. A service sold per call or per minute can become a commodity."},
+  {"t": "Churn from messy operations", "d": "The founders say customers leave because their booking process was not ready, scheduling was set up wrong, or a new owner preferred another vendor."},
+  {"t": "Thin disclosure", "d": "Only 'eight figures' of 2025 revenue is public. No margin, retention or exact ARR supports the $1B price."},
+  {"t": "Expanding too early", "d": "Moving into automotive, moving and property management means learning new rules and facing new rivals while the core market is still being fought over."}
+ ],
+ "opps": [
+  {"t": "Private equity rollouts", "d": "Avoca says Sila runs it across 40+ brands and has booked $100M+ in revenue over 100,000+ jobs. One sale can become dozens of locations."},
+  {"t": "Reviving old quotes", "d": "Contractors sit on unsold estimates worth thousands of dollars each. Following up automatically is close to pure upside for them."},
+  {"t": "Pricing on results", "d": "Avoca says it is on track to book $1B of jobs in 2026. Charging even 3% of that would be $30M a year. This is our illustration, not a disclosed plan."},
+  {"t": "More trades", "d": "Garage doors, pest control, restoration and junk removal have the same missed-call problem and fewer specialist vendors."}
+ ],
+ "caveat": [
+  "It is a good business: the pain is obvious, results show up quickly in booked jobs, and customers can compare the cost with a salary they already pay. Avoca went from its first HVAC customer in 2023 to more than 1,000 businesses, in an industry known for being slow to adopt software.",
+  "That does not make it a good investment at $1B. The closest real sale is Hatch: $270M in cash for about $25M of ARR, or roughly 11x. At that multiple Avoca would need about $93M of ARR just to be worth what investors already paid. And ServiceTitan, the leader in the whole category, trades at only about 5.8x sales."
+ ],
+ "invest": {
+  "vehicle": "Priced preferred (Series C) or SPV",
+  "vehicleWhy": "At this stage, investors normally buy preferred stock at a set price, which gets paid back before common stock in a weak sale. A smaller investor would more likely join through an SPV, a pooled vehicle that makes one investment. A SAFE suits much earlier companies.",
+  "entry": "~$1B, only with current revenue data",
+  "entryWhy": "The last price is eight months old. Paying the same price could be attractive if revenue has grown a lot since, and expensive if it has not. See current ARR and retention before agreeing to any step-up.",
+  "scenarios": [
+   {"label": "Your entry", "show": "$1B", "val": 1.0, "note": "Same as the Series B valuation."},
+   {"label": "3x after dilution", "show": "~$4.3B", "val": 4.3, "note": "$1B x 3 ÷ 0.7, assuming 30% dilution because several more rounds are likely."},
+   {"label": "4x after dilution", "show": "~$5.7B", "val": 5.7, "note": "$1B x 4 ÷ 0.7. Close to ServiceTitan's whole market value of about $6.66B."}
+  ],
+  "justify": [
+   {"t": "~$430M of ARR", "d": "At 10x revenue, a $4.3B exit needs $430M. At ServiceTitan's 5.8x, it needs about $740M."},
+   {"t": "Much bigger customers", "d": "$430M is about 14,300 customers at $30,000 a year, or 5,700 at the $75,000 that Sacra estimates for Netic."},
+   {"t": "Net revenue retention above 120%", "d": "That means existing customers spend 20% more each year even after counting those who leave. It would show rollouts and new products are working."},
+   {"t": "Less reliance on ServiceTitan", "d": "A healthy share of new customers on other systems, plus long-term data access agreements, so one partner cannot switch off growth."}
+  ]
+ },
+ "qhint": "Think about who controls the contractor's data, what happens to the price of an answered call over the next three years, and how many contractors are big enough to pay up.",
+ "partnerQs": [
+  "What is ARR today, and how much comes from your ten largest private equity platforms?",
+  "When you compete directly with ServiceTitan's $2.75-a-call agent, how often do you win, and why?",
+  "Of customers who signed in 2024, how many are still paying, and are they paying more or less?",
+  "What does one answered call cost you all in, and how has the price you charge per call changed over the past year?",
+  "What contract protects your access to ServiceTitan's data, and what would you do if it ended in 90 days?"
+ ],
+ "sources": [
+  {"t": "Fortune: How a chance encounter in Texas sparked a $1 billion startup (Apr 27, 2026)", "u": "https://fortune.com/2026/04/27/avoca-ai-agents-missed-calls-hvac-plumbing-roofing-kleiner-perkins-chen-shrivastava-braswell/"},
+  {"t": "AI Insider: Avoca funding press release (Apr 29, 2026)", "u": "https://theaiinsider.tech/2026/04/29/avoca-closes-125m-at-1b-valuation-to-power-americas-services-economy-with-ai/"},
+  {"t": "Homepros: interview with Avoca's co-founders on churn and ServiceTitan (May 19, 2026)", "u": "https://homepros.news/avoca-co-founders-on-a-1-billion-valuation-tomorrows-csrs-and-ais-trust-dilemma/"},
+  {"t": "Macha: what is known about Avoca's pricing (updated Oct 2026)", "u": "https://www.getmacha.com/blog/avoca-ai-pricing-explained"},
+  {"t": "Sacra: Netic profile, customer size and rival platforms", "u": "https://sacra.com/c/netic"},
+  {"t": "SiliconANGLE: Yelp to acquire Hatch (Jan 22, 2026)", "u": "https://siliconangle.com/2026/01/22/yelp-acquire-ai-lead-management-startup-hatch-300m/"}
+ ]
+}
