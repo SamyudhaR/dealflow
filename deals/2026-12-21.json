@@ -1,0 +1,116 @@
+{
+ "name": "Loyal",
+ "sector": "Animal health · Dog longevity drugs",
+ "stage": "Series C (pre-revenue)",
+ "hq": "San Francisco, CA",
+ "signal": "Emerging",
+ "oneLiner": "A drug company trying to win the first FDA approval for a pill that helps dogs live longer, healthier lives.",
+ "tiles": [
+  {"b": "$614M", "strong": "Valuation (est.)", "span": "Series C, Feb 2026, from share filings reported by Forge"},
+  {"b": "2 of 3", "strong": "FDA sections accepted", "span": "for lead drug LOY-002; manufacturing is left"},
+  {"b": "1,300", "strong": "Dogs in the trial", "span": "at about 70 vet clinics; results are years away"}
+ ],
+ "what": [
+  "Loyal develops prescription drugs meant to slow aging in dogs. Its lead drug, LOY-002, is a daily beef-flavored pill for dogs aged 10 and up that weigh at least 14 pounds. It aims to copy some of the benefits of eating fewer calories, without cutting food. Two more drugs, LOY-001 (an injection given by a vet) and LOY-003 (a daily pill), target large breeds by lowering growth hormones linked to shorter lives.",
+  "Founder and CEO Celine Halioua started Loyal in late 2019, after working at Laura Deming's Longevity Fund. The idea was to pick the animal where a longevity drug could be proven fastest. Dogs age quickly, live in our homes, and get many of the same age-related diseases we do.",
+  "Why now: a pathway called expanded conditional approval lets a company sell an animal drug before the final proof is in, if it shows the drug is safe, well made and has a 'reasonable expectation' of working. LOY-002 has cleared the effectiveness step (February 2025) and the safety step (announced January 2026). On December 17, 2026, Loyal still described the manufacturing submission as 'upcoming'."
+ ],
+ "how": [
+  "Loyal has nothing on the market yet, so it has no product sales today. The plan is a repeat prescription: a vet prescribes, the owner pays every month, and Loyal sells the drug to clinics and pharmacies. Halioua has said she hopes the average dog can take LOY-002 for under $100 a month, with cost depending on size. No final price has been set.",
+  "Vets are the gatekeepers, so go-to-market starts with teaching them. Loyal says its continuing education reached more than 6,500 vets in 2026. Owner demand is the second engine: over 12,000 people emailed asking to join the trial, according to Fortune.",
+  "Most US pet owners pay out of pocket, which cuts both ways. Loyal does not have to win over big insurers as a human drug company does, but every sale depends on a family deciding the monthly bill is worth it for a benefit they cannot see."
+ ],
+ "unit": [
+  {"k": "Price to the owner per month", "v": "Up to ~$100", "note": "Company target, not a final price. Larger dogs are likely to cost more."},
+  {"k": "Loyal's share per month", "v": "~$60", "note": "Illustrative: we assume the clinic or pharmacy and distributor keep about 40% of the $100."},
+  {"k": "Cost to make and ship", "v": "~$17 a month", "note": "Illustrative. Covers tablets, packaging, quality testing and shipping."},
+  {"k": "Gross margin", "v": "~72%", "note": "Illustrative: ($60 - $17) ÷ $60. Zoetis, the industry leader, earns about 72%. Sacra says Loyal aims for over 50%."},
+  {"k": "CAC and payback", "v": "~$300, ~7 months", "note": "Illustrative: assumed vet sales and marketing cost per dog ÷ $43 monthly gross profit. CAC is the cost to win one customer."},
+  {"k": "Lifetime value", "v": "~$1,290", "note": "Illustrative: $43 x 30 months on the drug, about 4.3x CAC. Senior dogs have a limited number of months left to treat."}
+ ],
+ "unitTake": "It hinges on how long owners keep paying for a benefit they cannot see. If the average dog stays on the pill for 10 months instead of 30, lifetime value falls from $1,290 to $430 and barely covers the $300 cost of winning that customer.",
+ "numbers": [
+  {"k": "Valuation", "v": "$614M post-money (est.)", "note": "From Forge data based on share filings, as cited by Sacra. Loyal has not announced a figure. Post-money means after the new cash went in."},
+  {"k": "Prior valuation", "v": "$283M (est.)", "note": "Series B, March 2024, per Multiples.vc. The step-up is $614M ÷ $283M = about 2.2x in two years. We found no price for the 2025 round."},
+  {"k": "Revenue", "v": "No product sales yet", "note": "No drug is approved for sale. LOY-002 still needs its manufacturing section accepted."},
+  {"k": "Total raised", "v": "$250M+", "note": "Company figure. Third-party trackers show less, between about $217M and $237M."},
+  {"k": "Gross margin", "v": "Not applicable yet", "note": "Sacra reports a target above 50%. Zoetis's was 71.65% over the past 12 months."},
+  {"k": "Revenue multiple", "v": "None; ~9x a guess at future sales", "note": "Illustrative: if 100,000 dogs paid Loyal $60 a month, sales would be $72M a year, and $614M ÷ $72M = 8.5x. Loyal has zero paying dogs today."},
+  {"k": "Public comps: Zoetis and Elanco", "v": "~3.4x and ~2.6x sales", "note": "Zoetis: $32.64B market cap ÷ $9.49B sales. Elanco: $13.54B ÷ $5.15B. StockAnalysis, December 2026. Zoetis's market cap is down about 39% in a year."}
+ ],
+ "rounds": [
+  {"round": "Series C", "date": "Feb 2026", "amount": "$100M", "valuation": "$614M post-money (est.)", "who": "Led by age1, with Baillie Gifford and existing investors", "latest": true, "note": "age1 grew out of the Longevity Fund, where Halioua used to work and which backed Loyal early. Ask how much of the price was set by new outside investors."},
+  {"round": "Series B-2", "date": "Feb 2025", "amount": "$22M", "valuation": "Not disclosed", "who": "Led by Valor Equity Partners (Multiples.vc also lists Collaborative Fund as a lead)", "latest": false, "note": "Came around the time the FDA accepted LOY-002's effectiveness section."},
+  {"round": "Series B", "date": "Mar 2024", "amount": "$45M", "valuation": "$283M (est.)", "who": "Led by Bain Capital Ventures", "latest": false, "note": "Funded the large clinical trial. At that point product launches were expected in 2025, per Multiples.vc."},
+  {"round": "Series A extension", "date": "Apr 2022", "amount": "$20M (est.)", "valuation": "Not disclosed", "who": "Not disclosed", "latest": false, "note": "Per Multiples.vc."},
+  {"round": "Series A", "date": "Sep 2021", "amount": "$27M", "valuation": "Not disclosed", "who": "Led by Khosla Ventures", "latest": false, "note": "Brought the total to $38M including an $11M seed round."}
+ ],
+ "upcoming": "We found no newer round as of December 21, 2026. The event to watch is the manufacturing submission for LOY-002, followed by the FDA's review, which Loyal's materials point to in 2027. A launch needs a sales force and inventory, so a Series D around approval would make sense, with age1, Baillie Gifford, Bain Capital Ventures and Khosla as natural participants. A large animal health company could also offer a distribution deal. Both are our guesses, not reports.",
+ "market": [
+  "The US has about 87.3 million dogs, according to the American Veterinary Medical Association's 2025 figures. If 15% are old enough and heavy enough for LOY-002 (our assumption), that is about 13 million dogs. At $720 a year to Loyal, the theoretical ceiling is about $9.4B a year. Nobody reaches the ceiling: 5% of those dogs would be about 655,000 dogs and $470M a year.",
+  "That is large for this industry. Zoetis, the biggest animal health company, sells about $9.5B a year across all its products and species. Loyal's share is zero today because this drug category does not exist yet. The near-term backdrop is soft: Zoetis said US dog visits to vets fell about 5% in its third quarter of 2026, and fewer visits mean fewer chances to prescribe."
+ ],
+ "competitors": [
+  {"t": "Leap Years (Animal Biosciences)", "d": "An anti-aging chew sold now as a supplement, without FDA drug approval. Tested in a placebo-controlled trial at NC State, but it does not carry an approved lifespan claim."},
+  {"t": "Dog Aging Project (rapamycin)", "d": "A research program testing an existing drug in dogs aged 7 and up. If it works, vets might have a cheaper alternative."},
+  {"t": "Rejuvenate Bio and Genflow", "d": "Gene therapy approaches, which could mean one treatment instead of a daily pill. Earlier stage, and likely expensive."},
+  {"t": "Zoetis, Elanco, Boehringer Ingelheim", "d": "Giants with sales teams already inside vet clinics. They focus on treating disease today, but could buy or copy a proven category."}
+ ],
+ "moat": [
+  "The lead is mostly regulatory. All three Loyal drugs have had their effectiveness case accepted by the FDA, and trade publication The Underbite says no other company has filed a comparable package for dog longevity. A rival would need years of studies to catch up. The trial, with 1,300 dogs and millions of data points, is also hard and slow to copy.",
+  "The lead is not permanent. Conditional approval lasts one year at a time and can be renewed only four times, so Loyal has at most five years to prove the drug works. Its work also shows competitors which evidence the FDA will accept."
+ ],
+ "ip": [
+  "LOY-003 is not Loyal's own invention: Crinetics Pharmaceuticals granted it a worldwide exclusive veterinary license to a compound called CRN01941. We did not find the royalty terms. We also could not confirm which patents cover LOY-002 or when they expire, so treat that as an open question. Ask for the patent list, expiry dates, and whether vets could legally use a cheap generic with a similar effect."
+ ],
+ "risks": [
+  {"t": "The drug may not work well enough", "d": "A 'reasonable expectation' is not proof. The trial runs at least four years and is blinded, so even Loyal does not yet know whether treated dogs live longer."},
+  {"t": "Timelines keep slipping", "d": "Launches were once expected in 2025. Now the last major section for LOY-002 is still to be submitted in late December 2026. Every delay burns cash."},
+  {"t": "Manufacturing", "d": "The remaining FDA step is proving that every batch is made the same way. It sounds routine, but it is the one thing between Loyal and its first sale."},
+  {"t": "Owners may stop paying", "d": "An itchy dog gets visibly better on medicine. A dog that is aging a little more slowly looks the same, which makes a bill of up to $100 a month easy to cancel."},
+  {"t": "Buyers are worth less now", "d": "Zoetis has lost about 39% of its market value in a year. Lower valuations for likely acquirers can mean lower exit prices."}
+ ],
+ "opps": [
+  {"t": "Creating a category", "d": "LOY-002 would be the first drug approved to extend lifespan in any species. Being first can make Loyal the name vets and owners remember."},
+  {"t": "Three shots on goal", "d": "LOY-001 and LOY-003 target large dogs through a different biological pathway, so one failure does not have to sink the company."},
+  {"t": "Selling while proving", "d": "Conditional approval would let revenue start before the big trial ends, which could reduce how much new equity Loyal needs."},
+  {"t": "Data for human aging", "d": "Dogs share our homes and many of our diseases. The trial data could interest human drug makers, although we would pay little for that today."}
+ ],
+ "caveat": [
+  "It could be a very good business: a monthly prescription, potentially drug-like margins, customers who love the patient, and no big insurer in the middle. Two of the three major FDA sections for the lead drug are done, and rivals are years behind on the same path.",
+  "That does not make it a good investment at $614M or more. You would be paying for a company with no product sales, an unfinished approval and a key trial that could still fail. If you think there is a 40% chance of a $3B outcome and otherwise almost nothing (our illustration), the average outcome is $1.2B before dilution, or about $740M after 40% dilution. That is only about 1.2x the entry price, for years of waiting."
+ ],
+ "invest": {
+  "vehicle": "Priced preferred, ideally paid in milestones",
+  "vehicleWhy": "Preferred stock gets paid back before common stock if the company sells cheaply, which matters when one trial can decide the outcome. Paying in stages, called tranches, means part of the money arrives only after a goal such as conditional approval. A smaller investor would more likely use an SPV (a pooled vehicle for one deal) or buy existing shares from an early holder, called a secondary.",
+  "entry": "~$614M, before approval",
+  "entryWhy": "Matching the last price is reasonable: a third FDA effectiveness acceptance arrived since February, but the manufacturing filing has taken longer than hoped. Paying a big step-up before approval means taking the risk without being paid for it.",
+  "scenarios": [
+   {"label": "Your entry", "show": "$614M", "val": 0.614, "note": "Same as the estimated Series C post-money valuation."},
+   {"label": "3x after dilution", "show": "~$3.1B", "val": 3.07, "note": "$614M x 3 ÷ 0.6, assuming 40% dilution because a drug launch needs a lot more capital."},
+   {"label": "4x after dilution", "show": "~$4.1B", "val": 4.09, "note": "$614M x 4 ÷ 0.6. Roughly 30% of Elanco's entire market value of $13.5B."}
+  ],
+  "justify": [
+   {"t": "~$510M to $770M of yearly sales", "d": "At 6x sales, a $3.1B exit needs about $510M. At 4x, still above Zoetis's 3.4x, it needs about $770M."},
+   {"t": "700,000+ dogs on the drug", "d": "$510M ÷ $720 a year is about 710,000 dogs, or roughly 5% of our 13 million estimate. $770M needs about 1.07 million dogs, or 8%."},
+   {"t": "Full FDA approval", "d": "The trial must show a real gain in lifespan. It was designed to detect a difference of at least one year. Without full approval, sales must stop within five years of conditional approval."},
+   {"t": "Most dogs still on it after a year", "d": "Refill rates are the early test. They will show whether owners value the drug long before the lifespan data arrives."}
+  ]
+ },
+ "qhint": "Think about what has truly been proven so far, what a dog owner will notice after six months of paying, and who captures the value if the science works.",
+ "partnerQs": [
+  "What exactly is left in the manufacturing submission, when will you file it, and what caused the delay?",
+  "How many months of cash do you have if conditional approval slips by a year?",
+  "What data do you have on how many owners would pay $100 a month, and how many would still be paying a year later?",
+  "Which patents protect LOY-002, when do they expire, and what stops a vet from prescribing a cheaper drug with a similar effect?",
+  "If the trial shows three extra months of life instead of a year, do you still have a business?"
+ ],
+ "sources": [
+  {"t": "Loyal: The State of Loyal: 2026 (Dec 17, 2026)", "u": "https://loyal.com/posts/state-of-loyal-2026"},
+  {"t": "Loyal: $100M Series C led by age1 (Feb 11, 2026)", "u": "https://loyal.com/posts/series-c-announcement"},
+  {"t": "Sacra: Loyal valuation, business model and competition", "u": "https://sacra.com/c/loyal"},
+  {"t": "Multiples.vc: Loyal funding history and 2024 valuation", "u": "https://multiples.vc/private-comps/loyal"},
+  {"t": "Fortune: the dog longevity pill and the STAY study (Apr 11, 2026)", "u": "https://fortune.com/2026/04/11/dog-lifespan-longevity-loyal-drug-fda/"},
+  {"t": "StockAnalysis: Zoetis market value and sales (Dec 2026)", "u": "https://stockanalysis.com/stocks/zts/"}
+ ]
+}
