@@ -1,0 +1,116 @@
+{
+ "name": "Kin Insurance",
+ "sector": "Insurance · Homeowners in disaster-prone states",
+ "stage": "Series E",
+ "hq": "Chicago, IL",
+ "signal": "Emerging",
+ "oneLiner": "A home insurer that sells directly to homeowners in hurricane, wildfire and hail country, and earns fees for running the insurance instead of owning most of the risk.",
+ "tiles": [
+  {"b": "$2.05B", "strong": "Valuation", "span": "Series E, Sep 2025: $2B pre-money plus $50M raised"},
+  {"b": "$63.7M", "strong": "Q3 2026 revenue", "span": "up 24% from a year earlier"},
+  {"b": "94%", "strong": "Gross margin", "span": "but it excludes marketing and the insurance losses themselves"}
+ ],
+ "what": [
+  "Kin sells home insurance online and by phone, without outside agents, in places where many insurers have pulled back. It lists 14 states, including Florida, Texas, California and Louisiana, which it says make up half of the US home insurance market. It uses data about each property to price the risk of that specific house. It has also started selling auto insurance and home financing to the same customers.",
+  "Kin launched in Chicago in 2016. CEO Sean Harper and CTO Lucas Ward are co-founders, and several sources also name Sebastian Villarreal. It tried to go public by merging with a SPAC (a listed shell company) in 2021, but both sides called it off in January 2022, blaming market conditions.",
+  "Why now: home insurance swung from crisis to profit. AM Best says US home insurers made a $16.5B underwriting profit in 2025, their first in seven years. Florida's legal reforms also cut lawsuits sharply. That is good news for Kin's results, but it also attracts competitors and pushes prices down."
+ ],
+ "how": [
+  "Kin does not work like a traditional insurer. Policies are issued by two 'reciprocal exchanges', which are insurance pools owned by their policyholders. Kin manages them and collects fees for selling, servicing and handling claims. In Q3 2026 the exchanges and partners wrote $199.9M of premium, and Kin's revenue was $63.7M, or about 32 cents per premium dollar (our arithmetic).",
+  "Think of it as two businesses in one. The renewal business is very profitable: $44.3M of revenue and a 50% margin in Q3 2026, by Kin's own measure. Kin spends that profit on winning new customers. Growth spending was $44.1M in the quarter, up 74%, which pushed overall adjusted EBITDA to a $3.7M loss. EBITDA is a rough measure of operating profit, and 'adjusted' means the company removed some costs.",
+  "Selling direct means Kin does not pay an agent a commission every year. It pays upfront for advertising instead, then earns the money back as customers renew. This is why investors compare it to a subscription business."
+ ],
+ "unit": [
+  {"k": "Average new home premium", "v": "$2,303 a year", "note": "Reported by Kin for Q3 2026. This goes mostly to the insurance pool, not to Kin."},
+  {"k": "Kin's first-year revenue per home", "v": "~$690", "note": "Illustrative: $19.5M growth revenue ÷ $65.0M new premium = 30%, times $2,303."},
+  {"k": "CAC (cost to win one customer)", "v": "~$1,560", "note": "Illustrative: $44.1M growth spending ÷ $65.0M new premium = $0.68 per premium dollar, times $2,303. This mixes home and auto sales."},
+  {"k": "Yearly profit once renewed", "v": "~$380", "note": "Illustrative: renewal revenue is about 33% of premium ($44.3M ÷ $134.9M), or $756, times Kin's 50% baseline margin."},
+  {"k": "Payback", "v": "~3.4 years", "note": "Illustrative: about $650 gross profit in year one, then ~$380 a year until the $1,560 is recovered."},
+  {"k": "Lifetime value", "v": "~$4,050, or 2.6x CAC", "note": "Illustrative: assumes 90% of customers stay each year forever and ignores the time value of money, so it flatters the result."}
+ ],
+ "unitTake": "It hinges on the cost of winning a customer and how long they stay. Growth spending per dollar of new premium rose from about $0.52 to $0.68 in a year by our arithmetic, so each new customer is getting more expensive just as Kin accelerates.",
+ "numbers": [
+  {"k": "Valuation", "v": "~$2.05B post-money", "note": "$2B pre-money (before the new cash) plus $50M, September 2025. We found no newer priced equity round."},
+  {"k": "Prior valuation", "v": "$1.1B", "note": "Kin said Series E nearly doubled it. $2B ÷ $1.1B = about 1.8x."},
+  {"k": "Revenue", "v": "$201.6M in 2025; ~$233M last 12 months (est.)", "note": "The 12-month figure is our estimate: 2025 revenue plus the year-over-year gains in Q1, Q2 and Q3 2026, using Kin's reported growth rates."},
+  {"k": "Growth", "v": "24% in Q3 2026", "note": "Up from 16% in Q2 2026, but below 29% for all of 2025. It took a 74% jump in growth spending to speed up."},
+  {"k": "Gross margin", "v": "94%", "note": "Kin subtracts only customer service and in-house claims staff. Marketing and disaster losses are not in this number."},
+  {"k": "Revenue multiple", "v": "~8.8x (est.)", "note": "$2.05B ÷ $0.233B = 8.8x. Against the $740.5M of premium in force, it is about 2.8x."},
+  {"k": "Public comps: Lemonade and Slide", "v": "~3.1x and ~2.1x revenue", "note": "Lemonade: $3.43B ÷ $1.12B. Slide: $3.09B ÷ $1.48B. StockAnalysis, December 22, 2026. Both count premiums as revenue while Kin counts fees, so this is not a like-for-like comparison."}
+ ],
+ "rounds": [
+  {"round": "Series E", "date": "Sep 2025", "amount": "$50M equity", "valuation": "$2B pre-money", "who": "Led by QED Investors and Activate Capital", "latest": true, "note": "Closed with a $200M debt facility led by Wellington Management. $145M of that repaid older debt, so the new money across both deals was $105M."},
+  {"round": "Series D extension", "date": "Sep 2023", "amount": "$33M", "valuation": "Over $1B (press)", "who": "Led by QED Investors", "latest": false, "note": "Brought Series D to $142M. Axios reported unicorn status, meaning a value above $1B."},
+  {"round": "Series D, later close", "date": "Announced Mar 2023", "amount": "$15M", "valuation": "Not disclosed", "who": "Geodesic Capital, QED Investors and others", "latest": false, "note": "Brought Series D to $109M at that point."},
+  {"round": "Series D, first close", "date": "Mar 2022", "amount": "$82M", "valuation": "Not disclosed", "who": "Led by QED Investors", "latest": false, "note": "Raised weeks after the SPAC merger was cancelled."},
+  {"round": "Series C", "date": "2021", "amount": "$69M to $80M", "valuation": "Not disclosed", "who": "Not confirmed in our sources", "latest": false, "note": "Press reports disagree on the size."}
+ ],
+ "upcoming": "We found no announced Series F or IPO filing as of December 22, 2026. An IPO is the event to watch: Harper said in 2022 that Kin would go public when the time was right, and home insurer Slide now gives public investors a direct comparison. QED, Activate and Wellington would be natural participants in any private round first, though that is our guess. Also watch the June 2027 reinsurance renewal and whether growth spending falls. Two data sites list a $335M debt deal in April 2026, but we could not confirm it.",
+ "market": [
+  "US homeowners insurance brought in about $189B of premium in 2025, according to AM Best data cited by Beinsure. Kin's exchanges had $740.5M in force at September 30, 2026, so its share is roughly 0.4%. State Farm alone had about 19% in 2024. Florida ($18.8B) and Texas ($20.5B) are two of the largest states and both are core Kin markets.",
+  "Remember that Kin keeps only about a third of each premium dollar as revenue. Winning 1% of the market would mean about $1.9B of premium but only about $600M of revenue. The price cycle matters too: in September 2026 Kin cut South Florida rates by more than 20%. Lower prices help win customers, but they also shrink Kin's fee per home."
+ ],
+ "competitors": [
+  {"t": "Slide", "d": "A public, technology-focused home insurer in Florida. It is solidly profitable, with about $583M of net income on $1.48B of revenue, and trades at only about 6x earnings."},
+  {"t": "Lemonade", "d": "A public digital insurer selling renters, home, pet and car cover. Q3 2026 premium in force grew 34% to $1.55B, but it still loses money."},
+  {"t": "State Farm, Allstate and USAA", "d": "The three largest US home insurers. They have famous brands, and State Farm and Allstate can bundle home and auto cheaply. They can return to risky states when profits look good."},
+  {"t": "Regional specialists and state-backed insurers", "d": "Local Florida and Gulf Coast carriers, plus last-resort insurers such as Citizens in Florida. They compete for the same homes and often sell through local agents."}
+ ],
+ "moat": [
+  "The best evidence of an advantage is customer loyalty and losses. Kin says 91% of customers renew when offered a renewal. Its exchanges' adjusted loss ratio, the share of premium paid out in claims under Kin's definition, was 25.3% through September 2026. Selling direct also gives Kin the customer relationship, which an agent would normally own.",
+  "Be careful, though. There were no net hurricane losses in Q3 2026, and the whole industry is having good years. Property data and pricing models can be bought or copied. The harder things to copy are state licenses, a record with reinsurers, and years of claims data from risky homes. A calm period cannot tell you how much of the result is skill."
+ ],
+ "ip": [
+  "We did not find a meaningful patent portfolio in our research, so treat this as a trade secret business. What matters is the pricing model, the claims history behind it and the sales software. Ask who owns the data: Kin the company, or the policyholder-owned exchanges it manages."
+ ],
+ "risks": [
+  {"t": "One very bad storm", "d": "Reinsurance, which is insurance for insurers, covers more than $1.9B for the 2026 to 2027 season. But a huge storm or several in a row could drain the exchanges and make future cover expensive. Kin's fees depend on healthy exchanges."},
+  {"t": "Falling prices", "d": "Kin earns a share of premium. When rates drop, as they did in South Florida, it must win more homes just to stand still."},
+  {"t": "Rising cost of growth", "d": "Growth spending rose 74% while new premium rose 33%. If that gap persists, payback gets longer and the subscription-style story weakens."},
+  {"t": "Regulators and conflicts of interest", "d": "Kin earns more when fees are higher, but policyholders own the pools that pay those fees. State regulators can question the arrangement or limit rates."},
+  {"t": "Home-made profit measures", "d": "The 50% baseline margin leaves out all growth spending. Kin's reported results also exclude the exchanges, so you must read both sets of accounts."}
+ ],
+ "opps": [
+  {"t": "Renewals that fund growth", "d": "The renewal business produced $22.1M of baseline adjusted EBITDA in one quarter. Kin could slow its spending and show a profit, which gives it choices."},
+  {"t": "Sell more to the same home", "d": "Kin reported about 10% of customers adding auto or home financing within months of launch. A second product costs less to sell than winning a new household."},
+  {"t": "Cheaper protection", "d": "Kin's exchanges renewed their reinsurance at a cost 25% lower in June 2026, against a 15% to 20% drop in the wider market. That leaves room to cut prices or build reserves."},
+  {"t": "Plenty of room", "d": "At about 0.4% of the market, Kin does not need to beat State Farm to become much larger."}
+ ],
+ "caveat": [
+  "It is a good business in several ways. Customers must have insurance if they have a mortgage, about nine in ten renew, and the fee model needs less of Kin's own capital than owning the risk. The renewal book is profitable enough to pay for most of the growth.",
+  "That does not make it a good investment at $2.05B. You would pay about 8.8x revenue when public insurers trade at about 2x to 3x, even if part of that gap is accounting. Suppose revenue grows 20% a year for five years to about $580M and a buyer pays 4x: the company is worth $2.3B. After 20% dilution, you get back about 0.9x your money. Good execution is already in the price."
+ ],
+ "invest": {
+  "vehicle": "Priced preferred, or a discounted secondary",
+  "vehicleWhy": "Kin is too mature for a SAFE, which suits companies without a clear price. New preferred stock gets paid back before common stock if the exit disappoints. A secondary means buying existing shares from an employee or early investor, often at a discount, but usually with fewer protections. Either way, remember that lenders on the $200M facility get paid before any shareholder.",
+  "entry": "~$2.05B or lower",
+  "entryWhy": "Quarterly revenue is 24% higher than it was around the time of the Series E, so a flat price already means a cheaper multiple than those investors paid. With public insurers trading well below 8.8x revenue and customer costs rising, we would resist a step-up.",
+  "scenarios": [
+   {"label": "Your entry", "show": "$2.05B", "val": 2.05, "note": "Same as the September 2025 post-money valuation."},
+   {"label": "3x after dilution", "show": "~$7.7B", "val": 7.69, "note": "$2.05B x 3 ÷ 0.8, assuming new shares shrink your stake by 20% before exit."},
+   {"label": "4x after dilution", "show": "~$10.3B", "val": 10.25, "note": "$2.05B x 4 ÷ 0.8. That is about 3x Lemonade's market value today."}
+  ],
+  "justify": [
+   {"t": "~$1.5B to $1.9B of yearly revenue", "d": "A $7.7B exit needs about $1.5B of revenue at 5x or $1.9B at 4x. That is roughly 7 to 8 times today's level. At 20% growth, reaching $1.5B takes about 10 years."},
+   {"t": "~2.5% of the US home market", "d": "If Kin keeps 32 cents per premium dollar, $1.5B of revenue needs about $4.8B of premium. That is about 6.5 times today's $740.5M, unless auto and lending carry part of it."},
+   {"t": "Real profit, not baseline profit", "d": "At 20x earnings, $7.7B needs about $385M of net income a year after paying for growth, interest and stock compensation."},
+   {"t": "A major hurricane survived", "d": "Exchanges that stay strong, keep their reinsurers and keep 90% of customers after a severe season would prove the model better than any calm year."}
+  ]
+ },
+ "qhint": "Think about who really carries the loss when a hurricane hits, what a calm storm season hides, and what each new customer costs compared with a year ago.",
+ "partnerQs": [
+  "Growth spending rose 74% but new premium rose 33%. What did the extra money buy, and what is payback by channel and by product?",
+  "What share of premium comes from Florida, and what happens to your fees if a storm as large as Hurricane Andrew hits Miami?",
+  "Show me the full accounts for Kin and the exchanges side by side. How much has Kin lent or contributed to the exchanges, and could it be asked for more?",
+  "If home insurance prices fall another 20%, how many more policies do you need to keep revenue flat?",
+  "Slide trades at about 2x revenue and 6x earnings. Why should public investors pay several times more for Kin?"
+ ],
+ "sources": [
+  {"t": "Insurance Edge: Kin Q3 2026 results (Nov 12, 2026)", "u": "https://insurance-edge.net/2026/11/12/latest-q3-2026-results-posted-by-kin-insurance/"},
+  {"t": "Kin: full-year 2025 results (Feb 23, 2026)", "u": "https://www.kin.com/news/kin-fy-2025-revenue-climbs/"},
+  {"t": "Kin: Series E and debt financing (Sep 8, 2025)", "u": "https://www.kin.com/news/series-e-financing/"},
+  {"t": "Insurance Business: 25% reinsurance rate cut (Jul 1, 2026)", "u": "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/kins-reciprocal-exchanges-secure-25-reinsurance-rate-cut-580923.aspx"},
+  {"t": "Insurance Journal: AM Best on US home insurers' 2025 profit (Oct 19, 2026)", "u": "https://www.insurancejournal.com/magazines/mag-features/2026/10/19/889118.htm"},
+  {"t": "StockAnalysis: Slide market value and revenue (Dec 22, 2026)", "u": "https://stockanalysis.com/stocks/slde/"}
+ ]
+}
