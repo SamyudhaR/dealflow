@@ -1,0 +1,113 @@
+{
+ "name": "Meadow Memorials",
+ "sector": "Death care · Online cremation",
+ "stage": "Series A",
+ "hq": "New York, NY (per Crunchbase News; largest operation is in California)",
+ "signal": "Niche, under the radar",
+ "oneLiner": "A licensed funeral provider with no funeral parlors, which lets families arrange a cremation online or by phone for a clear price of about $1,300.",
+ "tiles": [
+  {"b": "$9M", "strong": "Series A", "span": "reported March 2026, led by Lachy Groom and Haystack"},
+  {"b": "3x", "strong": "Revenue growth", "span": "2024 to 2025, per the company, which aimed to triple again in 2026"},
+  {"b": "400+", "strong": "Families in one month", "span": "February 2026, per the company"}
+ ],
+ "what": [
+  "When someone dies, the family usually calls a local funeral home, visits in person and learns the price late. Meadow replaces that with a website and a phone line open day and night. It collects the body, files the death certificate and other paperwork, arranges the cremation and returns the ashes. This is called direct cremation, meaning cremation without a formal service at a funeral home first. Meadow can also help plan a memorial in a place such as a chapel or restaurant.",
+  "Sam Gerstenzang, who led consumer payments product teams at Stripe, and Emma Gilsanz launched Meadow in January 2024. It came out of their own firm, Boulton & Watt, which starts companies and funds their first round. The pair also co-founded Moxie, which helps nurses open medical spas. Meadow says it became the largest independent funeral provider in California in under two years. That is a company claim, so ask how it is measured.",
+  "Why now: cremation has overtaken burial. The National Funeral Directors Association (NFDA) projected a 63.4% US cremation rate for 2025, against 31.6% for burial. Cremation needs no casket or grave, so a provider can work without a showroom. After starting in California, Meadow now also lists service areas in Texas, Washington, Arizona and Oregon."
+ ],
+ "how": [
+  "Meadow charges one fee per cremation: $995 for the basic plan or $1,295 for the most popular one. Extras include $600 for a one-hour viewing to identify the person. For comparison, the NFDA's 2023 median price for a funeral with a viewing and cremation was $6,280. That is a much fuller service, so it is not a like-for-like saving.",
+  "Nearly a third of the business is pre-planning, also called preneed: people arrange and pay for their own cremation ahead of time. This wins customers before a rival can. But the money is not simply profit today, because Meadow still owes the service years later. States often require such money to be held in trust or backed by insurance. Ask where the cash sits and when it counts as revenue.",
+  "Press coverage calls the model asset-light, meaning Meadow avoids owning expensive buildings. Its offices are for administration and are not open to the public. The trade-off is that it must find families through search ads, reviews and referrals instead of a familiar building on Main Street. Its marketing spend is not disclosed."
+ ],
+ "unit": [
+  {"k": "Price per family", "v": "$1,295", "note": "The published price of Meadow's most popular plan. A basic plan costs $995."},
+  {"k": "Cost to serve", "v": "$750", "note": "Illustrative: transport $200, crematory $250, staff time $150, paperwork $75, urn and delivery $75."},
+  {"k": "Gross margin", "v": "42%, or $545", "note": "Illustrative: $1,295 minus $750. Meadow does not disclose its actual margin."},
+  {"k": "CAC (cost to win one family)", "v": "$300", "note": "Illustrative: advertising plus the sales time spent on calls that do not convert."},
+  {"k": "LTV (lifetime value)", "v": "$654, or 2.2x CAC", "note": "Illustrative: $545 plus 20% for referrals. There is almost no repeat purchase, so referrals within a family matter."},
+  {"k": "Families needed to cover overhead", "v": "About 12,200 a year", "note": "Illustrative: $3M of overhead ÷ $245 left per family after CAC. Meadow's February 2026 pace was about 4,800 a year."}
+ ],
+ "unitTake": "It hinges on the cost of winning each family, because most buy only once and the price is low. In our example, a rise in CAC from $300 to $500 cuts what is left per family from $245 to $45.",
+ "numbers": [
+  {"k": "Valuation", "v": "Not disclosed", "note": "No source we read gives one. For practice we use $45M after the money: $9M ÷ 20%, assuming the round sold a typical 20% stake (illustrative)."},
+  {"k": "Prior valuation", "v": "Not disclosed", "note": "The $2M seed in 2024 was led by the founders' own firm, so it was not an outside test of the price."},
+  {"k": "Revenue", "v": "~$6.2M a year (est.)", "note": "Our estimate: 400 families x $1,300 x 12 months, using February 2026. Meadow has not published dollar revenue. If some of the 400 were pre-planning customers, real revenue could be lower."},
+  {"k": "Growth", "v": "3x in 2025", "note": "Company claim, reported by Crunchbase News. It was also on track to triple in 2026, as of March. We found no later update."},
+  {"k": "Gross margin", "v": "Not disclosed", "note": "For scale, Service Corporation International (SCI) reported a 17.4% funeral gross margin in Q3 2026. It carries the cost of buildings that Meadow avoids."},
+  {"k": "Revenue multiple", "v": "~7.2x (illustrative)", "note": "$45M assumed valuation ÷ $6.24M estimated revenue = 7.2x. Both inputs are our assumptions."},
+  {"k": "Public comps: SCI and Carriage", "v": "~2.3x and ~1.3x sales", "note": "SCI: $10.30B market value ÷ $4.42B. Carriage: $523M ÷ $415M (StockAnalysis, Dec 24, 2026). Adding SCI's roughly $5.2B of debt lifts it to about 3.5x."}
+ ],
+ "rounds": [
+  {"round": "Series A", "date": "March 2026 (reported)", "amount": "$9M", "valuation": "Not disclosed", "who": "Led by Lachy Groom and Haystack", "latest": true, "note": "Pulse 2.0 reported $11M. That probably adds the $2M seed, since $9M + $2M = $11M."},
+  {"round": "Seed", "date": "2024", "amount": "$2M", "valuation": "Not disclosed", "who": "Boulton & Watt, the founders' own firm", "latest": false, "note": "Founders funding their own seed shows commitment, but it also means they may own an unusually large share."}
+ ],
+ "upcoming": "We found no announced Series B. If Meadow did triple again in 2026, a raise in 2027 would be a natural next step, with the current leads and consumer or services investors as logical candidates (our view, not reported). Watch whether Texas and Washington grow as California did. Possible later buyers include SCI, Carriage Services and Foundation Partners Group, which already bought the online cremation brands Tulip and Solace.",
+ "market": [
+  "IBISWorld puts US funeral home revenue at about $18.1B in 2026 (est.), and says it has shrunk 3.2% a year since 2021. The number of deaths is steady: 3,096,843 in 2025, per the CDC. At a 63.4% cremation rate, that is roughly 1.96 million cremations a year. Meadow's February pace of about 4,800 families a year would be only about 0.25% of them.",
+  "Be careful with the big number. If every one of those cremations cost $1,300, the whole market would be about $2.5B, not $18B. Low prices are what win Meadow customers, but they also shrink the market it is taking. The business is very fragmented: Mordor Intelligence says family and independent operators took about 75% of funeral home revenue in 2025 (est.)."
+ ],
+ "competitors": [
+  {"t": "SCI (Neptune Society, Trident Society)", "d": "The largest US operator. Its channel outside funeral homes handled 14,067 services in Q3 2026 at an average of $2,005 each."},
+  {"t": "Tulip and Solace", "d": "Online direct cremation brands bought by Foundation Partners Group, which also owns traditional funeral homes."},
+  {"t": "After.com", "d": "A venture-backed online cremation company founded in 2020. It raised a $10M Series A in 2024 and overlaps with Meadow in several western states."},
+  {"t": "Local funeral homes and crematories", "d": "Thousands of small operators with community trust. Many can offer a cheap cremation if a family asks."}
+ ],
+ "moat": [
+  "Today the moat is thin. A moat is an advantage that rivals cannot easily copy. Meadow has clear prices, good service by its own account and a brand that families can find online. State licenses and local transport networks slow down newcomers, but rivals already have them.",
+  "A stronger moat could come from density and pre-planning. More families in one city means shorter drives and better rates from crematories. Each prepaid plan is also a future customer who will not shop around. Look for proof that costs per family fall as a city matures."
+ ],
+ "ip": [
+  "We found no patents mentioned in our sources. The likely assets are software that handles paperwork and logistics, the brand, reviews and operating know-how. State funeral licenses are permissions to operate, not intellectual property, but they do take time to collect."
+ ],
+ "risks": [
+  {"t": "Advertising costs eat the margin", "d": "Rivals can bid for the same online searches at the moment of need. With a $1,300 price, there is little room for expensive ads."},
+  {"t": "One serious mistake", "d": "A mix-up, a delay or poor handling of remains would be devastating for a family and for the brand. Relying on outside partners makes quality control harder."},
+  {"t": "Pre-planning rules", "d": "SCI agreed to $23M in California civil penalties in 2024 over how it sold prepaid cremation plans. Rules vary by state, so each new state adds compliance work."},
+  {"t": "Low prices are easy to match", "d": "A larger operator could launch or discount an online brand and pay for it with profits from traditional funerals."},
+  {"t": "A sobering precedent", "d": "Farewill, a UK online wills and funerals startup, raised about $39M and agreed in 2024 to sell for about $16.8M in shares."}
+ ],
+ "opps": [
+  {"t": "Roll out city by city", "d": "Without parlors to build, a new area should need far less money than a traditional funeral home. The key question is how quickly each one pays back."},
+  {"t": "Grow pre-planning", "d": "It is already nearly a third of the business. Done carefully, it locks in future demand at a known price."},
+  {"t": "Sell more help around a death", "d": "Memorial events and estate settlement help could raise revenue per family without raising the cost of finding them."},
+  {"t": "A trusted alternative", "d": "Many families dislike unclear pricing. Federal rules still do not require funeral homes to post prices online, so openness remains a way to stand out."}
+ ],
+ "caveat": [
+  "It is a good business in several ways. Everyone will need the service at some point, demand does not depend on the economy, and customers are moving toward the product Meadow sells. It reports fast growth on only $11M raised, and customers pay when the pickup is scheduled, so there is little waiting for cash.",
+  "That does not make it a good investment at any price. Suppose you enter at our illustrative $45M, Meadow reaches $30M of revenue in five years, and it sells for 2x revenue, close to SCI's market value to sales. That is a $60M exit. After 45% dilution, you get back about 0.73x your money even though revenue grew almost fivefold. Paying a software price for a services company is the main trap."
+ ],
+ "invest": {
+  "vehicle": "Priced preferred",
+  "vehicleWhy": "Meadow has already raised a Series A, so a priced round fits best: you agree on a share price and get preferred stock, which is usually repaid before common stock in a weak sale. A SAFE, which is a promise of future shares with no price set now, suits earlier companies. A small convertible note, meaning a loan that turns into shares, could work as a bridge to a Series B.",
+  "entry": "About $45M post-money (illustrative)",
+  "entryWhy": "The real valuation is not disclosed. $45M assumes the $9M bought 20% of the company, or about 7.2x our revenue estimate. That is already double the 3.5x at which SCI trades including debt, so growth has to do the work. If 2026 revenue did triple, a new round would probably cost more.",
+  "scenarios": [
+   {"label": "Your entry", "show": "$45M", "val": 0.045, "note": "Illustrative: $9M ÷ 20%. The actual price is not public."},
+   {"label": "3x after dilution", "show": "$245M", "val": 0.245, "note": "$45M x 3 ÷ 0.55, assuming later rounds shrink your stake by 45%."},
+   {"label": "4x after dilution", "show": "$327M", "val": 0.327, "note": "$45M x 4 ÷ 0.55, using the same 45% dilution."}
+  ],
+  "justify": [
+   {"t": "About $70M of yearly revenue", "d": "At SCI's 3.5x including debt, a $245M exit needs $70M. That is about 11 times our estimate of the February 2026 pace."},
+   {"t": "About 54,000 families a year", "d": "$70M ÷ $1,300. That is about 2.7% of US cremations, and close to the yearly pace of SCI's whole channel outside funeral homes (14,067 x 4 = about 56,000)."},
+   {"t": "The model works outside California", "d": "Texas and Washington should reach similar margins and ad costs per family. Otherwise Meadow is a strong regional business, not a national one."},
+   {"t": "Real operating profit", "d": "At $70M of revenue, a 20% operating margin gives $14M. A $245M price would then be 17.5x operating profit, which still needs healthy growth to defend."}
+  ]
+ },
+ "qhint": "Think about what happens when a customer can buy only once, who controls the moment a family starts searching, and which type of company a buyer would compare this with.",
+ "partnerQs": [
+  "Of the 400 families in February, how many were cremations performed and how many were pre-planning sales? Show me revenue and cash for each.",
+  "What does it cost to win a family in Los Angeles compared with Houston, and how has that changed each quarter as you spend more?",
+  "Where is the prepaid money held in each state, who can touch it, and what happens to those families if Meadow fails?",
+  "Walk me through your worst service failure. Which partner was involved, how did you find out, and what changed?",
+  "If SCI cut Neptune's price to $995 tomorrow, why would a family still choose you, and what would your margin be?"
+ ],
+ "sources": [
+  {"t": "Crunchbase News: Meadow's $9M Series A (Mar 18, 2026)", "u": "https://news.crunchbase.com/venture/stripe-alum-raises-online-funeral-planning-startup-meadow/"},
+  {"t": "Meadow Memorials: pricing page", "u": "https://meadowmemorials.com/pricing"},
+  {"t": "SCI: third quarter 2026 results (SEC filing, Oct 28, 2026)", "u": "https://www.sec.gov/Archives/edgar/data/0000089089/000008908926000094/exhibit991q326earningsrele.htm"},
+  {"t": "NFDA: 2025 Cremation & Burial Report release", "u": "https://www.nfda.org/nfda-releases-2025-cremation-burial-report-comprehensive-insights-to-guide-the-future-of-funeral-service/"},
+  {"t": "CDC: Mortality in the United States, 2025 (Dec 17, 2026)", "u": "https://www.cdc.gov/nchs/data/databriefs/db581.pdf"},
+  {"t": "TechCrunch: Farewill acquired for $16.8M (Oct 17, 2024)", "u": "https://techcrunch.com/2024/10/17/uk-digital-end-of-life-services-startup-farewill-acquired-for-16-8m"}
+ ]
+}
