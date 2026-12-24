@@ -1,0 +1,115 @@
+{
+ "name": "Gradiant",
+ "sector": "Water · Industrial treatment for chip fabs and data centers",
+ "stage": "Series E",
+ "hq": "Boston, MA",
+ "signal": "Emerging",
+ "oneLiner": "An MIT spinout that designs, builds and services water plants for factories, and now does most of its core work for the chip fabs, data centers and power sites behind AI.",
+ "tiles": [
+  {"b": "$2B", "strong": "Valuation", "span": "Series E, May 2026, double its 2023 value"},
+  {"b": "~$150M", "strong": "2027 EBITDA forecast", "span": "company forecast, with most of it covered by signed orders"},
+  {"b": "90%+", "strong": "Core business tied to AI", "span": "chip fabs, data centers and the power sites that support them"}
+ ],
+ "what": [
+  "Factories need clean water going in and must deal with dirty water coming out. Gradiant designs, builds and services the plants that do both. Chip fabs are the hardest case: they need ultrapure water, which is water with almost every particle and mineral removed. Gradiant says its systems can recycle up to 99% of a fab's water in some cases. Customers named over the years include TSMC, Micron, Coca-Cola, Pfizer and Tesla.",
+  "Anurag Bajpayee and Prakash Govindan met this problem as PhD students at MIT and founded the company in 2013. MIT professor John Lienhard is also a co-founder. They began with oil and gas wastewater in Texas, then moved into electronics, food and medicine. Govindan is now CEO of Gradiant. Bajpayee is executive chairman and also runs Entropy, a new unit for its experimental technologies.",
+  "Why now: AI needs chips, and chips need water. Semiconductors are about half of Gradiant's new orders. In September 2026 it won a contract for the full water and wastewater system at a large data center campus in dry West Texas. In November it refocused the main business on AI customers and moved lithium recovery, PFAS ('forever chemicals') destruction and AI software into Entropy."
+ ],
+ "how": [
+  "Most of the work looks like project revenue: a customer signs a contract, and Gradiant designs, builds and delivers a plant. It then services the plants it built, and it also has a growing fleet of mobile water units. Gradiant does not publish the split between one-time projects and repeat service. That split matters a lot, because investors pay more for income that repeats every year.",
+  "It has also offered to own and operate plants for customers. That creates steady income but ties up cash, because someone has to pay for the plant first. Ask how much of this it still does and who funds it.",
+  "Sales are focused on a few big accounts. The COO said the goal is to serve the top five or ten customers in each industry, not to win thousands of small ones. That keeps selling efficient, but it means one cancelled fab can hurt."
+ ],
+ "unit": [
+  {"k": "Price of one plant", "v": "$50M", "note": "Illustrative. Gradiant does not disclose contract sizes, including the West Texas deal."},
+  {"k": "Cost to design and build it", "v": "$35M", "note": "Illustrative: equipment, engineering and construction at 70% of the price."},
+  {"k": "Gross margin on the project", "v": "30%, or $15M", "note": "Illustrative: $50M minus $35M. Actual gross margin is not disclosed."},
+  {"k": "CAC (cost to win the contract)", "v": "$2M", "note": "Illustrative: $500K of engineering and sales time per bid, winning one bid in four."},
+  {"k": "Lifetime value", "v": "$23M, or 11.5x CAC", "note": "Illustrative: $15M from the build, plus $2M a year of service at a 40% margin for 10 years ($8M). Ignores the time value of money."},
+  {"k": "Cash tied up while building", "v": "$10M", "note": "Illustrative: if customers owe 20% of the contract at any moment. This cash need can matter more than CAC in a project business."}
+ ],
+ "unitTake": "It hinges on finishing plants on budget and getting paid on time, not on the cost of finding customers. In our example, a 10% cost overrun ($3.5M) wipes out almost a quarter of the project's gross profit.",
+ "numbers": [
+  {"k": "Valuation", "v": "$2B", "note": "Series E, announced May 18, 2026. The release does not say whether this is before or after the new money."},
+  {"k": "Prior valuation", "v": "$1B", "note": "Series D, May 2023, per Crunchbase News. $2B ÷ $1B = 2x in three years."},
+  {"k": "Revenue", "v": "$500M to $750M (est.)", "note": "A range given by the COO to the press in August 2026, with no exact figure or period. Not audited. The goal is $1B in two to three years."},
+  {"k": "Growth", "v": "EBITDA up 3x from 2024 to 2026 (est.)", "note": "Yahoo Finance via Dealroom, cited by MarketScale. Current revenue growth is not disclosed. In January 2025 the founders said revenue had roughly doubled each year for five years."},
+  {"k": "Margins", "v": "EBITDA margin above 20% (2027 forecast)", "note": "EBITDA is a rough measure of operating profit before interest, tax and equipment wear. Gross margin is not disclosed."},
+  {"k": "Valuation multiples", "v": "~2.7x to 4x revenue; ~13x 2027 EBITDA (est.)", "note": "$2B ÷ $750M = 2.7x and $2B ÷ $500M = 4x. $2B ÷ $150M = 13.3x. Debt is not disclosed, so the true multiples could be higher."},
+  {"k": "Comps: Veralto, Xylem, Ovivo Electronics", "v": "~4.9x, ~2.5x and ~3.6x revenue", "note": "Veralto: $28.28B ÷ $5.80B. Xylem: $22.33B ÷ $9.06B (StockAnalysis, Dec 23, 2026). Ovivo: Ecolab's agreed $1.8B price ÷ $500M of expected 2025 sales."}
+ ],
+ "rounds": [
+  {"round": "Series E", "date": "May 2026", "amount": "Not disclosed", "valuation": "$2B", "who": "Led by Safar Partners and Hostplus, with ClearVision Ventures and others", "latest": true, "note": "Both leads were already shareholders. A price set by insiders is weaker evidence than one set by a new outside investor. Money is for acquisitions, R&D and IPO preparation."},
+  {"round": "Series D, first close", "date": "May 2023", "amount": "$225M", "valuation": "$1B", "who": "Led by BoltRock Holdings and Centaurus Capital", "latest": false, "note": "Made Gradiant a unicorn, a private company worth $1B or more. Total raised was then about $392M by Crunchbase's count, or over $400M per Reuters."},
+  {"round": "Series C", "date": "Nov 2021", "amount": "Over $100M", "valuation": "Not disclosed", "who": "Led by Warburg Pincus and Schlumberger New Energy, with Safar Partners and Hostplus", "latest": false, "note": "The original target was $65M. Brought total funding to over $200M."}
+ ],
+ "upcoming": "An IPO is the event to watch, but there is no date. Bajpayee said in 2026 that the company was 'pretty close to being IPO-ready', and also that a listing is not the only route. Ecolab's purchase of Ovivo's electronics unit shows that a large industrial buyer is another possible exit. Also watch for acquisitions paid for with Series E money, separate funding for Entropy, and whether the second half of 2026 delivers the $50M of EBITDA the company expects.",
+ "market": [
+  "Mordor Intelligence estimates the industrial water treatment equipment market at about $40.9B in 2026, growing about 5% a year (est.). Gradiant's $500M to $750M of revenue would equal roughly 1% to 2% of that. Treat this as a rough guide, because Gradiant also sells services that the estimate may leave out. Global Water Intelligence, a trade publisher, thinks $150M of EBITDA would make it the fourth-largest industrial water technology company, after Veolia, Xylem and Kurita (est.).",
+  "The AI slices are smaller than the headlines suggest. Data center water equipment is about $3.3B in 2026, heading to $5.9B by 2031 (est., MarketsandMarkets). Ultrapure water systems for chips are about $4.5B (est., Meticulous Research). Definitions vary widely between research firms. Reaching $1B of revenue would therefore need a large share of these niches, or growth beyond them."
+ ],
+ "competitors": [
+  {"t": "Veolia", "d": "The French giant of water services and treatment. It has global reach, long customer relationships and the balance sheet to finance large plants."},
+  {"t": "Ecolab (with Ovivo Electronics)", "d": "Bought one of the leading ultrapure water suppliers to chip fabs in December 2025. It can bundle plants, chemicals and cooling for the same customers."},
+  {"t": "Kurita", "d": "A Japanese industrial water specialist. Global Water Intelligence ranks it among the three largest in industrial water technology."},
+  {"t": "Xylem", "d": "A US public company with about $9B of revenue. It bought the treatment company Evoqua for $7.5B in 2023."},
+  {"t": "Aquatech", "d": "A specialist in industrial water reuse and difficult wastewater, close to Gradiant's own niche."}
+ ],
+ "moat": [
+  "The strongest advantage is probably trust plus know-how. If a water system fails, a chip fab can stop, so customers prefer suppliers with working plants to show. Gradiant says it has built more than 2,500 systems, and its main reverse osmosis technology, called CFRO, runs in 70 plants. Reverse osmosis pushes water through a very fine filter. Gradiant's version is aimed at very salty water that ordinary systems struggle with.",
+  "The limits are real, though. Large customers run competitive bids, big rivals can cut prices, and building plants is labor-heavy work. The test is whether Gradiant earns better margins than other plant builders year after year, not just during a boom when everyone is short of capacity."
+ ],
+ "ip": [
+  "MIT News describes a portfolio of patents covering reverse osmosis, selective contaminant extraction and free radical oxidation. The first technology, carrier gas extraction, copies the way nature makes rain and was licensed from MIT. We did not find a reliable patent count. Check what is owned versus licensed, when key patents expire, and which rights moved to Entropy in the November 2026 reorganization."
+ ],
+ "risks": [
+  {"t": "One big bet on AI spending", "d": "More than 90% of the core business serves AI-related customers. If chipmakers and data center owners cut budgets together, orders could fall everywhere at once."},
+  {"t": "Project overruns", "d": "Building plants at a fixed price can turn a good contract into a loss. Tight schedules, like the one described for West Texas, raise the risk."},
+  {"t": "Few customers", "d": "The strategy targets the top handful of companies per industry. The share of revenue from the largest customers is not disclosed."},
+  {"t": "Numbers are not public", "d": "Revenue is a wide range, EBITDA is a company forecast, and the round size is undisclosed. The claims also need reconciling: EBITDA 'at least doubling every year' would mean 4x from 2024 to 2026, while another report says 3x."},
+  {"t": "Geography and leadership change", "d": "The COO said Middle East revenue fell about 20% because of regional tensions. Meanwhile, one co-founder now leads a separate unit."}
+ ],
+ "opps": [
+  {"t": "Orders already signed", "d": "The company says its backlog covers most of forecast 2027 EBITDA and about 35% of 2028. That is unusually good visibility for a venture-backed company."},
+  {"t": "Water decides where data centers can go", "d": "In dry regions, a campus may not get built without a water plan. That lets Gradiant sell permission to build, not just equipment."},
+  {"t": "More service income", "d": "Every plant built is a chance to sell chemicals, monitoring, parts and operations for years."},
+  {"t": "Free options in Entropy", "d": "Lithium recovery and PFAS destruction could become valuable businesses. They could also absorb cash, so value them cautiously."}
+ ],
+ "caveat": [
+  "It is a good business in important ways. It solves a problem customers cannot ignore, it has said it has been at break-even or better since 2022, and it has signed work stretching into 2028. At about 13x forecast 2027 EBITDA, the price is not wild compared with many AI-related deals.",
+  "That does not make it a sure win at $2B. Suppose it hits $150M of EBITDA in 2027, grows 15% a year for four more years to about $262M, and sells at 15x. That is $3.9B. After 20% dilution you make about 1.6x your money in roughly five years, or near 10% a year. If instead AI orders slow, EBITDA settles at $100M and buyers pay 12x, you get back about half. Both cases ignore debt."
+ ],
+ "invest": {
+  "vehicle": "Priced preferred, or a discounted secondary",
+  "vehicleWhy": "A SAFE is for young companies without a clear price, so it does not fit here. New preferred stock usually gets its money back before common stock in a weak sale. A secondary means buying existing shares from an early investor or employee. Bajpayee says a workable secondary market already exists, but these shares may be common stock with fewer rights and less information.",
+  "entry": "$2B or lower",
+  "entryWhy": "$2B is about 20x the current EBITDA pace ($50M expected in the second half of 2026, times two) and 13x the 2027 forecast. Paying more means paying today for orders that still have to be built. We would want audited accounts and the backlog contract by contract before accepting any step-up.",
+  "scenarios": [
+   {"label": "Your entry", "show": "$2.0B", "val": 2.0, "note": "Same as the May 2026 Series E valuation."},
+   {"label": "3x after dilution", "show": "$7.5B", "val": 7.5, "note": "$2B x 3 ÷ 0.8, assuming new shares shrink your stake by 20% before exit."},
+   {"label": "4x after dilution", "show": "$10B", "val": 10.0, "note": "$2B x 4 ÷ 0.8. That is about 45% of Xylem's market value today."}
+  ],
+  "justify": [
+   {"t": "~$500M of yearly EBITDA", "d": "At 15x EBITDA, a $7.5B exit needs $500M. That is more than three times the 2027 forecast."},
+   {"t": "~$2.5B of revenue", "d": "At a 20% margin, $500M of EBITDA needs $2.5B of revenue. That is 2.5 times the company's own $1B goal."},
+   {"t": "A large, visible service business", "d": "If a third or more of profit came from multi-year service contracts, buyers could treat Gradiant less like a builder and pay a higher multiple."},
+   {"t": "Growth through an AI slowdown", "d": "Holding margins and orders through one weak year of chip spending would show that demand comes from water needs, not only from a boom."}
+  ]
+ },
+ "qhint": "Think about which part of the revenue comes back next year without a new sale, who set the $2B price, and what happens to a plant builder when its customers all pause at once.",
+ "partnerQs": [
+  "Split revenue and gross profit between building plants, service contracts and mobile units. How has each changed since 2023?",
+  "Who are your five largest customers, what share of backlog is each, and what do they owe you if they cancel?",
+  "Show me budget versus actual cost on your last ten large projects. Which ones lost money, and why?",
+  "Existing shareholders led the Series E. Which new investors looked at the deal, what did they offer, and how much of the round was new money for the company?",
+  "Who owns Entropy, who pays its losses, and does an investor in Gradiant keep a full share of its upside?"
+ ],
+ "sources": [
+  {"t": "Gradiant: Series E at $2B valuation (May 18, 2026)", "u": "https://gradiant.com/press-release/gradiant-announces-series-e-financing-at-2-billion-valuation-to-accelerate-expansion-in-ai-semiconductors-and-industrial-water-infrastructure/"},
+  {"t": "Data Center Frontier: AI refocus, Entropy and 2027 forecast (Nov 19, 2026)", "u": "https://www.datacenterfrontier.com/press-releases/press-release/55420321/gradiant-refocuses-water-infrastructure-business-on-ai-launches-entropy-technology-platform"},
+  {"t": "Gradiant: summary of Global Water Intelligence interview (Nov 12, 2026)", "u": "https://gradiant.com/external-media/gwi-gradiant-ai-water-growth/"},
+  {"t": "Outlook Business: revenue range and $1B goal (Aug 26, 2026)", "u": "https://www.outlookbusiness.com/corporate/gradiant-aims-to-double-revenue-to-1-billion-in-3-years-driven-by-ai-data-centres-growth"},
+  {"t": "(don't) Waste Water: Will Gradiant IPO? (Jun 13, 2026)", "u": "https://dww.show/will-gradiant-ipo-600-water-bets-zero-exits/"},
+  {"t": "MIT News: Gradiant's founding and technology (Jan 30, 2025)", "u": "https://news.mit.edu/2025/mit-spinout-gradiant-reduces-water-use-and-waste-0130"}
+ ]
+}
