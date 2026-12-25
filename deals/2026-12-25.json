@@ -1,0 +1,117 @@
+{
+ "name": "Baseten",
+ "sector": "AI infrastructure · Inference",
+ "stage": "Series G",
+ "hq": "San Francisco, CA",
+ "signal": "Hot with VCs",
+ "oneLiner": "A cloud service that runs companies' AI models for them, so their apps get fast, reliable answers without their engineers having to find and manage scarce AI chips.",
+ "tiles": [
+  {"b": "$30B", "strong": "Top valuation", "span": "December 2026; part of the round was priced at $26B"},
+  {"b": "$3B", "strong": "Series G", "span": "led by Sands Capital and Altimeter Capital"},
+  {"b": "3x", "strong": "Run-rate growth", "span": "since the June 2026 round, per the company; no dollar figure given"}
+ ],
+ "what": [
+  "Training is how an AI model learns. Inference is what happens every time someone uses it: a question goes in, a computer chip does the work and an answer comes out. Baseten handles inference for other companies. A customer brings its own model or picks an open one, meaning a model anyone can download and run. Baseten then finds the chips, makes the model run quickly and keeps it online.",
+  "Baseten was founded in 2019. Tuhin Srivastava (CEO) and Philip Howes previously worked at Gumroad, and the founding team also includes Amir Haghighat (CTO) and Pankaj Gupta. Customers it names include Canva, Cognition, Coinbase, Datadog and HubSpot. It bought Parsed, which helps companies customize models, in December 2025 and announced the purchase of Blaxel in September 2026.",
+  "Why now: open models have become good enough for more tasks, and AI bills have become large enough to worry finance teams. Baseten says switching to open models on its service can cut total costs by up to 70%. That is a company claim, so ask which customers saw it and what they were paying before."
+ ],
+ "how": [
+  "Baseten charges for use. Customers with their own dedicated setup pay by the minute for each chip, or GPU: an Nvidia H100 lists at about $6.50 an hour. Others pay per token, a small chunk of text a model reads or writes. For example, GPT OSS 120B lists at $0.10 per million tokens read and $0.50 per million written. Large customers negotiate discounts and reserved capacity.",
+  "Baseten mostly does not own the chips. It rents them across what it says are more than 20 clouds and 100 clusters, adds its software and resells the result. That avoids building data centers, but it means paying a supplier for every unit sold. Newcomer reported in December 2026 that specialist chip clouds now want 50% or more of some inference companies' contracts paid upfront. That could make this model need far more cash.",
+  "Sales grow in two ways: winning new customers, and existing customers using more. Baseten reports net dollar retention above 400% over the past 12 months. That means a group of customers who spent $1 a year ago now spends more than $4, even after counting those who left. It is an extraordinary figure, and a few very fast-growing customers could be driving it."
+ ],
+ "unit": [
+  {"k": "Price", "v": "$6.50 per H100 hour", "note": "Baseten's published list price. Large customers probably pay less."},
+  {"k": "Cost to serve", "v": "$4.20 per H100 hour", "note": "Illustrative: we use the median public rental price from Uvik's October 2026 index. Baseten's own contract cost is not disclosed and may be lower."},
+  {"k": "Gross margin at 80% use", "v": "~19%", "note": "Illustrative: billing 80% of rented hours brings in $5.20 per hour rented. $5.20 minus $4.20 = $1.00, and $1.00 ÷ $5.20 = 19%. Excludes support and other costs."},
+  {"k": "Same, with $3.00 chips", "v": "~42%", "note": "Illustrative: $5.20 minus $3.00 = $2.20, and $2.20 ÷ $5.20 = 42%. Cheaper supply changes the whole business."},
+  {"k": "CAC and payback", "v": "$500K, ~6 months", "note": "Illustrative: a customer spending $5M a year at a 19% margin gives $950K a year of gross profit. $500K ÷ $950K = 0.53 years."},
+  {"k": "LTV (lifetime value)", "v": "$2.85M, or 5.7x CAC", "note": "Illustrative: $950K x 3 years, with no growth in spending. The danger is a big customer leaving to run its own models."}
+ ],
+ "unitTake": "It hinges on the gap between what Baseten pays for a chip and what it charges, and on how many rented hours it can bill. In our example, cutting the rental cost from $4.20 to $3.00 more than doubles gross profit without selling anything extra.",
+ "numbers": [
+  {"k": "Valuation", "v": "$26B and $30B", "note": "The $3B Series G came in two parts at two prices. We found no public split, so the average price paid is unknown."},
+  {"k": "Prior valuation", "v": "$11B and $13B", "note": "The June 2026 Series F, also in two parts. $30B ÷ $13B = 2.3x in about six months."},
+  {"k": "Revenue run rate", "v": "~$1.8B (est.)", "note": "Our estimate: Sacra's $600M for March 2026 x the company's 3x since June. The dates do not line up and Baseten gives no dollar figure, so treat this as rough. If June was already higher, so is today."},
+  {"k": "Growth", "v": "3x since June 2026", "note": "Company claim. Sacra estimates the run rate went from $200M in December 2025 to $600M in March 2026 (est.)."},
+  {"k": "Gross margin", "v": "Not disclosed", "note": "Social media posts have claimed figures, but we found no original document behind them, so we do not use them. This is the first number to ask for."},
+  {"k": "Revenue multiple", "v": "~16.7x (est.)", "note": "$30B ÷ $1.8B = 16.7x. A run rate is recent sales stretched over a year, not revenue already earned."},
+  {"k": "Public comps: DigitalOcean and CoreWeave", "v": "~10.0x and ~9.5x sales", "note": "Both include debt, on the past 12 months of revenue (StockAnalysis, Dec 25, 2026). CoreWeave is only 3.2x on share value alone, because it carries about $66B of debt."}
+ ],
+ "rounds": [
+  {"round": "Series G", "date": "December 2026", "amount": "$3B", "valuation": "$26B and $30B", "who": "Led by Sands Capital and Altimeter Capital; Nvidia, IVP, CapitalG, Greylock and others joined", "latest": true, "note": "Two prices in one round means some investors got a better deal. Ask who, and why."},
+  {"round": "Series F", "date": "June 2026", "amount": "$1.5B", "valuation": "$11B and $13B", "who": "Altimeter, Conviction, Spark Capital, Sands Capital and Wellington Management", "latest": false, "note": "Sources disagree about which of these firms counted as leads."},
+  {"round": "Series E", "date": "January 2026", "amount": "$300M", "valuation": "$5B", "who": "Led by IVP and CapitalG", "latest": false, "note": "Nvidia, whose chips Baseten depends on, put in $150M."},
+  {"round": "Series D", "date": "September 2025", "amount": "$150M", "valuation": "$2.15B", "who": "Led by BOND", "latest": false, "note": "The top Series G price is about 14x this one, roughly 15 months later."},
+  {"round": "Series C", "date": "February 2025", "amount": "$75M", "valuation": "$825M", "who": "Not confirmed in the sources we read", "latest": false, "note": "$30B ÷ $825M is about 36x in under two years."}
+ ],
+ "upcoming": "We found no IPO filing or announced next round. With $3B just raised, watch how it is spent: large upfront chip contracts would show the business needs more capital than it seems. Rival Fireworks is reportedly finalizing a round at up to $40B, which would set a new price marker. Logical later steps are a debt facility to pay for chips, a sale of employee shares or an IPO (our view, not reported).",
+ "market": [
+  "Futurum estimates that managed inference was worth $23.1B in 2025 and will reach $106.8B in 2030 (est.). It expects inference to be about 72% of spending on AI platform infrastructure by then, up from about 59% in 2025. Other firms publish very different totals because some include the chips themselves, so always check what is being counted.",
+  "Our $1.8B run-rate estimate equals about 8% of Futurum's 2025 market. That is only a sense of scale, because the market has grown since. Much of AI use also goes straight to OpenAI, Anthropic and Google, whose own models Baseten cannot host. Its opportunity depends on how much work moves to open and custom models."
+ ],
+ "competitors": [
+  {"t": "Fireworks AI", "d": "Probably the closest rival. It reported passing $1B of annualized revenue in July 2026, when it raised about $1.5B at $17.5B."},
+  {"t": "Modal", "d": "A cloud popular with developers for running AI code. It raised a $750M Series D at $16B in October 2026, per Newcomer."},
+  {"t": "Together AI", "d": "Runs open models and rents out chip clusters. Sacra estimated $1B of annualized revenue in February 2026 (est.)."},
+  {"t": "Fal", "d": "An inference rival that recently raised $1.3B at a $16B valuation, per AI Weekly."},
+  {"t": "Amazon, Google and Microsoft", "d": "They sell their own inference services, own the data centers and can bundle inference with everything else a customer buys."}
+ ],
+ "moat": [
+  "The moat, meaning an advantage rivals cannot easily copy, is real but unproven. Making models run fast across many clouds is hard engineering. A customer whose product depends on Baseten will hesitate to risk an outage by moving. Access to scarce chips also helps while supply is tight.",
+  "But open models are available to everyone, and several well-funded rivals sell something similar. Customers can split work between providers and compare prices. Newer products that customize models with a customer's own data could create stronger ties. Look for customers who stay when a rival is 20% cheaper."
+ ],
+ "ip": [
+  "We did not find patents discussed in our sources. The main assets appear to be trade secrets: the software that speeds up models, places work across clouds and restarts models quickly. Its packaging tool, Truss, is open source, so it helps attract developers more than it keeps rivals out. Customers may own their customized models, which is good for trust but makes leaving easier."
+ ],
+ "risks": [
+  {"t": "Squeezed from both sides", "d": "Chip suppliers can raise prices while rivals cut theirs. Baseten sits in the middle, and its margin is whatever is left."},
+  {"t": "Customer concentration", "d": "Usage-based AI companies often earn a lot from a few huge users. Baseten does not disclose its split, and big users have the most reason to build their own system."},
+  {"t": "Chip commitments", "d": "Long rental contracts are fixed costs. If demand slows or newer chips make old ones less valuable, Baseten still owes the money."},
+  {"t": "Closed models keep winning", "d": "If the best models stay locked inside OpenAI, Anthropic and Google, less work will move to services like Baseten."},
+  {"t": "Price already assumes success", "d": "The valuation rose from $5B to as much as $30B within 2026. A slower year could force a down round, meaning a raise at a lower price."}
+ ],
+ "opps": [
+  {"t": "Large companies", "d": "Baseten says its enterprise business grew 6x in one quarter. Ask for the starting size, but bigger companies could make revenue steadier."},
+  {"t": "Sell more than chip time", "d": "Routing, safety checks, secure workspaces for AI agents and model training could earn better margins than reselling chips."},
+  {"t": "Better use of each chip", "d": "Software that serves more requests per chip can lower customer prices and raise Baseten's margin together."},
+  {"t": "Neutral across clouds", "d": "Many companies do not want to depend on one cloud or one model maker. Baseten can offer them a choice."}
+ ],
+ "caveat": [
+  "It is a good business in important ways. It sells something customers use more of as their own products grow, reported demand is rising very fast, and well-known companies trust it with live products. It has also raised over $5B in total, per AI Weekly, which helps it secure chips when smaller rivals cannot.",
+  "That does not make it a good investment at $30B. Suppose revenue grows fivefold from our estimate to $9B and the company then sells for 5x revenue, a price closer to a lower-margin reseller. That is a $45B exit. After 20% dilution you get back 1.2x your money, despite 5x growth. At this price, you need both huge growth and proof that the profits resemble software more than chip rental."
+ ],
+ "invest": {
+  "vehicle": "Priced preferred",
+  "vehicleWhy": "In a Series G you would buy preferred stock at a set price; it is usually repaid before common stock in a weak sale. If you missed the round, the other routes are a secondary, meaning buying shares from an existing holder, or an SPV, a one-deal fund that pools investors. Both can add fees and give you fewer rights. A SAFE makes little sense at this stage.",
+  "entry": "$30B",
+  "entryWhy": "We use the higher Series G price because a new investor is unlikely to get the $26B one. It is about 16.7x our run-rate estimate, against about 10x sales for DigitalOcean including debt. You are paying for growth that has not happened yet.",
+  "scenarios": [
+   {"label": "Your entry", "show": "$30B", "val": 30, "note": "The higher of the two Series G prices."},
+   {"label": "3x after dilution", "show": "$112.5B", "val": 112.5, "note": "$30B x 3 ÷ 0.80, assuming later share sales shrink your stake by 20%."},
+   {"label": "4x after dilution", "show": "$150B", "val": 150, "note": "$30B x 4 ÷ 0.80, using the same 20% dilution."}
+  ],
+  "justify": [
+   {"t": "About $11B of yearly revenue", "d": "At DigitalOcean's roughly 10x sales, a $112.5B exit needs about $11.3B. That is around 6 times our estimate of today's run rate."},
+   {"t": "About a tenth of the market", "d": "$11.3B is roughly 11% of Futurum's $106.8B forecast for managed inference in 2030, with giant clouds competing for the same spending."},
+   {"t": "Margins that earn a 10x price", "d": "DigitalOcean's gross margin is about 55%. If Baseten's settles far below that, buyers will probably pay a lower multiple and it will need much more revenue."},
+   {"t": "Real operating profit", "d": "At 25x operating profit, $112.5B needs $4.5B a year. With a 20% operating margin, that takes $22.5B of revenue, twice the first milestone."}
+  ]
+ },
+ "qhint": "Think about who holds the power between the chip supplier, Baseten and its biggest customer, and what would have to be true for that to look different in five years.",
+ "partnerQs": [
+  "Show me gross margin by month for your ten largest customers, with all chip costs included. Which ones lose money?",
+  "What share of revenue comes from your top one, five and ten customers, and which of them are building their own inference team?",
+  "List every chip commitment: how long, at what price, how much was paid upfront, and what happens if demand falls 30%?",
+  "Take out your three fastest-growing customers. What is net dollar retention then?",
+  "Why were there two prices in this round, who got the lower one, and what rights came with each?"
+ ],
+ "sources": [
+  {"t": "Baseten: Announcing our Series G (Dec 3, 2026)", "u": "https://www.baseten.co/blog/announcing-our-series-g/"},
+  {"t": "TechCrunch: Baseten raises $3B at $30B valuation (Dec 3, 2026)", "u": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"},
+  {"t": "Sacra: Baseten revenue, valuation and funding", "u": "https://sacra.com/c/baseten/"},
+  {"t": "Newcomer: Inference providers and upfront chip payments (Dec 8, 2026)", "u": "https://newcomer.co/p/inference-providers-move-to-invest"},
+  {"t": "Futurum: Inference share of AI platform spending (Aug 6, 2026)", "u": "https://futurumgroup.com/press-release/inference-climbs-to-71-7-of-ai-platforms-infrastructure-spend-by-2030/"},
+  {"t": "StockAnalysis: DigitalOcean statistics", "u": "https://stockanalysis.com/stocks/docn/statistics/"}
+ ]
+}
