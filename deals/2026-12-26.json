@@ -1,0 +1,115 @@
+{
+ "name": "Mercury",
+ "sector": "Fintech · Business banking",
+ "stage": "Series D",
+ "hq": "San Francisco, CA",
+ "signal": "Hot with VCs",
+ "oneLiner": "An online business bank account, with cards, bill pay and payroll built in, that started with startups and is now trying to become an actual bank.",
+ "tiles": [
+  {"b": "$5.2B", "strong": "Valuation", "span": "Series D led by TCV, May 2026"},
+  {"b": "$1B", "strong": "Annualized revenue", "span": "October 2026, per the CEO; up about 50% in a year"},
+  {"b": "450K+", "strong": "Customers", "span": "October 2026, up from 300K+ in May"}
+ ],
+ "what": [
+  "Mercury gives businesses a checking account they can open online, plus cards, payments, invoicing, bookkeeping tools and, since October 2026, payroll. It says one in three US startups is a customer, including ElevenLabs, Lovable and Linear. It has moved well past tech: the company says 73% of new customers are not AI or tech startups.",
+  "Mercury is not yet a bank. It builds the app and the customer relationship, while two partner banks, Choice Financial Group and Column, hold the deposits. Immad Akhund (CEO) started it in 2017 with co-founders Jason and Max. When Silicon Valley Bank collapsed in 2023, Mercury took in about $2B of new deposits in five days, according to Sacra.",
+  "Why now: AI is making it easier to start a company, and every new company needs somewhere to keep its money. Mercury is also close to getting its own bank charter, the license that lets a company hold deposits and lend directly. The bank regulator (OCC) gave conditional approval in April 2026 and the deposit insurer (FDIC) followed in September. As of Banking Dive's September report, the Federal Reserve still had to sign off, with opening projected for 2027."
+ ],
+ "how": [
+  "The basic account is free, so Mercury earns money in the background. The largest source is interest: customers leave cash in their accounts, that cash earns interest, and Mercury shares the income with its partner banks. Sacra puts deposits at around $20B (est.). The second source is interchange, a small fee the merchant pays each time a Mercury card is used.",
+  "The third source is software. Plans cost $29.90 to $299 a month when billed annually, and payroll is listed at $100 a month plus $50 per person paid once a free period ends on December 31, 2026. This income is smaller, but it does not rise and fall with interest rates.",
+  "Customers mostly sign up online, often because another founder recommended it, which should keep selling costs low. The plan is to win a company when it is tiny, then earn more as its cash balance, card spending and staff grow. The catch is that most small companies stay small or close."
+ ],
+ "unit": [
+  {"k": "Revenue per customer", "v": "~$2,200 a year", "note": "$1B ÷ 450,000 customers = $2,222. An average hides a lot: a few cash-rich startups probably earn Mercury far more than a typical small shop."},
+  {"k": "Gross margin", "v": "70%", "note": "Illustrative. Mercury does not disclose it. Costs include card rewards, payment processing, fraud losses and support."},
+  {"k": "Gross profit per customer", "v": "~$1,560 a year", "note": "Illustrative: $2,222 x 70% = $1,555."},
+  {"k": "CAC (cost to win a customer)", "v": "$1,000", "note": "Illustrative. Include the cost of checking and rejecting bad applicants, not only advertising."},
+  {"k": "Payback", "v": "~8 months", "note": "Illustrative: $1,000 ÷ $1,555 = 0.64 years."},
+  {"k": "LTV (lifetime value)", "v": "~$7,800, or 7.8x CAC", "note": "Illustrative: $1,555 x 5 years. If the average customer closes after 2 years, it falls to about $3,100, or 3.1x."}
+ ],
+ "unitTake": "It hinges on how much cash customers leave in their accounts and what interest rates do. One percentage point on $20B of deposits is $200M a year before sharing with partner banks, equal to about a fifth of today's annualized revenue.",
+ "numbers": [
+  {"k": "Valuation", "v": "$5.2B", "note": "Series D, May 2026. It was set before the $1B revenue news, so a new round today could well be priced higher."},
+  {"k": "Prior valuation", "v": "$3.5B", "note": "Series C, March 2025. $5.2B ÷ $3.5B = 1.5x in 14 months."},
+  {"k": "Annualized revenue", "v": "$1B", "note": "Shared by the CEO on the Newcomer podcast, October 2026. Mercury defines it as one month's revenue x 12, so it is a pace, not a full year of sales."},
+  {"k": "Growth", "v": "~50% a year", "note": "Company figure. It matches the reported path: $650M in Q3 2025 to $1B about a year later is a 54% rise."},
+  {"k": "Gross margin", "v": "Not disclosed", "note": "The company does say it has had four straight years of profit (GAAP net income and EBITDA), but not how much."},
+  {"k": "Revenue multiple", "v": "5.2x", "note": "$5.2B ÷ $1B = 5.2x. On the $650M figure published with the round it was 8.0x. The price stood still while revenue grew."},
+  {"k": "Public comp: SoFi", "v": "3.7x sales", "note": "Market value ÷ past 12 months of revenue, about 25x profit (StockAnalysis, Dec 26, 2026). SoFi also went from fintech to bank, but it mainly serves consumers and lends far more."}
+ ],
+ "rounds": [
+  {"round": "Series D", "date": "May 2026", "amount": "$200M", "valuation": "$5.2B", "who": "Led by TCV; Andreessen Horowitz, Coatue, CRV, Sapphire Ventures, Sequoia Capital and Spark Capital returned", "latest": true, "note": "Announced weeks after the conditional charter approval. The new bank must start with $300M of its own capital, more than this whole round."},
+  {"round": "Series C", "date": "March 2025", "amount": "$300M", "valuation": "$3.5B", "who": "Led by Sequoia Capital", "latest": false, "note": "A mix of primary (new money for the company) and secondary (existing holders selling shares)."},
+  {"round": "Series B", "date": "July 2021", "amount": "$120M", "valuation": "$1.62B", "who": "Led by Coatue; Andreessen Horowitz, CRV and Sapphire Ventures joined", "latest": false, "note": "Nearly four years passed before the next priced round we found."}
+ ],
+ "upcoming": "The next big event is the bank opening, projected for 2027, which needs Federal Reserve approval and final sign-off from the OCC. We found no announced new round or IPO filing. Two prices could shape the next one: rival Ramp raised at $78B in December 2026, while Capital One agreed to buy Brex for $5.15B. An IPO after the bank is running, or a sale of employee shares before then, would be logical (our view, not reported).",
+ "market": [
+  "McKinsey estimates that small-business banking brings US banks about $150B of revenue a year across all products (est.), roughly 17% of the industry. BCG puts small and mid-sized business deposits at over $2 trillion (est.). Mercury's $1B is about 0.7% of that revenue, and $20B of deposits is about 1% of that cash.",
+  "Be careful with the $150B. It includes loans, which Mercury barely offers today and which need capital and carry losses. The part it can reach now, deposits, cards and payments, is smaller. The charter is partly a bet on reaching the rest."
+ ],
+ "competitors": [
+  {"t": "Ramp", "d": "Started with company cards and now offers banking too. It expects over $2.5B of annualized revenue by the end of 2026 and raised at $78B in December."},
+  {"t": "Brex", "d": "Cards and accounts for startups, now owned by Capital One, which closed the deal in April 2026 and brings a real bank behind it."},
+  {"t": "Silicon Valley Bank", "d": "Now part of First Citizens. It still has deep ties to venture funds and lends to startups."},
+  {"t": "Big banks such as JPMorgan Chase", "d": "They have branches, trust and full lending. Many owners simply use the bank they already know."},
+  {"t": "Rippling and other payroll firms", "d": "They already run payroll for many of the companies Mercury now wants to sell payroll to."}
+ ],
+ "moat": [
+  "A main bank account is a nuisance to change, because payroll, customers and bills all point to it. Mercury tested this when it dropped a partner bank, Evolve, in 2025 and had to give customers new account numbers. It still grew that year. Its strong name among founders also brings in new customers cheaply.",
+  "The weak spot is that moving cash is easier than moving an account. A customer can keep the login and send most of its money somewhere that pays more. Ramp and Capital One have more money to spend on the same customers. A charter would help Mercury, but it is a license rivals can also get."
+ ],
+ "ip": [
+  "We did not find patents discussed in our sources. The valuable assets appear to be the brand, the software, and years of data on which applicants turn out to be fraudulent or risky. If the charter is completed, it would be a regulatory asset that takes time, money and a clean record to obtain."
+ ],
+ "risks": [
+  {"t": "Falling interest rates", "d": "Most revenue comes from deposits. The Fed raised rates to 4.00% to 4.25% in December 2026, which helps now, but Sacra says cuts in fall 2025 hurt growth."},
+  {"t": "The charter slips or costs more than planned", "d": "Approvals so far are conditional. A bank also needs capital, compliance staff and regular exams, which can slow a fast-moving company."},
+  {"t": "A startup slump", "d": "When venture funding dries up, startups burn their cash and balances shrink. The CEO himself has described the current startup market as bubbly."},
+  {"t": "Fraud and compliance", "d": "Opening accounts quickly online attracts criminals. One serious failure could upset regulators just as Mercury needs their trust."},
+  {"t": "Better-funded rivals", "d": "Ramp's latest round alone was $3B, 15 times the size of Mercury's Series D."}
+ ],
+ "opps": [
+  {"t": "Keep more of the interest", "d": "With its own bank, Mercury could stop sharing as much deposit income with partners. Ask how much that is worth after the new costs."},
+  {"t": "Lending", "d": "A charter would allow more loans to customers whose cash flow Mercury already sees. That can be very profitable, or very costly if done badly."},
+  {"t": "Payroll", "d": "Mercury bought Central in April 2026 and launched payroll in October. A 10-person company would pay $600 a month at list price, or $7,200 a year, over three times today's average revenue per customer."},
+  {"t": "Ordinary small businesses", "d": "Online shops, agencies and other non-tech firms are a far larger group than startups and depend less on venture funding."}
+ ],
+ "caveat": [
+  "It is a good business. It is growing about 50% a year at $1B of annualized revenue and says it has been profitable for four years, a rare mix. Customers join partly by word of mouth, the product is hard to leave completely, and each customer can buy more over time. At 5.2x revenue it also looks far cheaper than Ramp, at roughly 31x expected year-end revenue ($78B ÷ $2.5B).",
+  "That does not make it a good investment at this price. Once Mercury is a bank, public investors may value it like one. Suppose revenue triples to $3B and it trades at SoFi's 3.7x sales: that is $11.1B. After 20% dilution you get back about 1.7x your money, even though the business tripled. You also may not be able to buy at $5.2B any more, since that price is seven months old."
+ ],
+ "invest": {
+  "vehicle": "Secondary",
+  "vehicleWhy": "Mercury just raised and says it is profitable, so it may not need new money soon. The realistic way in is a secondary: buying shares from an employee or early investor. These are often common stock, which gets paid after preferred stock in a weak sale, so ask for a discount. Mercury may also have the right to block or match the sale. In a new round you would buy priced preferred instead.",
+  "entry": "$5.2B",
+  "entryWhy": "We use the last agreed price, about 5.2x annualized revenue. That is above SoFi's 3.7x, which makes sense for faster growth. Sellers may point to the $1B milestone and ask for more, and every extra dollar you pay lowers the returns below.",
+  "scenarios": [
+   {"label": "Your entry", "show": "$5.2B", "val": 5.2, "note": "The May 2026 Series D valuation."},
+   {"label": "3x after dilution", "show": "$19.5B", "val": 19.5, "note": "$5.2B x 3 ÷ 0.80, assuming new shares shrink your stake by 20% before exit."},
+   {"label": "4x after dilution", "show": "$26B", "val": 26, "note": "$5.2B x 4 ÷ 0.80, using the same 20% dilution."}
+  ],
+  "justify": [
+   {"t": "About $5.3B of yearly revenue", "d": "At SoFi's 3.7x sales, a $19.5B exit needs about $5.3B, more than five times today's pace. At a richer 6x it needs $3.25B."},
+   {"t": "Around $800M of yearly profit", "d": "Banks are usually judged on profit. At SoFi's roughly 25x earnings, $19.5B needs about $780M of net income. On $5.3B of revenue that is a 15% margin."},
+   {"t": "A smaller share from interest", "d": "Cards, software, payroll and lending fees should be a large part of revenue, so one round of rate cuts does not wipe out a year of growth."},
+   {"t": "A bank that is open and clean", "d": "Full approval, deposits moved over without losing customers, and a couple of years of exams with no serious findings."}
+  ]
+ },
+ "qhint": "Think about which parts of Mercury's growth it controls itself and which parts are decided by someone else, such as the Fed, regulators or venture investors.",
+ "partnerQs": [
+  "Split the $1B into interest, cards, software and other. How much of the past year's growth came from each?",
+  "If rates fall by two points, what happens to revenue and profit, and what have you done to protect against it?",
+  "How much of the deposit base sits with your largest 1% of customers, and how quickly could they move it?",
+  "Show me the charter on paper: capital tied up, added yearly cost, and extra income per dollar of deposits. When does it pay for itself?",
+  "Do your newer customers outside tech keep as much cash and stay as long as the startups you signed five years ago?"
+ ],
+ "sources": [
+  {"t": "Mercury: Announcing our Series D (May 20, 2026)", "u": "https://mercury.com/blog/series-d-announcement"},
+  {"t": "Newcomer: Mercury crosses $1B annualized revenue (Oct 19, 2026)", "u": "https://www.newcomer.co/p/mercury-crosses-1-billion-annualized"},
+  {"t": "Sacra: Mercury revenue, valuation and funding", "u": "https://sacra.com/c/mercury/"},
+  {"t": "Banking Dive: Mercury gets FDIC nod (Sept 10, 2026)", "u": "https://www.bankingdive.com/news/mercury-gets-fdic-nod/830006/"},
+  {"t": "StockAnalysis: SoFi statistics", "u": "https://stockanalysis.com/stocks/sofi/statistics/"},
+  {"t": "McKinsey: Serving small-business clients", "u": "https://www.mckinsey.com/industries/financial-services/our-insights/banking-matters/five-ways-for-banks-to-better-serve-small-business-clients"}
+ ]
+}
