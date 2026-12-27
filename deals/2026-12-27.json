@@ -1,0 +1,116 @@
+{
+ "name": "Arc",
+ "sector": "Marine · Electric boats and tugboats",
+ "stage": "Series C",
+ "hq": "Los Angeles, CA",
+ "signal": "Niche, under the radar",
+ "oneLiner": "A maker of $268,000 electric wake boats that is now putting the same battery and motor technology into harbor tugboats and unmanned naval vessels.",
+ "tiles": [
+  {"b": "$393.5M", "strong": "Valuation (est.)", "span": "Series C, March 2026, per Forge; Arc has not announced it"},
+  {"b": "$160M", "strong": "Tugboat contract", "span": "Eight tugs for Curtin Maritime, signed September 2025"},
+  {"b": "1 of 8", "strong": "Tugs approved for work", "span": "Coast Guard approval announced November 30, 2026"}
+ ],
+ "what": [
+  "Arc designs electric powertrains for boats: the battery packs, power electronics, software and controls that replace a diesel or gas engine. It began with luxury boats and sells the Arc Sport, a 500-horsepower boat for wakesurfing. Its bigger bet is ship-assist tugs, the small, very strong boats that push and pull container ships into port.",
+  "Mitch Lee (CEO) and Ryan Cook (CTO, a former SpaceX lead engineer) founded Arc in 2021. The plan resembles Tesla's early path: prove the technology on expensive consumer products, then move into larger markets. Arc had around 200 people in March 2026.",
+  "Why now: batteries have become cheaper thanks to the car industry, and tugs suit them because they do short, repeated jobs close to a charger. Arc's first big tug, Tuuli C, was cleared for commercial work in November 2026. That month Arc was also chosen to supply power systems for Defiant, an unmanned ship developed under a program of DARPA, the Pentagon's research agency."
+ ],
+ "how": [
+  "Arc has three ways to earn money. It sells sport boats to consumers. It designs commercial vessels with a shipyard partner, or fits its powertrain into an existing hull. And it supplies power systems to defense customers. Lee says sport boats bring in \"meaningful revenue\", but the company gives no figure.",
+  "The headline contract is $160M for eight tugs, or about $20M each. Do not assume Arc keeps all of it. Snow & Company, a Seattle shipyard, builds the boats, and the trade magazine WorkBoat describes Arc's role as supplying the battery and battery management system. How the $160M is split has not been disclosed in the sources we found.",
+  "Selling to tug operators is slow: few buyers, large orders and long approval cycles. The benefit is that orders can be lined up years ahead. Consumer boats work the other way, with quicker payment but demand that swings with the economy. Arc argues the two balance each other."
+ ],
+ "unit": [
+  {"k": "Price per tug", "v": "~$20M", "note": "$160M ÷ 8 tugs. This is the whole boat, not necessarily Arc's share."},
+  {"k": "Price per sport boat", "v": "$268,000", "note": "Arc Sport base price on Arc's website, December 2026. Option packages cost $8,400 to $19,800 each."},
+  {"k": "Battery cost per tug", "v": "~$1.8M", "note": "Illustrative: 6 MWh is 6,000 kWh, x $300 per kWh for a marine-grade pack. Arc does not disclose its cost."},
+  {"k": "Gross profit per tug", "v": "~$2M", "note": "Illustrative: suppose Arc's share is $8M of the $20M and it earns a 25% gross margin. If Arc books only $5M, this falls to $1.25M."},
+  {"k": "CAC (cost to win a customer)", "v": "~$2M per fleet customer", "note": "Illustrative. An eight-tug fleet at $2M of gross profit each gives $16M, or 8x CAC. A buyer who stops after one tug gives only 1x."},
+  {"k": "Customer's payback", "v": "~6 years", "note": "Illustrative: a tug costing $6M more than diesel that saves $1M a year on fuel and repairs. This number decides whether operators buy without being forced to."}
+ ],
+ "unitTake": "It hinges on two unknowns: how much of each $20M tug belongs to Arc, and whether fuel and repair savings repay the operator quickly enough. Arc says fuel and maintenance are up to half of a ship-assist tug's operating costs, so the savings could be large, but Tuuli C has yet to prove it in daily work.",
+ "numbers": [
+  {"k": "Valuation", "v": "$393.5M (est.)", "note": "Post-money (including the new cash), March 2026, per Forge. Dealroom lists $350M instead. Arc has not published a figure."},
+  {"k": "Prior valuation", "v": "$307.3M (est.)", "note": "Series B, September 2023, per Forge. The total rose 28%, but the main share price went from $12.77 to $12.75. For existing holders it was a flat round."},
+  {"k": "Revenue", "v": "Not disclosed", "note": "The CEO calls sport boat revenue \"meaningful\". Ask for boats delivered and cash collected."},
+  {"k": "Growth", "v": "Not disclosed", "note": "The best public clue is the tug schedule: one approved, a second launched in August 2026, four in service by early 2028 and all eight by the end of 2029."},
+  {"k": "Gross margin", "v": "Not disclosed", "note": "Established boat company Brunswick earns 26.5%, a useful reality check."},
+  {"k": "Contract multiple", "v": "9.8x", "note": "Illustrative: $160M spread over about 4 years is $40M a year, and $393.5M ÷ $40M = 9.8x. It leaves out sport boats, but it generously assumes all $160M is Arc's. At a 40% share it is about 25x."},
+  {"k": "Public comp: Brunswick", "v": "0.8x sales", "note": "Owner of Mercury Marine engines and Sea Ray boats: $4.63B market value ÷ $5.72B revenue, about 22x profit (StockAnalysis, December 24, 2026)."}
+ ],
+ "rounds": [
+  {"round": "Series C", "date": "March 2026", "amount": "$50M", "valuation": "$393.5M (est.)", "who": "Eclipse, Andreessen Horowitz, Menlo Ventures, Lowercarbon Capital, Necessary Ventures and Offline Ventures", "latest": true, "note": "Forge shows two share classes: $37.92M at $12.75 and $12.08M at $11.48. A 10% discount like that often means earlier convertible notes turned into shares. That is our inference, so ask how much of the $50M was new cash."},
+  {"round": "Series B", "date": "September 2023", "amount": "$70M", "valuation": "$307.3M (est.)", "who": "Led by Eclipse; Menlo Ventures joined, with Andreessen Horowitz, Lowercarbon Capital and Abstract Ventures returning", "latest": false, "note": "Raised to move from a limited-run luxury boat into watersports."},
+  {"round": "Series A", "date": "November 2021", "amount": "$30M", "valuation": "$153.8M (est.)", "who": "Led by Eclipse, with Andreessen Horowitz, Lowercarbon Capital, Abstract Ventures and others", "latest": false, "note": "Forge records $33.26M for this round. The valuation is also from Forge."},
+  {"round": "Seed", "date": "February 2021", "amount": "$4.25M", "valuation": "$21.3M (est.)", "who": "Andreessen Horowitz and others", "latest": false, "note": "Amount and valuation per Forge."}
+ ],
+ "upcoming": "First, watch Tuuli C, which is due to be unveiled in Long Beach on January 12, 2027 and then has to do real work. Second, watch for a new fleet customer besides Curtin. We found no announced new round. With seven tugs still to deliver, a Series D or project debt in 2027 would be logical (our view). Eclipse has led before, and defense-focused funds or a marine engine maker would be natural newcomers.",
+ "market": [
+  "Estimates of the global tugboat market in 2026 run from about $1.4B (Coherent Market Insights, est.) to $5.2B (Fact.MR, est.). When estimates differ that much, count boats instead. Lee says only about 20 ship-assist tugs work the Port of Los Angeles, so Curtin's eight equal about 40% of that number. That is a great local position, and also a sign of how few boats each port needs.",
+  "The consumer side is larger but shrinking. Americans bought 215,237 new boats in 2025, down 8.8% from 2024, according to the trade group NMMA. Boats at Arc's price are a small slice of that. To become very large, Arc probably needs ferries, retrofits of old workboats, and defense as well as new tugs."
+ ],
+ "competitors": [
+  {"t": "Corvus Energy", "d": "A specialist in ship batteries with about $91M of 2024 revenue (est., CB Insights). It raised $60M in October 2025 and is far more established in ferries."},
+  {"t": "Fleetzero", "d": "A Houston startup building hybrid and electric propulsion for cargo ships. It raised a $43M Series A in January 2026 led by Obvious Ventures, with Maersk's venture arm taking part."},
+  {"t": "Crowley", "d": "A major tug operator that put the first all-electric US tug, eWolf, to work in San Diego in 2024. It shows that operators can work with other suppliers."},
+  {"t": "Diesel engine makers such as Cummins and Caterpillar", "d": "The real default choice. Their engines are proven, cheaper to buy, and mechanics everywhere know them."},
+  {"t": "Nautique and Malibu", "d": "Leading wake boat brands with dealer networks. Nautique also sells an electric model."}
+ ],
+ "moat": [
+  "Arc's best defense is experience that is hard to copy. It has taken a 6 MWh tug through Coast Guard approval, and every working hour will add safety and cost data that cautious operators want to see. Using similar technology across sport boats, tugs and defense also spreads the engineering cost.",
+  "The weak spots are clear. Arc buys key parts, since the tug's drives come from Schottel, and it relies on a partner shipyard. Curtin, its anchor customer, owns half of that shipyard. That aligns everyone on this project, but it could make rival tug operators hesitant to order through the same yard."
+ ],
+ "ip": [
+  "Arc holds US patents, and those we saw cover boat features such as a storage tower, steering and holding position on the water. We did not confirm a patent on the battery system itself. The more valuable know-how is probably unpatented: pack design, high-voltage controls and the software that manages 210 battery modules on one tug."
+ ],
+ "risks": [
+  {"t": "The rule pushing buyers just weakened", "d": "On December 23, 2026 the president reportedly signed a resolution cancelling federal approval of California's harbor craft rule, which pushes tugs toward cleaner engines. The practical effect is still being worked out, but it may let operators keep old diesels longer."},
+  {"t": "One customer dominates", "d": "The only large commercial order we found is Curtin's. A delay, a dispute or a cash problem there would hit most of Arc's visible pipeline."},
+  {"t": "Schedule and prototype risk", "d": "In 2025 the first four tugs were due by the end of 2027. The latest target is early 2028. The shipyard's founder openly called the first one a prototype."},
+  {"t": "Hardware needs a lot of cash", "d": "Arc is running consumer, commercial and defense lines at once. Batteries, inventory and factory space are paid for before customers finish paying."},
+  {"t": "Soft boat market", "d": "New boat sales fell 8.8% in 2025, and a $268,000 toy is easy to postpone."}
+ ],
+ "opps": [
+  {"t": "Retrofits", "d": "Replacing engines in existing hulls could reach far more boats than building new ones. Arc is converting Harbor Sentinel, a 50-foot tug, with grant support, followed by a 12-month trial."},
+  {"t": "Defense power systems", "d": "Unmanned ships need equipment that runs for months without a mechanic. The Defiant work is a first reference, though its value was not disclosed."},
+  {"t": "Ferries", "d": "Fixed routes and predictable stops make charging simple. The question is whether Arc can beat Corvus, which already sells there."},
+  {"t": "Service and software", "d": "Arc can monitor its boats remotely. Paid maintenance contracts could add steady income to one-off sales."}
+ ],
+ "caveat": [
+  "It is a promising business because the product solves an operating problem, not only an environmental one. Tugs burn a lot of fuel, break down and work near a dock. Arc has a named customer, a large contract and a Coast Guard-approved vessel, and it moved from contract to certification in just over a year. Few climate hardware startups get that far.",
+  "That does not make it a good investment at this price. You would pay about $393.5M for a company that does not disclose revenue, while a profitable boat maker trades at 0.8x sales. Investors in the last round paid the same share price as in 2023, which suggests progress so far has not raised the value of each share. And California's rule, one reason to buy, weakened days ago. The return depends on economics that one tug is only starting to prove."
+ ],
+ "invest": {
+  "vehicle": "Priced preferred",
+  "vehicleWhy": "Arc still needs capital to build tugs, so new money should go into the company, not to a selling shareholder. Preferred stock also gets paid before common stock if the company is sold cheaply, which matters for hardware. Ask for a 1x liquidation preference (your money back first). You could also tie part of the investment to milestones such as the fourth tug delivery.",
+  "entry": "$393.5M",
+  "entryWhy": "We use Forge's estimate of the March 2026 price. Arc can argue for more after the Coast Guard approval and the Defiant award. You can argue for the same price or less because of the regulatory change and the reliance on one customer.",
+  "scenarios": [
+   {"label": "Your entry", "show": "$393.5M", "val": 0.3935, "note": "Series C post-money valuation, per Forge (est.)."},
+   {"label": "3x after dilution", "show": "$1.97B", "val": 1.97, "note": "$393.5M x 3 ÷ 0.60. We assume 40% dilution because building boats will likely take several more rounds."},
+   {"label": "4x after dilution", "show": "$2.62B", "val": 2.62, "note": "$393.5M x 4 ÷ 0.60, using the same 40% dilution."}
+  ],
+  "justify": [
+   {"t": "About $650M of yearly revenue", "d": "At a generous 3x sales, a $1.97B exit needs about $656M. At Brunswick's 0.8x it would need about $2.4B, so Arc must be valued as a technology supplier, not a boat builder."},
+   {"t": "Or about $90M of yearly profit", "d": "At Brunswick's roughly 22x earnings, $1.97B needs about $88M of net income."},
+   {"t": "Several fleet customers without grants", "d": "At least three or four operators ordering multiple vessels, in ports beyond California, because the savings justify it."},
+   {"t": "Measured savings from working tugs", "d": "A year or more of data showing lower fuel and repair bills and high uptime, checked by the operator and not only by Arc."}
+  ]
+ },
+ "qhint": "Think about who would still buy an electric tug if no rule, grant or special relationship encouraged them to, and what evidence would show it.",
+ "partnerQs": [
+  "Of the $160M contract, how much does Arc book as revenue, at what gross margin, and who pays if a tug is late or over budget?",
+  "Show me Tuuli C against a comparable new diesel tug: purchase price, charging, fuel, repairs and battery replacement. When does the operator break even?",
+  "Now that federal approval of California's harbor craft rule has been cancelled, which deals in your pipeline have slowed, and which never depended on it?",
+  "Why was the Series C share price the same as the Series B, and how much of the $50M was new cash?",
+  "With one more round, would you fund sport boats, tugs, retrofits or defense, and which one would you stop?"
+ ],
+ "sources": [
+  {"t": "Arc: All systems go for Tuuli C (Nov 30, 2026)", "u": "https://arcboats.com/newsroom/tuuli-C-tugboat-gets-coast-guard_approval"},
+  {"t": "Professional Mariner: Curtin's first battery-electric tug cleared for service (Dec 7, 2026)", "u": "https://professionalmariner.com/157543-2/"},
+  {"t": "TechCrunch: Arc expands into commercial and defense boats with $50M raise (Mar 19, 2026)", "u": "https://techcrunch.com/2026/03/19/arc-expands-into-electric-commercial-and-defense-boats-with-50m-raise/"},
+  {"t": "Forge: Arc funding rounds and valuations", "u": "https://forgeglobal.com/arc_ipo/"},
+  {"t": "Political.org: California vessel emissions resolutions signed (Dec 23, 2026)", "u": "https://political.org/2026/12/23/trump-signs-two-resolutions-striking-down-california-vessel-emissions-rules-backed-by-gov-gavin-newsom/"},
+  {"t": "StockAnalysis: Brunswick statistics", "u": "https://stockanalysis.com/stocks/bc/statistics/"}
+ ]
+}
