@@ -1,0 +1,116 @@
+{
+ "name": "Function Health",
+ "sector": "Consumer health · Lab testing memberships",
+ "stage": "Series B, plus growth financing",
+ "hq": "Austin, TX",
+ "signal": "Hot with VCs",
+ "oneLiner": "A $365-a-year membership that gives healthy people more than 160 lab tests, run by Quest Diagnostics, and explains the results in an app.",
+ "tiles": [
+  {"b": "$2.5B", "strong": "Valuation", "span": "Series B led by Redpoint, November 2025"},
+  {"b": "$450M", "strong": "Growth financing", "span": "From General Catalyst's Customer Value Fund, July 2026; reported as non-dilutive"},
+  {"b": "500,000+", "strong": "Members (reported)", "span": "Press reports, July 2026; one describes it as a count since launch, so it may include people who left"}
+ ],
+ "what": [
+  "Function sells an annual membership for blood and urine testing. Members visit a Quest Diagnostics location twice a year, take more than 160 lab tests in total, and see the results tracked over time in Function's app. They can pay extra for scans, such as a full-body MRI. Function does not run the lab: Quest does the draws and the testing, while Function owns the brand, the software and the customer relationship.",
+  "CEO Jonathan Swerdlin and Dr. Mark Hyman, a well-known wellness doctor and author, are the most visible of six listed co-founders. A beta launched in 2023. Function has since bought Ezra (full-body MRI, May 2025), Getlabs (blood draws at home, spring 2026) and SuppCo (supplement ratings, spring 2026), moving from pure testing toward telling members what to do next.",
+  "Why now: wearables have made people used to tracking their bodies, a routine physical covers far fewer tests, and AI can turn a page of lab numbers into plain language. The same trends help everyone else too. Whoop, Hims & Hers and Quest itself now sell testing to consumers, and Function cut its own price from $499 to $365 in late 2025."
+ ],
+ "how": [
+  "The core is a subscription paid up front by the member, not by insurance. That is attractive: there are no claims to chase, and cash arrives before all of the testing is done. The member's second round of tests is still owed, though, so some of that cash is already spoken for.",
+  "Extra revenue comes from add-ons such as MRI and CT scans, but it looked small: Sacra estimated about $39 per subscriber per year. Function also reaches people through partners such as Equinox, the insurer John Hancock and a Robinhood credit card. Partners can lower the cost of finding customers, but they often want a discount. Sacra lists Equinox's first-year offer at $249.",
+  "The $450M is the most instructive part of this deal. General Catalyst's Customer Value Fund typically pays for a large share of a company's marketing. In return it takes a share of revenue from the customers that money brings in, up to a cap. The company gives up no ownership, but those customers are worth less to it until the fund is repaid. Function has not published its own terms."
+ ],
+ "unit": [
+  {"k": "Price", "v": "$365 a year", "note": "Down from $499, a 27% cut. A family plan has been offered at $340 per person."},
+  {"k": "Cost to serve", "v": "~$180 a year", "note": "Illustrative: two rounds of lab work and draws, clinician review, support and payment fees. What Function pays Quest is not disclosed, and it is the most important missing number."},
+  {"k": "Gross profit per member", "v": "~$185 a year", "note": "Illustrative: $365 - $180 = $185, a gross margin of about 51%. At the old $499 price and the same cost it would have been $319, or 64%."},
+  {"k": "CAC (cost to win a customer)", "v": "$300 to $600 (est.)", "note": "Sacra's estimate. We use the $450 midpoint below."},
+  {"k": "Payback", "v": "~2.4 years", "note": "Illustrative: $450 ÷ $185. The member must renew at least twice before Function recovers its marketing cost."},
+  {"k": "LTV (lifetime gross profit)", "v": "$463 to $925", "note": "Illustrative: 60% yearly renewal means an average life of 2.5 years, x $185 = $463, about 1x CAC. 80% renewal means 5 years, or $925, about 2x CAC. Investors often look for 3x."}
+ ],
+ "unitTake": "It hinges on renewal. Getting your first results is exciting, but if the second year mostly says \"same as last time\", members may leave before Function earns back what it spent to win them.",
+ "numbers": [
+  {"k": "Valuation", "v": "$2.5B", "note": "Series B, November 2025. The July 2026 financing was reported as non-dilutive, so it did not set a new price. StockAnalysis shows $2.94B (est.), based on secondary-market data."},
+  {"k": "Prior valuation", "v": "$191M (est.)", "note": "Series A, June 2024, as cited by Wikipedia from press and PitchBook. $2.5B ÷ $191M is a 13x jump in about 17 months."},
+  {"k": "Revenue", "v": "$100M run rate (est.)", "note": "Sacra's estimate for February 2025, nearly two years old. Run rate means the latest pace multiplied out to a year. Function has not published revenue."},
+  {"k": "Growth", "v": "~450% (est.)", "note": "Sacra, year over year to February 2025. Members reportedly went from 200,000 in May 2025 (Sacra, est.) to more than 500,000 in July 2026. The two counts may not be defined the same way."},
+  {"k": "Gross margin", "v": "Not disclosed", "note": "Hims & Hers, which sells its own treatments, earns about 65%. Function pays an outside lab for its core product, so do not assume the same."},
+  {"k": "Revenue multiple", "v": "25x, or ~14x", "note": "$2.5B ÷ $100M (Sacra, est.) = 25x. Illustrative: if all 500,000 members were active at $365, revenue would be $182.5M, and $2.5B ÷ $182.5M = 13.7x. With fewer active members the multiple is higher."},
+  {"k": "Public comp: Hims & Hers", "v": "1.0x sales", "note": "$2.88B market value ÷ $2.87B trailing revenue, December 30, 2026 (StockAnalysis). It has far more revenue than Function's estimate but lost $191M over the past year."}
+ ],
+ "rounds": [
+  {"round": "Growth financing", "date": "July 2026", "amount": "$450M", "valuation": "No new price set", "who": "General Catalyst's Customer Value Fund", "latest": true, "note": "Reported as non-dilutive and repaid from customer revenue. The company did not disclose terms, or whether the $450M arrives at once or in stages."},
+  {"round": "Series B", "date": "November 2025", "amount": "$298M", "valuation": "$2.5B", "who": "Led by Redpoint Ventures, with Andreessen Horowitz, Battery Ventures, Aglaé Ventures, Alumni Ventures, NFDG and others", "latest": false, "note": "Announced alongside a Medical Intelligence Lab, which is building an AI model for health data."},
+  {"round": "Series A", "date": "June 2024", "amount": "$53M", "valuation": "$191M (est.)", "who": "Led by Andreessen Horowitz, with Wisdom.vc, Draft Ventures, K5, G9 Ventures and celebrities including Matt Damon and Kevin Hart", "latest": false, "note": "Some outlets reported $53M as the total raised to date and not the size of this round."},
+  {"round": "Seed", "date": "March 2022", "amount": "$3M (est.)", "valuation": "Not disclosed", "who": "Not disclosed in the sources we found", "latest": false, "note": "Amount per Wikipedia, which also mentions later seed money of unreported size."}
+ ],
+ "upcoming": "We found no announced new equity round. With $450M of marketing capital, Function may not need one soon. Watch for a first official revenue or renewal figure, the outcome of its lawsuit against rival Superpower, and any further price cut. A Series C or IPO would be the next real price test, and existing backers Redpoint and Andreessen Horowitz would be natural participants (our view).",
+ "market": [
+  "The existing market is smaller than the story suggests. Precedence Research puts US direct-to-consumer lab testing at $1.34B in 2026 (est.), growing about 9% a year. Quest said its own consumer-initiated testing brought in nearly $250M in 2025. Set against that market, Sacra's $100M estimate would be a share of about 7%, although the dates do not match exactly.",
+  "So the bull case needs Function to create a market, not just win one. If 500,000 people are members, that is roughly 0.2% of about 260 million US adults. Reaching 2% would mean 5.2 million members and about $1.9B a year at $365. The open question is how many people beyond health enthusiasts will pay for this every year."
+ ],
+ "competitors": [
+  {"t": "Superpower", "d": "A startup selling a similar membership for $199, recently promoted at $179. It also uses Quest, and Function sued it in January 2026 for false advertising."},
+  {"t": "Quest Diagnostics", "d": "Function's supplier and also a rival. It sells more than 150 tests directly to consumers, including a panel with over 85 biomarkers (measurable signs of health in the blood)."},
+  {"t": "Whoop", "d": "The fitness band company sells Advanced Labs, with testing reported to start at $150. It already has daily contact with its users, which could help it keep them."},
+  {"t": "Neko Health", "d": "A body-scanning clinic company co-founded by Spotify's Daniel Ek. It owns the in-person experience, which costs more to build but is harder to copy."},
+  {"t": "Hims & Hers", "d": "Moved into lab testing after buying a testing company. It can profit from treatment after a test, not only from the test itself."}
+ ],
+ "moat": [
+  "Function's strongest assets are its brand, its scale and its history with each member. It said in November 2025 that it had completed over 50 million lab tests since 2023. A member with four years of results in one app has a reason to stay, and high volume should help when negotiating with labs.",
+  "The core service is easier to copy. Superpower uses the same lab network at a little over half the price, and members can often download their results and leave. Buying Getlabs gives Function some control over blood draws, but Quest still matters a great deal. The moat becomes real only if the data leads to better advice that members can feel."
+ ],
+ "ip": [
+  "We found no Function patents in a brief web search, but we did not check the patent office databases. The valuable assets are more likely its member data set, its AI model and its clinical protocols. How far health data can be used depends on member consent and privacy law, so ask exactly what permission members have given."
+ ],
+ "risks": [
+  {"t": "Members may not renew", "d": "No renewal rate is public. At 60% renewal, our illustrative math shows Function barely earning back its marketing cost."},
+  {"t": "Price war", "d": "Function's list price fell 27%, and Superpower charges $199. If lab costs do not fall as fast, margins shrink."},
+  {"t": "Dependence on Quest", "d": "The main supplier also sells directly to consumers and serves Function's rivals. A price increase or a change in terms would hurt quickly."},
+  {"t": "Medical pushback", "d": "Some doctors say broad testing of healthy people causes false alarms, anxiety and unneeded follow-ups. The more tests you run, the likelier one looks abnormal by chance. Stricter rules or bad press could slow growth."},
+  {"t": "Marketing money can hide weak demand", "d": "With $450M available, sign-ups can keep rising even if each new customer costs more and stays for less time."}
+ ],
+ "opps": [
+  {"t": "Employers and insurers", "d": "Selling to a company covers many members at once and could cut both CAC and cancellations. Sacra says Function is targeting Fortune 500 employers."},
+  {"t": "From testing to action", "d": "Supplements, specialist booking and follow-up tests could raise revenue per member well above the subscription. They also raise a conflict of interest if Function profits from what it recommends."},
+  {"t": "Owning the blood draw", "d": "Getlabs could make testing easier at home and reduce reliance on Quest's locations."},
+  {"t": "A health data layer for AI", "d": "Function has connected with AI products including Microsoft Copilot Health and Perplexity Health. If people ask AI about their health, reliable personal lab data becomes more useful."}
+ ],
+ "caveat": [
+  "It is a promising business because customers pay up front with their own money, and there appear to be a lot of them. Function built a leading brand in about three years, raised $298M from respected investors, and then found marketing money that reportedly did not dilute its owners. It also avoided building expensive labs.",
+  "That does not make it a good investment at this price. You would pay 25x an old revenue estimate, or about 14x on a generous assumption that every reported member is active. Hims & Hers, a public consumer health company, trades at 1.0x sales. The rival's price is lower, the supplier competes, and the number that decides everything, renewal, is not public. A great product that people buy once is a much smaller company than one they buy every year."
+ ],
+ "invest": {
+  "vehicle": "Secondary purchase of existing shares, possibly through an SPV",
+  "vehicleWhy": "Function has just taken on $450M and may not need new equity, so buying from an employee or early investor is the realistic way in. An SPV is a company set up to pool several investors into one deal. The money goes to the seller and not to Function, and you would probably get common stock, which is paid after preferred investors in a sale. Ask for a discount, for financial information, and whether Function can block the transfer.",
+  "entry": "$2.5B",
+  "entryWhy": "This is the last price set by a lead investor. Secondary data suggests $2.94B (est.), so sellers may ask for more. You can argue for less because common stock has fewer rights, public comparables are cheap and renewal is undisclosed.",
+  "scenarios": [
+   {"label": "Your entry", "show": "$2.5B", "val": 2.5, "note": "Series B valuation, November 2025."},
+   {"label": "3x after dilution", "show": "$9.4B", "val": 9.375, "note": "$2.5B x 3 ÷ 0.80. We assume 20% dilution from a later round and an IPO."},
+   {"label": "4x after dilution", "show": "$12.5B", "val": 12.5, "note": "$2.5B x 4 ÷ 0.80, using the same 20% dilution."}
+  ],
+  "justify": [
+   {"t": "About $1.9B of yearly revenue", "d": "At 5x sales, a $9.4B exit needs about $1.9B, or roughly 5.1 million members paying $365. At the 1.0x of Hims & Hers it would need $9.4B of revenue."},
+   {"t": "Or about $375M of yearly profit", "d": "At 25x earnings, $9.4B needs around $375M of net income. That is only possible if marketing falls as a share of sales."},
+   {"t": "Renewal near 80%, shown by cohort", "d": "A cohort is a group that joined in the same period. Members who joined in 2024, 2025 and 2026 should each stay at similar or better rates, including those who joined at the lower price."},
+   {"t": "More revenue per member at a healthy margin", "d": "Scans, employer plans and follow-up care should lift revenue well beyond $365 while gross margin moves above 60%."}
+  ]
+ },
+ "qhint": "Think about what a member gets in year three that they did not already get in year one, and which number would prove it.",
+ "partnerQs": [
+  "Of everyone who joined in 2024, what share paid for a second year, and what share paid for a third?",
+  "What do you pay Quest per member per year, how long is that price locked in, and what happens if Quest decides to compete harder?",
+  "What are the repayment terms and the cap on the $450M, and what does a new member's payback look like after General Catalyst takes its share?",
+  "Why did you cut the price from $499 to $365, and what happened to sign-ups, renewal and gross margin afterward?",
+  "What evidence do you have that members end up healthier, and how often do results lead to follow-up care that turns out to be unnecessary?"
+ ],
+ "sources": [
+  {"t": "Function: $450M growth financing from General Catalyst's Customer Value Fund (Jul 30, 2026)", "u": "https://www.prnewswire.com/news-releases/function-secures-450-million-growth-financing-from-general-catalysts-customer-value-fund-cvf-302838766.html"},
+  {"t": "TechCrunch: Function Health closes $298M Series B at a $2.5B valuation (Nov 19, 2025)", "u": "https://techcrunch.com/2025/11/19/function-health-closes-298m-series-b-at-a-2-5b-valuation-launches-medical-intelligence"},
+  {"t": "Sacra: Function Health revenue, pricing and CAC estimates", "u": "https://sacra.com/c/function-health/"},
+  {"t": "Value Add VC: Why the valuation stayed at $2.5B (Sep 5, 2026)", "u": "https://valueaddvc.com/blog/function-health-450m-financing-2026-why-valuation-stayed-at-2-5b"},
+  {"t": "ArentFox Schiff: Function Health sues Superpower (Mar 10, 2026)", "u": "https://www.afslaw.com/perspectives/longevity-lens/competing-biomarker-providers-clash-function-health-sues-superpower"},
+  {"t": "StockAnalysis: Hims & Hers statistics (Dec 30, 2026)", "u": "https://stockanalysis.com/stocks/hims/statistics"}
+ ]
+}
