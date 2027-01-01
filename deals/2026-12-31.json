@@ -1,0 +1,116 @@
+{
+ "name": "Cents",
+ "sector": "Vertical software · Laundromats",
+ "stage": "Series C",
+ "hq": "New York, NY",
+ "signal": "Niche, under the radar",
+ "oneLiner": "Cents sells laundromats the software that runs the store, the card readers that bolt onto the washers, and the payment processing behind both.",
+ "tiles": [
+  {"b": "$800M", "strong": "Valuation (est.)", "span": "Caplight and Latka estimates for the 2026 Series C; Cents has not published a price"},
+  {"b": "$60M", "strong": "2025 revenue", "span": "CEO interview, up from $36M in 2024; not audited"},
+  {"b": "4,500+", "strong": "Laundromat locations", "span": "Company figure, March 2026"}
+ ],
+ "what": [
+  "Cents makes an all-in-one system for laundry businesses. It includes a point of sale (the software at the counter), payment devices that attach to washers and dryers, pickup and delivery tools, marketing, and an AI phone receptionist. Customers are laundromats, dry cleaners and shared laundry rooms in apartment buildings. The CEO said in June 2026 that 200,000 to 250,000 of its hardware units were installed.",
+  "Co-founder and CEO Alex Jekowsky sold an earlier company at 23, then tried to buy laundromats and could not find good tools to run them. Cents was founded in 2019 and launched in 2021. It bought Laundroworks, a maker of laundry card payment systems, in 2024, and Insight Systems, a reporting tool used by dry cleaners, in July 2026.",
+  "Why now: laundromats are moving from quarters to cards and phones, and many owners are adding wash-and-fold and delivery, which are hard to run on paper. Investors long ignored the trade because it looked too small. That left room for one company to build a strong position, but it also raises the main question in this deal: how big can it get?"
+ ],
+ "how": [
+  "There are three kinds of revenue. Software is a monthly subscription, listed at $89, $249 or $399 depending on the plan. Hardware is sold up front, and the CEO says it earns a good margin. Payments revenue comes from a small fee on card transactions that run through Cents.",
+  "The three feed each other. A store that buys card readers also starts paying for software and processing, and it is unlikely to unbolt devices from dozens of machines to save a few dollars. This is the same playbook Toast used with restaurants. The trade-off is that hardware revenue happens once, while software and payments repeat. Asked for the 2025 split, the CEO described how the pieces fit together but gave no percentages.",
+  "Early sales came from walking into stores and cold calling, with outsourced delivery as the opening offer. Today Cents also works with equipment distributors and route operators, the companies that run laundry rooms inside apartment buildings. The CEO says the focus is on selling more to existing customers, not only on adding stores."
+ ],
+ "unit": [
+  {"k": "Software price", "v": "$89 to $399 a month", "note": "Listed plans on the Cents website. The middle plan, $249, comes to $2,988 a year."},
+  {"k": "Payments revenue per store", "v": "~$2,200 a year", "note": "Illustrative: $1B yearly volume ÷ 4,500 stores = about $222,000 each, x an assumed 1% kept after card network and bank fees. Cents does not publish its rates."},
+  {"k": "Recurring gross profit per store", "v": "~$4,200 a year", "note": "Illustrative: $2,988 + $2,222 = $5,210, x an assumed 80% margin = $4,168. One-time hardware sales are left out."},
+  {"k": "CAC (cost to win a customer)", "v": "$6,000", "note": "Illustrative. Cents does not disclose it. Margin earned on the hardware sale could cover part of this."},
+  {"k": "Payback", "v": "~17 months", "note": "Illustrative: $6,000 ÷ $4,168 = 1.44 years. Faster if the hardware margin is counted."},
+  {"k": "LTV (lifetime gross profit)", "v": "~$41,700", "note": "Illustrative: $4,168 x 10 years, about 7x CAC. The CEO reports 99% customer retention, which on paper implies a 100-year customer, so we cap the life at 10."}
+ ],
+ "unitTake": "It hinges on how much of each store's spending repeats. Our illustrative recurring revenue across 4,500 stores is only about $23M, well short of $60M, so one-time hardware and shared laundry rooms could make up much of the rest.",
+ "numbers": [
+  {"k": "Valuation", "v": "$800M (est.)", "note": "Caplight and Latka. Dealroom shows $560M (est.). The CEO agreed the price was somewhere between 10x and 20x revenue, which on $60M means $600M to $1.2B."},
+  {"k": "Prior valuation", "v": "~$200M (est.)", "note": "CB Insights shows $197M to $200M in November 2021. Dealroom puts the 2024 Series B at $160M (est.). Neither is confirmed by Cents."},
+  {"k": "Revenue", "v": "$60M in 2025", "note": "CEO interview, June 2026. ARR Club reported in December 2026 that the CEO now puts annual revenue at $80M; we found no second source for that."},
+  {"k": "Growth", "v": "67% in 2025", "note": "$60M ÷ $36M. Revenue jumped from $6M to $36M in 2024, the year Cents bought Laundroworks, so some of that growth was probably bought."},
+  {"k": "Profit margins", "v": "EBITDA above 20%", "note": "CEO figure for 2025, so more than $12M on $60M. EBITDA is profit before interest, tax and depreciation. Gross margin is not disclosed."},
+  {"k": "Revenue multiple", "v": "13.3x, or 10x", "note": "$800M (est.) ÷ $60M = 13.3x on 2025 revenue. $800M ÷ $80M = 10x on the newer reported figure."},
+  {"k": "Public comp: Toast", "v": "2.4x revenue", "note": "Multiples.vc, December 2026: about $18B enterprise value (market value adjusted for cash and debt) ÷ $7.5B revenue. Toast's gross margin is only 26% because most card fees pass through its revenue, so on $2.1B of gross profit the multiple is about 8.6x."}
+ ],
+ "rounds": [
+  {"round": "Series C", "date": "March 2026", "amount": "$140M", "valuation": "$800M (est.)", "who": "Led by Sumeru Equity Partners, with Camber Creek", "latest": true, "note": "The CEO described a $110M close plus a $30M employee tender (staff selling shares). The $110M also included some share sales, so less than that reached the company."},
+  {"round": "Series B", "date": "August 2024", "amount": "$40M", "valuation": "$160M (est.)", "who": "Led by Camber Creek, with Bessemer Venture Partners, Tiger Global, RXR, Derive Ventures, Alumni Ventures and others", "latest": false, "note": "Announced with the Laundroworks acquisition. Cents said total funding was then over $77M. Valuation is Dealroom's estimate."},
+  {"round": "Series A", "date": "November 2021", "amount": "$30M (est.)", "valuation": "~$200M (est.)", "who": "Bessemer and others; lead not confirmed", "latest": false, "note": "Date and valuation from CB Insights, amount from Latka, which dates the round to February 2022."},
+  {"round": "Seed", "date": "June 2021", "amount": "$4.3M (est.)", "valuation": "Not disclosed", "who": "Bessemer Venture Partners", "latest": false, "note": "Per Latka. Databases disagree on the number and size of the early rounds."}
+ ],
+ "upcoming": "We found no announced new round, and a company with EBITDA margins above 20% may not need one. Watch for more acquisitions in dry cleaning, a confirmed 2026 revenue figure, and how PayRange combines its recent purchases. The next price test could be a sale to a private equity firm or a larger payments company, another employee share sale, or eventually an IPO (our view).",
+ "market": [
+  "The market depends on what you count. Cents points to more than 90,000 US retail laundry businesses, including dry cleaners and tailors, in what it calls a $60B industry. The core is much smaller: IBISWorld puts US laundromats at about $7.2B of revenue in 2026 (est.), growing under 2% a year. If Cents serves 1 in 6 laundromats, as reported in December 2026, 4,500 stores implies about 27,000 in total.",
+  "Now size it from the bottom up. At our illustrative $5,210 of recurring revenue per store, all 27,000 laundromats would be worth about $141M a year. That is not enough on its own to support a multibillion-dollar company. The bull case needs more revenue per store plus dry cleaners and shared laundry rooms, where the CEO says Cents already powers nearly 7,000 locations."
+ ],
+ "competitors": [
+  {"t": "PayRange", "d": "The most direct threat. It bought the laundromat software maker Turns in February 2025 and agreed in December 2025 to buy KioSoft, a payment hardware rival with 285 employees."},
+  {"t": "CleanCloud", "d": "Point of sale and delivery software for laundromats and dry cleaners, listed at about $89 to $335 a month."},
+  {"t": "Curbside Laundries", "d": "Software for wash-and-fold and delivery that connects to other companies' card systems instead of replacing them."},
+  {"t": "Card Concepts (FasCard) and LaundryCard", "d": "Established makers of laundromat card systems. Many stores already own their readers, so Cents must persuade them to switch or connect to them."},
+  {"t": "Alliance Laundry Systems", "d": "The maker of Speed Queen machines. Equipment makers talk to owners at the moment they buy washers, and could bundle their own software and payments."}
+ ],
+ "moat": [
+  "The best protection is the hardware. Once a reader is wired into every washer and dryer, and customers hold loaded laundry cards, switching means cost and disruption. Owning the counter software, the machine payments and the customer list makes it stickier still. The 99% retention figure fits that story, though it comes from the company and its definition is not public.",
+  "Small markets can also protect a leader, because a giant like Toast or Square has less reason to build for 27,000 stores. The weak spot is that PayRange is assembling a similar bundle. The moat is strong around stores already won, and weaker in the fight for those still undecided."
+ ],
+ "ip": [
+  "Cents designs its own payment devices, but we did not find Cents patents in a brief web search and did not check the patent office. Patents matter here because PayRange enforces its own: it settled with KioSoft for a 10-year license that PayRange said starts at $40M and could exceed $62M, and it has also sued CSC ServiceWorks and Card Concepts. We found no suit against Cents, but ask whether it holds a license."
+ ],
+ "risks": [
+  {"t": "The market may be too small", "d": "If Cents already has 1 in 6 laundromats, growth must increasingly come from higher spending per store or from new types of customers."},
+  {"t": "Hardware can flatter growth", "d": "A device sale is booked once. If installations slow, revenue growth could drop quickly even while customers stay."},
+  {"t": "A rival with a similar bundle", "d": "PayRange now has payments, software and KioSoft's hardware, plus a history of patent suits."},
+  {"t": "Dry cleaning is a different business", "d": "It has its own workflows, and the CEO describes the existing software as layered and complex. Success in laundromats may not carry over."},
+  {"t": "Unconfirmed numbers", "d": "Revenue, margins and retention come from interviews, and the valuation from databases that disagree. Audited accounts could change the picture."}
+ ],
+ "opps": [
+  {"t": "More revenue per store", "d": "Moving an owner from the $89 plan to the $399 plan raises software revenue about 4.5x with no new customer to find."},
+  {"t": "Apartment laundry rooms", "d": "Cents says there are hundreds of thousands of them in the US. Selling through route operators can add many rooms with one contract."},
+  {"t": "Dry cleaners", "d": "Insight Systems brings an existing customer base and a leader who has worked in the trade for decades."},
+  {"t": "Financial services", "d": "Cents already offers insurance. Seeing a store's daily sales could also help it arrange loans for new machines, as Toast and Square do for their merchants."}
+ ],
+ "caveat": [
+  "It is a good business because it solves dull, daily problems for owners who rarely leave. Reported revenue grew 67% in 2025 with EBITDA margins above 20% and only about 80 employees. People need clean clothes in good times and bad, and much of the trade still runs on old tools.",
+  "That does not make it a good investment at this price. At 13.3x 2025 revenue you are paying a software price for a mix that includes one-time hardware and thin-margin payments, while Toast, the best-known company with this model, trades at 2.4x. The core market grows slowly and may support only about $141M of recurring revenue on our illustrative math. A leader in a small market can be excellent to own and still be a poor buy if the price assumes a large one."
+ ],
+ "invest": {
+  "vehicle": "Priced preferred stock, in a small add-on to the Series C",
+  "vehicleWhy": "No add-on has been announced, so this is a practice setup. Preferred stock fits because the company is mature enough to price, and a 1x liquidation preference gives you your money back before common shareholders if Cents is sold for less than hoped. A SAFE or note delays setting a price, which makes little sense at this stage. Buying common shares from staff may be cheaper, but it lacks that protection.",
+  "entry": "$800M (est.)",
+  "entryWhy": "This matches the best available estimate for the last round and equals 10x the reported $80M of revenue. You can argue for less if hardware is a large share of revenue, and the seller can argue for more if growth since March was strong.",
+  "scenarios": [
+   {"label": "Your entry", "show": "$800M", "val": 0.8, "note": "Estimated Series C valuation, March 2026."},
+   {"label": "3x after dilution", "show": "$3.0B", "val": 3.0, "note": "$0.8B x 3 ÷ 0.80. We assume 20% dilution from later share issues, such as paying for acquisitions."},
+   {"label": "4x after dilution", "show": "$4.0B", "val": 4.0, "note": "$0.8B x 4 ÷ 0.80, using the same 20% dilution."}
+  ],
+  "justify": [
+   {"t": "About $500M of yearly revenue", "d": "At 6x revenue, a $3.0B exit needs $500M. From $80M that is roughly 44% growth every year for five years. At Toast's 2.4x it would need $1.25B."},
+   {"t": "Or about $150M of yearly EBITDA", "d": "At 20x EBITDA, $3.0B needs $150M, against a little over $12M implied for 2025. A private equity buyer would focus on this number."},
+   {"t": "Most revenue recurring", "d": "Software and payments should be clearly above hardware, shown separately each quarter, before a software-style multiple is fair."},
+   {"t": "Proof outside laundromats", "d": "Dry cleaners and shared laundry rooms should become a large, growing share of revenue, with retention similar to the core business."}
+  ]
+ },
+ "qhint": "Think about what happens to growth once most interested laundromats have already bought their card readers.",
+ "partnerQs": [
+  "Split 2025 revenue into hardware, software and payments. What is the gross margin on each, and do you book card fees gross or net?",
+  "How much of the jump from $6M to $36M in 2024 came from Laundroworks, and what was growth without it?",
+  "How do you define 99% retention, and what happens to the account when a laundromat is sold or closes?",
+  "How much of the $140M actually reached the company's bank account, and why did insiders choose to sell now?",
+  "If PayRange offered owners free readers in exchange for processing, how many of your stores would listen, and do its patents cover your devices?"
+ ],
+ "sources": [
+  {"t": "Cents: $140M Series C led by Sumeru Equity Partners (Mar 26, 2026)", "u": "https://www.trycents.com/news/series-c-140-million-sumeru-equity"},
+  {"t": "Latka: CEO interview on revenue, margins and round structure (Jun 29, 2026)", "u": "https://getlatka.com/companies/trycents.com/interviews/cents-alex-jekowsky-2026"},
+  {"t": "ARR Club: Cents at $80M, 1 in 6 US laundromats (Dec 2026)", "u": "https://www.arr.club/signal/cents-grew-to-80m-arr-powering-1-in-6-us-laundromats"},
+  {"t": "Caplight: Cents valuation and funding history", "u": "https://www.caplight.com/company/cents"},
+  {"t": "Payments Dive: PayRange buys rival KioSoft (Dec 2, 2025)", "u": "https://www.paymentsdive.com/news/payrange-buys-rival-kiosoft/806774/"},
+  {"t": "Multiples.vc: Toast valuation multiples (Dec 2026)", "u": "https://multiples.vc/public-comps/toast-valuation-multiples"}
+ ]
+}
