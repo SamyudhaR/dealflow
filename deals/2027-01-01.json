@@ -1,0 +1,116 @@
+{
+ "name": "Zipline",
+ "sector": "Logistics · Drone delivery",
+ "stage": "Late-stage growth round (after Series H)",
+ "hq": "South San Francisco, CA",
+ "signal": "Hot with VCs",
+ "oneLiner": "Zipline builds and flies its own electric drones that carry meals, groceries and medical supplies to homes and hospitals, and gets paid per delivery.",
+ "tiles": [
+  {"b": "$21.5B", "strong": "Valuation", "span": "November 2026, up from $7.6B in January"},
+  {"b": "3M+", "strong": "Total deliveries", "span": "Company count, October 2026; more than 1M came in 2026"},
+  {"b": "300", "strong": "New Walmart sites signed", "span": "On top of 21 running today; no timeline published"}
+ ],
+ "what": [
+  "Zipline runs a complete drone delivery service. It designs and builds the aircraft, writes the software, and operates the flights. It has two systems. Platform 1 is a long-range plane used mostly for hospitals and clinics in Africa. Platform 2 is for home delivery: it carries up to 8 pounds within about 10 miles, hovers around 300 feet up, and lowers the order on a tether.",
+  "The company came out of Romotive, a toy robot startup led by CEO Keller Rinaudo Cliffton. It was relaunched as Zipline in 2014 with co-founders Keenan Wyrobek, Ryan Oksenhorn and William Hetzler. It began delivering blood in Rwanda in 2016, when commercial drone delivery was not yet legal in the US. That decade of flying is the base for today's US push.",
+  "Why now: 2026 is when US demand showed up. Zipline counted more than 1 million deliveries in Dallas-Fort Worth alone. Walmart signed for 300 more sites, Uber invested and added Zipline to Uber Eats, and in December Amazon hired Zipline to fly some of its fast orders from 2027, even though Amazon has its own drone program."
+ ],
+ "how": [
+  "Zipline sells deliveries, not drones. Stores, restaurants and health systems pay for each delivery or sign longer service contracts. Shoppers who use Zipline's own app also pay a fee. Sacra estimates partners pay $14 to $20 per delivery, but Zipline has not confirmed its prices.",
+  "Governments are the second customer. The US State Department committed up to $150M to expand the African medical network, with African governments expected to add up to $400M in usage fees. This money can be steady, but it depends on public budgets. Ghana's government reportedly fell behind on payments in 2026 and three distribution centers shut.",
+  "To reach shoppers, Zipline increasingly plugs into companies that already have them: Walmart, Uber Eats and, from 2027, Amazon. That brings volume without heavy advertising. The cost is bargaining power, because a few giant partners can push prices down and own the relationship with the customer."
+ ],
+ "unit": [
+  {"k": "Price per delivery", "v": "$14 to $20 (est.)", "note": "What partners pay, per Sacra. We use the $17 midpoint below. Large partners may pay much less."},
+  {"k": "Shopper fee", "v": "$0.99 plus 20%", "note": "Zipline's Texas app, with the 20% service fee capped at $6, as reported by The Verge in January 2026. A $25 order would pay $0.99 + $5.00 = $5.99."},
+  {"k": "Cost to serve", "v": "$12 per delivery", "note": "CEO figure, down from $300 in 2016. It covers only the long-range system outside the US. The US home delivery cost is not disclosed."},
+  {"k": "Margin per delivery", "v": "~$5, or 29%", "note": "Illustrative: $17 - $12 = $5, and $5 ÷ $17 = 29%. This mixes an estimated price with a cost from a different system, so treat it as a sketch."},
+  {"k": "Payback per aircraft", "v": "2.7 to 27 years", "note": "Illustrative: assume $50,000 for a drone and its share of the dock. At 10 deliveries a day, $5 x 10 x 365 = $18,250 a year, or 2.7 years. At 1 a day it is 27 years."},
+  {"k": "CAC (cost to win a customer)", "v": "Not disclosed", "note": "Should be low for orders that arrive through Walmart or Uber Eats, and higher for shoppers Zipline wins for its own app."}
+ ],
+ "unitTake": "It hinges on how many deliveries each drone makes per day. The FAA registry showed 4,159 Zipline aircraft in late December against roughly 3,200 daily deliveries in Dallas-Fort Worth, so for now the fleet is being built well ahead of demand.",
+ "numbers": [
+  {"k": "Valuation", "v": "$21.5B", "note": "Post-money, meaning it includes the $1.5B of new cash. Announced November 5, 2026."},
+  {"k": "Prior valuation", "v": "$7.6B", "note": "January 2026. $21.5B ÷ $7.6B = 2.8x in under ten months."},
+  {"k": "Revenue", "v": "Not disclosed", "note": "Illustrative: one delivery every 15 seconds (Inc., November 2026) is 5,760 a day, or 2.1M a year. At $17 each that is about $36M. Government contracts could add to this."},
+  {"k": "Growth", "v": "1M deliveries in under 9 months", "note": "From 2M on January 21 to more than 3M by October 9, 2026. The first 2M took nearly a decade. Revenue growth is not disclosed."},
+  {"k": "Gross margin", "v": "Not disclosed", "note": "Gross margin is what is left after the direct cost of each delivery. We found no public revenue, margin or profit figures."},
+  {"k": "Revenue multiple", "v": "~600x", "note": "Illustrative: $21.5B ÷ $36M = about 600x. Even if real revenue were five times higher, it would be about 120x."},
+  {"k": "Public comp: DoorDash", "v": "4.1x revenue", "note": "Multiples.vc, January 1, 2027: about $73B enterprise value (market value adjusted for cash and debt) ÷ about $18B revenue. DoorDash is profitable."}
+ ],
+ "rounds": [
+  {"round": "Growth round", "date": "November 2026", "amount": "$1.5B", "valuation": "$21.5B", "who": "Led by Paradigm, WCM Investment Management and Layer Global, with Valor, Fidelity, Uber, Tiger Global, JP Morgan, ARK Invest and Salesforce Ventures", "latest": true, "note": "For US manufacturing, hiring and a national network. Inc. puts total money raised at $3B. One tracker labels part of this round Series I."},
+  {"round": "Series H", "date": "January to March 2026", "amount": "$800M", "valuation": "$7.6B", "who": "Fidelity, Baillie Gifford, Valor Equity Partners and Tiger Global; Paradigm joined in March", "latest": false, "note": "More than $600M announced in January, then another $200M in March, per TechCrunch."},
+  {"round": "Series F", "date": "April 2023", "amount": "$330M", "valuation": "$4.2B", "who": "Baillie Gifford and Temasek, per Sacra", "latest": false, "note": "Zipline did not name a lead at the time."},
+  {"round": "Series E", "date": "June 2021", "amount": "$250M", "valuation": "$2.75B", "who": "Led by Baillie Gifford, with Temasek, Katalyst Ventures, Fidelity, Intercorp, Emerging Capital Partners and Reinvent Capital", "latest": false, "note": "Raised when the business was still mostly medical deliveries."}
+ ],
+ "upcoming": "We found no announced new round. The next big event is the FAA's Part 108 rule, which would standardize long-distance drone flights. It cleared White House review on December 22, 2026, but we found no report that it has been published. Also watch the first Amazon and Wonder deliveries in 2027. With Fidelity, JP Morgan and ARK now involved, an IPO is a natural later step (our view).",
+ "market": [
+  "Start with orders, not dollars. DoorDash handled 993 million orders in the third quarter of 2026, or about 10.8 million a day worldwide. Zipline and Uber are aiming for 1 million drone deliveries a day by the end of 2029, which equals about 9% of that volume. At an illustrative $10 each, 1 million a day is $3.65B a year.",
+  "Today the market is tiny. Axis Intelligence estimates the four largest networks fly about 8,900 deliveries a day (est.). Zipline leads with about 3,800, or 43%, ahead of Alphabet's Wing at about 2,800. Bulls argue that fast, cheap delivery will create orders that do not exist today, as Uber did with rides. That is possible but not yet proven outside a few cities."
+ ],
+ "competitors": [
+  {"t": "Wing (Alphabet)", "d": "The closest US rival. It made more than 1 million US deliveries in 2026, is set to serve over 270 Walmart stores in 2027, and also flies for DoorDash."},
+  {"t": "Amazon Prime Air", "d": "Both a customer and a rival. Amazon flies its own drones in 14 states and says that program will keep growing alongside the Zipline deal."},
+  {"t": "Flytrex", "d": "A smaller suburban food delivery operator. Uber invested in it in 2025, a reminder that Uber is not tied to one partner."},
+  {"t": "Manna", "d": "Raised $50M in April 2026. It stopped flying in Ireland after planning refusals and moved its focus to Tulsa, Oklahoma."},
+  {"t": "Drivers and sidewalk robots", "d": "The real benchmark. McKinsey put ground delivery at about $9 to $11 per package, and a car can carry heavier orders and work in bad weather."}
+ ],
+ "moat": [
+  "The strongest protection is experience that is hard to copy quickly. Zipline reports 150 million commercial autonomous miles without a safety incident (a company claim), holds an FAA air carrier certificate, and says one person can now oversee about 100 aircraft. Regulators and big retailers care about that record. Amazon choosing to hire Zipline is strong outside evidence.",
+  "The moat is weaker on customers. Walmart uses both Zipline and Wing, Uber has backed Flytrex too, and Amazon has its own drones. Docks already installed at stores are sticky, and local density lowers costs, but partners this large will try to keep at least two suppliers."
+ ],
+ "ip": [
+  "Zipline designs its own aircraft, flight software, tethered delivery pod and a system that listens for other aircraft. It has filed patents, but we did not review the portfolio. In 2022 a company called SARA sued over the listening system, and we did not confirm how that case ended. Ask for its status. Flight data and operating know-how probably matter more than any single patent."
+ ],
+ "risks": [
+  {"t": "The price is far ahead of the business", "d": "On our illustrative math the valuation is about 600x revenue. Growth can be excellent and investors can still lose money."},
+  {"t": "Volume is behind the CEO's goal", "d": "In mid-2026 the CEO expected to end the year above 30,000 flights a day. In November, one delivery every 15 seconds worked out to about 5,760 a day."},
+  {"t": "Rules and neighbors", "d": "The national FAA rule is late, and towns can block sites. Nampa, Idaho, passed a 182-day freeze on new drone facilities in December 2026, and some Arizona communities are challenging Zipline's plans."},
+  {"t": "A few powerful partners", "d": "Walmart, Uber and Amazon can negotiate hard, switch volume to rivals, or build their own service."},
+  {"t": "One serious accident", "d": "A crash that injures someone could ground flights and change public opinion, even if the overall record is good."}
+ ],
+ "opps": [
+  {"t": "The Walmart rollout", "d": "Going from 21 to 321 sites would be about 15x more launch points with a customer already using the service."},
+  {"t": "Amazon's fast orders", "d": "If the first sites work, Amazon could become a very large source of volume. The contract size and length have not been disclosed."},
+  {"t": "Falling cost per flight", "d": "The CEO has said a flight could cost about $1 at scale. Getting even to $5 would beat ground delivery by a wide margin."},
+  {"t": "Healthcare", "d": "Prescriptions, blood and lab samples are urgent, light and valuable. Cleveland Clinic began Zipline prescription deliveries in August 2026."}
+ ],
+ "caveat": [
+  "It is a good business in the making because the product is clearly better for small, urgent orders: the median Zipline order arrived in 19 minutes in October 2026. At some long-standing restaurant partners, Zipline's share of delivery revenue rose from 10.8% in March to 34.9% in October. Few startups can list Walmart, Uber and Amazon as customers.",
+  "That does not make it a good investment at $21.5B. Suppose Zipline reaches 1 million deliveries a day at $10 each, or $3.65B a year. At DoorDash's 4.1x multiple that is worth about $15B, less than today's price. To earn a good return you need volume well beyond the 2029 goal, a much richer multiple, or both, and no public figures yet show what a US delivery costs."
+ ],
+ "invest": {
+  "vehicle": "Priced preferred stock, held through an SPV",
+  "vehicleWhy": "An SPV (special purpose vehicle) is a fund that pools several investors to buy one company's shares. It is a realistic route for a smaller investor at this size, and this is a practice setup, not a known offer. Ask for preferred shares, which are usually paid back before common shares in a sale. Check the SPV's fees, and confirm it really holds the shares. A SAFE or note makes no sense when the company has just set a price.",
+  "entry": "$21.5B",
+  "entryWhy": "This matches the November 2026 round, and the Amazon deal came after it, so a seller has little reason to offer a discount. You could argue for less because the price rose 2.8x in under ten months while revenue and US delivery costs remain undisclosed.",
+  "scenarios": [
+   {"label": "Your entry", "show": "$21.5B", "val": 21.5, "note": "Post-money valuation, November 2026."},
+   {"label": "3x after dilution", "show": "$80.6B", "val": 80.6, "note": "$21.5B x 3 ÷ 0.80. We assume 20% dilution from later share sales. This is above DoorDash's market value of about $76B."},
+   {"label": "4x after dilution", "show": "$107.5B", "val": 107.5, "note": "$21.5B x 4 ÷ 0.80, using the same 20% dilution."}
+  ],
+  "justify": [
+   {"t": "About $13.4B of yearly revenue", "d": "At 6x revenue, an $80.6B exit needs about $13.4B. At $8 per delivery that is roughly 4.6 million deliveries a day, more than four times the 2029 goal."},
+   {"t": "US cost per delivery below $5", "d": "Zipline needs a cost well under the $9 to $11 of ground delivery, so it can cut prices for partners and still keep a healthy margin."},
+   {"t": "Dozens of deliveries per drone each day", "d": "The CEO's plan of 20,000 aircraft for 1 million deliveries implies about 50 a day each. Proof in one mature city would make the model believable."},
+   {"t": "National permission to fly", "d": "A workable final FAA rule, plus local approvals fast enough to open hundreds of sites a year."}
+  ]
+ },
+ "qhint": "Think about what has to be true about each drone's working day, and about who holds the power between Zipline and its largest partners.",
+ "partnerQs": [
+  "What does one US home delivery cost today, fully loaded, and how does that change between a new site and your oldest Dallas site?",
+  "How many deliveries does each aircraft in service make per day, and why build the fleet so far ahead of orders?",
+  "What do Walmart, Uber and Amazon each pay per delivery, and do any of them guarantee minimum volume?",
+  "You aimed for 30,000 flights a day by the end of 2026. Where did you finish, and what held you back?",
+  "If Part 108 is delayed or stricter than expected, how many of the 300 Walmart sites can you still open under your current approvals?"
+ ],
+ "sources": [
+  {"t": "DroneDJ: Zipline's $1.5B raise at $21.5B (Nov 9, 2026)", "u": "https://dronedj.com/2026/11/09/zipline-drone-delivery-funding-valuation/"},
+  {"t": "Sacra: Zipline valuation, funding and pricing estimates", "u": "https://sacra.com/c/zipline/"},
+  {"t": "Sequoia podcast: CEO on cost per delivery and flight volume (2026)", "u": "https://sequoiacap.com/podcast/inside-ziplines-autonomous-system-140m-miles-zero-incidents"},
+  {"t": "Axis Intelligence: drone delivery statistics (Dec 31, 2026)", "u": "https://axis-intelligence.com/drone-delivery-statistics/"},
+  {"t": "Drone Intelligence: Walmart sites and FAA Part 108 status (Q4 2026)", "u": "https://droneintelligence.ai/insights/zipline-walmart-15b-drone-delivery"},
+  {"t": "DroneXL: Amazon signs Zipline (Dec 18, 2026)", "u": "https://dronexl.co/2026/12/18/amazon-zipline-drone-delivery-agreement-amazon-now-2027/"}
+ ]
+}
